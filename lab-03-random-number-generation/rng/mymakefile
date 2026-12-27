@@ -1,0 +1,45 @@
+# Makefile for rng.c 
+# Execution in terminal (VS code terminal or cygwin terminal): 
+# Enter cygwin/terminal and change to the directory where you have the code. 
+# Put the mymakefile in the same directory
+# It assumes the .c and .h files are inside a src folder
+
+# Create a log folder at the same level as src and mybuild (the out is saved in this log folder)
+# Run the makefile with the instruction: make -f mymakefile
+# The makefile generates a rng.exe in mybuild folder
+# This execution expects two input parametes: the input filename and the output filename
+# Run the rng with the instruction: ./mybuild/rng.exe <num_samples> <num_bins> <seed>. Specific example: ./mybuild/rng.exe 30 10 1234.
+# The output file is not an input parameter and it is specified inside rng.h file
+
+# Folders
+SRC_DIR = src
+BUILD_DIR = mybuild
+
+# Files
+SRCS = $(wildcard $(SRC_DIR)/*.c)
+OBJS = $(SRCS:$(SRC_DIR)/%.c=$(BUILD_DIR)/%.o)
+EXE = $(BUILD_DIR)/rng
+
+# Default target
+all: $(EXE)
+
+# Link executable
+$(EXE): $(OBJS)
+	@mkdir -p $(BUILD_DIR)
+	gcc -o $@ $(OBJS)
+
+# Compile each .c into .o inside mybuild/
+$(BUILD_DIR)/%.o: $(SRC_DIR)/%.c
+	@mkdir -p $(BUILD_DIR)
+	gcc -c $< -o $@
+
+# To makesure everything is recompiled eliminate the objective and executable
+# files
+# in the cygwin terminal do: make -f makefile clean
+clean: 
+	rm -rf $(BUILD_DIR)
+
+# Rebuild rule: clean + all
+rebuild: clean all 
+
+

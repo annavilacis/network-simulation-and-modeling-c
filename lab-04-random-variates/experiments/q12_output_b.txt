@@ -1,0 +1,484 @@
+**************** START EXECUTION ********************
+  Time : Sun Nov 15 20:51:06 2026
+*****************************************************
+ NETWORK CONFIGURATION ---
+    Number of stations                      :         5
+    Slot Size (bytes)                       :       100
+    Transmission Rate (Mbps)                :    100.00
+    Contention Resolution Algorithm         :         B (D-deterministic, P pPersistence, B BEB, O Optimal pPersistence)
+    Probability of p-persistent protocol    :    0.1500 (only for fixed p-persistence)
+TRAFFIC GENERATOR -------
+    Normalized offered load                 :  0.032000 (    3.2000 Mbps)
+    Interarrival Distribution (E)Exp.       :         E
+SIMULATION PARAMETERS ---
+    Length of simulation in miliseconds     :     15.00 (      1875 slots)
+    Start statistics at milisecond          :      0.00 (         0 slots)
+    Seed value (random = 0)                 :      3412
+    Significance level (alpha)              :  0.050000 
+    Z value of 0.975 (1-alpha/2)            :      1.96 
+    Target CI accuracy r in % [0..100]      :     10.00 
+
+End of input data---
+Initializing......
+
+Seed for traffic generator : 1119783079
+   0 STN  0 NEXT INTARV: next-pk 1 Next time   0.0000 ms   0.0000 ia 82.902344
+   0 STN  0 INIT TRAF: Next pak Arrival 82.902344 slots 83 
+   0 STN  1 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 88.257622
+   0 STN  1 INIT TRAF: Next pak Arrival 88.257622 slots 89 
+   0 STN  2 NEXT INTARV: next-pk 1 Next time   0.0000 ms   0.0000 ia 382.786133
+   0 STN  2 INIT TRAF: Next pak Arrival 382.786133 slots 383 
+   0 STN  3 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 84.450623
+   0 STN  3 INIT TRAF: Next pak Arrival 84.450623 slots 85 
+   0 STN  4 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 24.540951
+   0 STN  4 INIT TRAF: Next pak Arrival 24.540951 slots 25 
+ ___________________________________________________
+
+  25 STN  4 PK  ARRIVAL: pk (num   0, arv 24.540951 sarv   25 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   25,   -1, 0)
+  25 STN  4 NEXT INTARV: next-pk 1 Next time  24.5410 ms   0.1963 ia 39.919514
+  25 STN  4 NEXT PK ARV: next-pk 1 Next time  64.4605 ms   0.5157
+  25 STN  4 TRANSMIT : SA  4 DA  5 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  65 STN  4 PK  ARRIVAL: pk (num   1, arv 64.460464 sarv   65 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   65,   -1, 0)
+  65 STN  4 NEXT INTARV: next-pk 2 Next time  64.4605 ms   0.5157 ia 145.573059
+  65 STN  4 NEXT PK ARV: next-pk 2 Next time 210.0335 ms   1.6803
+  65 STN  4 TRANSMIT : SA  4 DA  5 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  83 STN  0 PK  ARRIVAL: pk (num   0, arv 82.902344 sarv   83 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   83,   -1, 0)
+  83 STN  0 NEXT INTARV: next-pk 1 Next time  82.9023 ms   0.6632 ia 76.509575
+  83 STN  0 NEXT PK ARV: next-pk 1 Next time 159.4119 ms   1.2753
+  83 STN  0 TRANSMIT : SA  0 DA  5 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  85 STN  3 PK  ARRIVAL: pk (num   0, arv 84.450623 sarv   85 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   85,   -1, 0)
+  85 STN  3 NEXT INTARV: next-pk 1 Next time  84.4506 ms   0.6756 ia 58.293400
+  85 STN  3 NEXT PK ARV: next-pk 1 Next time 142.7440 ms   1.1420
+  85 STN  3 TRANSMIT : SA  3 DA  5 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  89 STN  1 PK  ARRIVAL: pk (num   0, arv 88.257622 sarv   89 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   89,   -1, 0)
+  89 STN  1 NEXT INTARV: next-pk 1 Next time  88.2576 ms   0.7061 ia 19.582224
+  89 STN  1 NEXT PK ARV: next-pk 1 Next time 107.8398 ms   0.8627
+  89 STN  1 TRANSMIT : SA  1 DA  5 pk   0 channel state  1 stn state (prev I next T) attempts 1
+ 108 STN  1 PK  ARRIVAL: pk (num   1, arv 107.839846 sarv  108 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  108,   -1, 0)
+ 108 STN  1 NEXT INTARV: next-pk 2 Next time 107.8398 ms   0.8627 ia 11.771626
+ 108 STN  1 NEXT PK ARV: next-pk 2 Next time 119.6115 ms   0.9569
+ 108 STN  1 TRANSMIT : SA  1 DA  5 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 120 STN  1 PK  ARRIVAL: pk (num   2, arv 119.611471 sarv  120 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  120,   -1, 0)
+ 120 STN  1 NEXT INTARV: next-pk 3 Next time 119.6115 ms   0.9569 ia 199.502823
+ 120 STN  1 NEXT PK ARV: next-pk 3 Next time 319.1143 ms   2.5529
+ 120 STN  1 TRANSMIT : SA  1 DA  5 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 143 STN  3 PK  ARRIVAL: pk (num   1, arv 142.744022 sarv  143 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  143,   -1, 0)
+ 143 STN  3 NEXT INTARV: next-pk 2 Next time 142.7440 ms   1.1420 ia 81.182549
+ 143 STN  3 NEXT PK ARV: next-pk 2 Next time 223.9266 ms   1.7914
+ 143 STN  3 TRANSMIT : SA  3 DA  5 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 160 STN  0 PK  ARRIVAL: pk (num   1, arv 159.411919 sarv  160 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  160,   -1, 0)
+ 160 STN  0 NEXT INTARV: next-pk 2 Next time 159.4119 ms   1.2753 ia 177.093628
+ 160 STN  0 NEXT PK ARV: next-pk 2 Next time 336.5055 ms   2.6920
+ 160 STN  0 TRANSMIT : SA  0 DA  5 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 211 STN  4 PK  ARRIVAL: pk (num   2, arv 210.033524 sarv  211 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  211,   -1, 0)
+ 211 STN  4 NEXT INTARV: next-pk 3 Next time 210.0335 ms   1.6803 ia 151.270737
+ 211 STN  4 NEXT PK ARV: next-pk 3 Next time 361.3043 ms   2.8904
+ 211 STN  4 TRANSMIT : SA  4 DA  5 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 224 STN  3 PK  ARRIVAL: pk (num   2, arv 223.926571 sarv  224 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  224,   -1, 0)
+ 224 STN  3 NEXT INTARV: next-pk 3 Next time 223.9266 ms   1.7914 ia 200.850128
+ 224 STN  3 NEXT PK ARV: next-pk 3 Next time 424.7767 ms   3.3982
+ 224 STN  3 TRANSMIT : SA  3 DA  5 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 320 STN  1 PK  ARRIVAL: pk (num   3, arv 319.114294 sarv  320 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  320,   -1, 0)
+ 320 STN  1 NEXT INTARV: next-pk 4 Next time 319.1143 ms   2.5529 ia 17.554808
+ 320 STN  1 NEXT PK ARV: next-pk 4 Next time 336.6691 ms   2.6934
+ 320 STN  1 TRANSMIT : SA  1 DA  5 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 337 STN  0 PK  ARRIVAL: pk (num   2, arv 336.505547 sarv  337 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  337,   -1, 0)
+ 337 STN  0 NEXT INTARV: next-pk 3 Next time 336.5055 ms   2.6920 ia 43.172798
+ 337 STN  0 NEXT PK ARV: next-pk 3 Next time 379.6783 ms   3.0374
+ 337 STN  1 PK  ARRIVAL: pk (num   4, arv 336.669102 sarv  337 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  337,   -1, 0)
+ 337 STN  1 NEXT INTARV: next-pk 5 Next time 336.6691 ms   2.6934 ia 308.640442
+ 337 STN  1 NEXT PK ARV: next-pk 5 Next time 645.3095 ms   5.1625
+ 337 STN  0 TRANSMIT : SA  0 DA  5 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 337 STN  1 TRANSMIT : SA  1 DA  5 pk   4 channel state  2 stn state (prev I next T) attempts 1
+ 339 STN  1 TRANSMIT : SA  1 DA  5 pk   4 channel state  1 stn state (prev R next T) attempts 2
+ 340 STN  0 TRANSMIT : SA  0 DA  5 pk   2 channel state  1 stn state (prev R next T) attempts 2
+ 362 STN  4 PK  ARRIVAL: pk (num   3, arv 361.304260 sarv  362 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  362,   -1, 0)
+ 362 STN  4 NEXT INTARV: next-pk 4 Next time 361.3043 ms   2.8904 ia 279.220062
+ 362 STN  4 NEXT PK ARV: next-pk 4 Next time 640.5243 ms   5.1242
+ 362 STN  4 TRANSMIT : SA  4 DA  5 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 380 STN  0 PK  ARRIVAL: pk (num   3, arv 379.678345 sarv  380 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  380,   -1, 0)
+ 380 STN  0 NEXT INTARV: next-pk 4 Next time 379.6783 ms   3.0374 ia 52.418121
+ 380 STN  0 NEXT PK ARV: next-pk 4 Next time 432.0965 ms   3.4568
+ 380 STN  0 TRANSMIT : SA  0 DA  5 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 383 STN  2 PK  ARRIVAL: pk (num   0, arv 382.786133 sarv  383 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,  383,   -1, 0)
+ 383 STN  2 NEXT INTARV: next-pk 1 Next time 382.7861 ms   3.0623 ia 130.899857
+ 383 STN  2 NEXT PK ARV: next-pk 1 Next time 513.6860 ms   4.1095
+ 383 STN  2 TRANSMIT : SA  2 DA  5 pk   0 channel state  1 stn state (prev I next T) attempts 1
+ 425 STN  3 PK  ARRIVAL: pk (num   3, arv 424.776699 sarv  425 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  425,   -1, 0)
+ 425 STN  3 NEXT INTARV: next-pk 4 Next time 424.7767 ms   3.3982 ia 195.103500
+ 425 STN  3 NEXT PK ARV: next-pk 4 Next time 619.8802 ms   4.9590
+ 425 STN  3 TRANSMIT : SA  3 DA  5 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 433 STN  0 PK  ARRIVAL: pk (num   4, arv 432.096466 sarv  433 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  433,   -1, 0)
+ 433 STN  0 NEXT INTARV: next-pk 5 Next time 432.0965 ms   3.4568 ia 8.401026
+ 433 STN  0 NEXT PK ARV: next-pk 5 Next time 440.4975 ms   3.5240
+ 433 STN  0 TRANSMIT : SA  0 DA  5 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 441 STN  0 PK  ARRIVAL: pk (num   5, arv 440.497492 sarv  441 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  441,   -1, 0)
+ 441 STN  0 NEXT INTARV: next-pk 6 Next time 440.4975 ms   3.5240 ia 25.097519
+ 441 STN  0 NEXT PK ARV: next-pk 6 Next time 465.5950 ms   3.7248
+ 441 STN  0 TRANSMIT : SA  0 DA  5 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 466 STN  0 PK  ARRIVAL: pk (num   6, arv 465.595011 sarv  466 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  466,   -1, 0)
+ 466 STN  0 NEXT INTARV: next-pk 7 Next time 465.5950 ms   3.7248 ia 63.267242
+ 466 STN  0 NEXT PK ARV: next-pk 7 Next time 528.8623 ms   4.2309
+ 466 STN  0 TRANSMIT : SA  0 DA  5 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 514 STN  2 PK  ARRIVAL: pk (num   1, arv 513.685989 sarv  514 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  514,   -1, 0)
+ 514 STN  2 NEXT INTARV: next-pk 2 Next time 513.6860 ms   4.1095 ia 29.778641
+ 514 STN  2 NEXT PK ARV: next-pk 2 Next time 543.4646 ms   4.3477
+ 514 STN  2 TRANSMIT : SA  2 DA  5 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 529 STN  0 PK  ARRIVAL: pk (num   7, arv 528.862253 sarv  529 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  529,   -1, 0)
+ 529 STN  0 NEXT INTARV: next-pk 8 Next time 528.8623 ms   4.2309 ia 171.150604
+ 529 STN  0 NEXT PK ARV: next-pk 8 Next time 700.0129 ms   5.6001
+ 529 STN  0 TRANSMIT : SA  0 DA  5 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 544 STN  2 PK  ARRIVAL: pk (num   2, arv 543.464630 sarv  544 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  544,   -1, 0)
+ 544 STN  2 NEXT INTARV: next-pk 3 Next time 543.4646 ms   4.3477 ia 309.696991
+ 544 STN  2 NEXT PK ARV: next-pk 3 Next time 853.1616 ms   6.8253
+ 544 STN  2 TRANSMIT : SA  2 DA  5 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 620 STN  3 PK  ARRIVAL: pk (num   4, arv 619.880199 sarv  620 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  620,   -1, 0)
+ 620 STN  3 NEXT INTARV: next-pk 5 Next time 619.8802 ms   4.9590 ia 36.479729
+ 620 STN  3 NEXT PK ARV: next-pk 5 Next time 656.3599 ms   5.2509
+ 620 STN  3 TRANSMIT : SA  3 DA  5 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 641 STN  4 PK  ARRIVAL: pk (num   4, arv 640.524323 sarv  641 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  641,   -1, 0)
+ 641 STN  4 NEXT INTARV: next-pk 5 Next time 640.5243 ms   5.1242 ia 342.644836
+ 641 STN  4 NEXT PK ARV: next-pk 5 Next time 983.1692 ms   7.8654
+ 641 STN  4 TRANSMIT : SA  4 DA  5 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 646 STN  1 PK  ARRIVAL: pk (num   5, arv 645.309544 sarv  646 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  646,   -1, 0)
+ 646 STN  1 NEXT INTARV: next-pk 6 Next time 645.3095 ms   5.1625 ia 101.478813
+ 646 STN  1 NEXT PK ARV: next-pk 6 Next time 746.7884 ms   5.9743
+ 646 STN  1 TRANSMIT : SA  1 DA  5 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 657 STN  3 PK  ARRIVAL: pk (num   5, arv 656.359928 sarv  657 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  657,   -1, 0)
+ 657 STN  3 NEXT INTARV: next-pk 6 Next time 656.3599 ms   5.2509 ia 18.616507
+ 657 STN  3 NEXT PK ARV: next-pk 6 Next time 674.9764 ms   5.3998
+ 657 STN  3 TRANSMIT : SA  3 DA  5 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 675 STN  3 PK  ARRIVAL: pk (num   6, arv 674.976435 sarv  675 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  675,   -1, 0)
+ 675 STN  3 NEXT INTARV: next-pk 7 Next time 674.9764 ms   5.3998 ia 648.384399
+ 675 STN  3 NEXT PK ARV: next-pk 7 Next time 1323.3608 ms  10.5869
+ 675 STN  3 TRANSMIT : SA  3 DA  5 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 701 STN  0 PK  ARRIVAL: pk (num   8, arv 700.012857 sarv  701 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  701,   -1, 0)
+ 701 STN  0 NEXT INTARV: next-pk 9 Next time 700.0129 ms   5.6001 ia 189.761459
+ 701 STN  0 NEXT PK ARV: next-pk 9 Next time 889.7743 ms   7.1182
+ 701 STN  0 TRANSMIT : SA  0 DA  5 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 747 STN  1 PK  ARRIVAL: pk (num   6, arv 746.788357 sarv  747 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  747,   -1, 0)
+ 747 STN  1 NEXT INTARV: next-pk 7 Next time 746.7884 ms   5.9743 ia 198.024536
+ 747 STN  1 NEXT PK ARV: next-pk 7 Next time 944.8129 ms   7.5585
+ 747 STN  1 TRANSMIT : SA  1 DA  5 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 854 STN  2 PK  ARRIVAL: pk (num   3, arv 853.161621 sarv  854 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  854,   -1, 0)
+ 854 STN  2 NEXT INTARV: next-pk 4 Next time 853.1616 ms   6.8253 ia 72.539726
+ 854 STN  2 NEXT PK ARV: next-pk 4 Next time 925.7013 ms   7.4056
+ 854 STN  2 TRANSMIT : SA  2 DA  5 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 890 STN  0 PK  ARRIVAL: pk (num   9, arv 889.774317 sarv  890 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  890,   -1, 0)
+ 890 STN  0 NEXT INTARV: next-pk 10 Next time 889.7743 ms   7.1182 ia 2.285699
+ 890 STN  0 NEXT PK ARV: next-pk 10 Next time 892.0600 ms   7.1365
+ 890 STN  0 TRANSMIT : SA  0 DA  5 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 893 STN  0 PK  ARRIVAL: pk (num  10, arv 892.060016 sarv  893 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  893,   -1, 0)
+ 893 STN  0 NEXT INTARV: next-pk 11 Next time 892.0600 ms   7.1365 ia 282.688690
+ 893 STN  0 NEXT PK ARV: next-pk 11 Next time 1174.7487 ms   9.3980
+ 893 STN  0 TRANSMIT : SA  0 DA  5 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 926 STN  2 PK  ARRIVAL: pk (num   4, arv 925.701347 sarv  926 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  926,   -1, 0)
+ 926 STN  2 NEXT INTARV: next-pk 5 Next time 925.7013 ms   7.4056 ia 91.707359
+ 926 STN  2 NEXT PK ARV: next-pk 5 Next time 1017.4087 ms   8.1393
+ 926 STN  2 TRANSMIT : SA  2 DA  5 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 945 STN  1 PK  ARRIVAL: pk (num   7, arv 944.812893 sarv  945 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  945,   -1, 0)
+ 945 STN  1 NEXT INTARV: next-pk 8 Next time 944.8129 ms   7.5585 ia 207.857315
+ 945 STN  1 NEXT PK ARV: next-pk 8 Next time 1152.6702 ms   9.2214
+ 945 STN  1 TRANSMIT : SA  1 DA  5 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 984 STN  4 PK  ARRIVAL: pk (num   5, arv 983.169159 sarv  984 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  984,   -1, 0)
+ 984 STN  4 NEXT INTARV: next-pk 6 Next time 983.1692 ms   7.8654 ia 43.176861
+ 984 STN  4 NEXT PK ARV: next-pk 6 Next time 1026.3460 ms   8.2108
+ 984 STN  4 TRANSMIT : SA  4 DA  5 pk   5 channel state  1 stn state (prev I next T) attempts 1
+1018 STN  2 PK  ARRIVAL: pk (num   5, arv 1017.408707 sarv 1018 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5, 1018,   -1, 0)
+1018 STN  2 NEXT INTARV: next-pk 6 Next time 1017.4087 ms   8.1393 ia 20.334757
+1018 STN  2 NEXT PK ARV: next-pk 6 Next time 1037.7435 ms   8.3019
+1018 STN  2 TRANSMIT : SA  2 DA  5 pk   5 channel state  1 stn state (prev I next T) attempts 1
+1027 STN  4 PK  ARRIVAL: pk (num   6, arv 1026.346020 sarv 1027 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6, 1027,   -1, 0)
+1027 STN  4 NEXT INTARV: next-pk 7 Next time 1026.3460 ms   8.2108 ia 68.712029
+1027 STN  4 NEXT PK ARV: next-pk 7 Next time 1095.0580 ms   8.7605
+1027 STN  4 TRANSMIT : SA  4 DA  5 pk   6 channel state  1 stn state (prev I next T) attempts 1
+1038 STN  2 PK  ARRIVAL: pk (num   6, arv 1037.743464 sarv 1038 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6, 1038,   -1, 0)
+1038 STN  2 NEXT INTARV: next-pk 7 Next time 1037.7435 ms   8.3019 ia 523.413391
+1038 STN  2 NEXT PK ARV: next-pk 7 Next time 1561.1569 ms  12.4893
+1038 STN  2 TRANSMIT : SA  2 DA  5 pk   6 channel state  1 stn state (prev I next T) attempts 1
+1096 STN  4 PK  ARRIVAL: pk (num   7, arv 1095.058048 sarv 1096 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7, 1096,   -1, 0)
+1096 STN  4 NEXT INTARV: next-pk 8 Next time 1095.0580 ms   8.7605 ia 40.493439
+1096 STN  4 NEXT PK ARV: next-pk 8 Next time 1135.5515 ms   9.0844
+1096 STN  4 TRANSMIT : SA  4 DA  5 pk   7 channel state  1 stn state (prev I next T) attempts 1
+1136 STN  4 PK  ARRIVAL: pk (num   8, arv 1135.551487 sarv 1136 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8, 1136,   -1, 0)
+1136 STN  4 NEXT INTARV: next-pk 9 Next time 1135.5515 ms   9.0844 ia 142.090652
+1136 STN  4 NEXT PK ARV: next-pk 9 Next time 1277.6421 ms  10.2211
+1136 STN  4 TRANSMIT : SA  4 DA  5 pk   8 channel state  1 stn state (prev I next T) attempts 1
+1153 STN  1 PK  ARRIVAL: pk (num   8, arv 1152.670208 sarv 1153 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8, 1153,   -1, 0)
+1153 STN  1 NEXT INTARV: next-pk 9 Next time 1152.6702 ms   9.2214 ia 273.405426
+1153 STN  1 NEXT PK ARV: next-pk 9 Next time 1426.0756 ms  11.4086
+1153 STN  1 TRANSMIT : SA  1 DA  5 pk   8 channel state  1 stn state (prev I next T) attempts 1
+1175 STN  0 PK  ARRIVAL: pk (num  11, arv 1174.748706 sarv 1175 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11, 1175,   -1, 0)
+1175 STN  0 NEXT INTARV: next-pk 12 Next time 1174.7487 ms   9.3980 ia 68.570694
+1175 STN  0 NEXT PK ARV: next-pk 12 Next time 1243.3194 ms   9.9466
+1175 STN  0 TRANSMIT : SA  0 DA  5 pk  11 channel state  1 stn state (prev I next T) attempts 1
+1244 STN  0 PK  ARRIVAL: pk (num  12, arv 1243.319400 sarv 1244 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12, 1244,   -1, 0)
+1244 STN  0 NEXT INTARV: next-pk 13 Next time 1243.3194 ms   9.9466 ia 58.094097
+1244 STN  0 NEXT PK ARV: next-pk 13 Next time 1301.4135 ms  10.4113
+1244 STN  0 TRANSMIT : SA  0 DA  5 pk  12 channel state  1 stn state (prev I next T) attempts 1
+1278 STN  4 PK  ARRIVAL: pk (num   9, arv 1277.642139 sarv 1278 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9, 1278,   -1, 0)
+1278 STN  4 NEXT INTARV: next-pk 10 Next time 1277.6421 ms  10.2211 ia 167.981445
+1278 STN  4 NEXT PK ARV: next-pk 10 Next time 1445.6236 ms  11.5650
+1278 STN  4 TRANSMIT : SA  4 DA  5 pk   9 channel state  1 stn state (prev I next T) attempts 1
+1302 STN  0 PK  ARRIVAL: pk (num  13, arv 1301.413497 sarv 1302 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 13, 1302,   -1, 0)
+1302 STN  0 NEXT INTARV: next-pk 14 Next time 1301.4135 ms  10.4113 ia 159.731293
+1302 STN  0 NEXT PK ARV: next-pk 14 Next time 1461.1448 ms  11.6892
+1302 STN  0 TRANSMIT : SA  0 DA  5 pk  13 channel state  1 stn state (prev I next T) attempts 1
+1324 STN  3 PK  ARRIVAL: pk (num   7, arv 1323.360834 sarv 1324 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7, 1324,   -1, 0)
+1324 STN  3 NEXT INTARV: next-pk 8 Next time 1323.3608 ms  10.5869 ia 328.491364
+1324 STN  3 NEXT PK ARV: next-pk 8 Next time 1651.8522 ms  13.2148
+1324 STN  3 TRANSMIT : SA  3 DA  5 pk   7 channel state  1 stn state (prev I next T) attempts 1
+1427 STN  1 PK  ARRIVAL: pk (num   9, arv 1426.075634 sarv 1427 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9, 1427,   -1, 0)
+1427 STN  1 NEXT INTARV: next-pk 10 Next time 1426.0756 ms  11.4086 ia 72.650482
+1427 STN  1 NEXT PK ARV: next-pk 10 Next time 1498.7261 ms  11.9898
+1427 STN  1 TRANSMIT : SA  1 DA  5 pk   9 channel state  1 stn state (prev I next T) attempts 1
+1446 STN  4 PK  ARRIVAL: pk (num  10, arv 1445.623585 sarv 1446 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10, 1446,   -1, 0)
+1446 STN  4 NEXT INTARV: next-pk 11 Next time 1445.6236 ms  11.5650 ia 184.299683
+1446 STN  4 NEXT PK ARV: next-pk 11 Next time 1629.9233 ms  13.0394
+1446 STN  4 TRANSMIT : SA  4 DA  5 pk  10 channel state  1 stn state (prev I next T) attempts 1
+1462 STN  0 PK  ARRIVAL: pk (num  14, arv 1461.144790 sarv 1462 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 14, 1462,   -1, 0)
+1462 STN  0 NEXT INTARV: next-pk 15 Next time 1461.1448 ms  11.6892 ia 4.151260
+1462 STN  0 NEXT PK ARV: next-pk 15 Next time 1465.2961 ms  11.7224
+1462 STN  0 TRANSMIT : SA  0 DA  5 pk  14 channel state  1 stn state (prev I next T) attempts 1
+1466 STN  0 PK  ARRIVAL: pk (num  15, arv 1465.296051 sarv 1466 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 15, 1466,   -1, 0)
+1466 STN  0 NEXT INTARV: next-pk 16 Next time 1465.2961 ms  11.7224 ia 190.643661
+1466 STN  0 NEXT PK ARV: next-pk 16 Next time 1655.9397 ms  13.2475
+1466 STN  0 TRANSMIT : SA  0 DA  5 pk  15 channel state  1 stn state (prev I next T) attempts 1
+1499 STN  1 PK  ARRIVAL: pk (num  10, arv 1498.726116 sarv 1499 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10, 1499,   -1, 0)
+1499 STN  1 NEXT INTARV: next-pk 11 Next time 1498.7261 ms  11.9898 ia 314.161499
+1499 STN  1 NEXT PK ARV: next-pk 11 Next time 1812.8876 ms  14.5031
+1499 STN  1 TRANSMIT : SA  1 DA  5 pk  10 channel state  1 stn state (prev I next T) attempts 1
+1562 STN  2 PK  ARRIVAL: pk (num   7, arv 1561.156855 sarv 1562 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7, 1562,   -1, 0)
+1562 STN  2 NEXT INTARV: next-pk 8 Next time 1561.1569 ms  12.4893 ia 183.907410
+1562 STN  2 NEXT PK ARV: next-pk 8 Next time 1745.0643 ms  13.9605
+1562 STN  2 TRANSMIT : SA  2 DA  5 pk   7 channel state  1 stn state (prev I next T) attempts 1
+1630 STN  4 PK  ARRIVAL: pk (num  11, arv 1629.923267 sarv 1630 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11, 1630,   -1, 0)
+1630 STN  4 NEXT INTARV: next-pk 12 Next time 1629.9233 ms  13.0394 ia 130.791245
+1630 STN  4 NEXT PK ARV: next-pk 12 Next time 1760.7145 ms  14.0857
+1630 STN  4 TRANSMIT : SA  4 DA  5 pk  11 channel state  1 stn state (prev I next T) attempts 1
+1652 STN  3 PK  ARRIVAL: pk (num   8, arv 1651.852198 sarv 1652 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8, 1652,   -1, 0)
+1652 STN  3 NEXT INTARV: next-pk 9 Next time 1651.8522 ms  13.2148 ia 12.065832
+1652 STN  3 NEXT PK ARV: next-pk 9 Next time 1663.9180 ms  13.3113
+1652 STN  3 TRANSMIT : SA  3 DA  5 pk   8 channel state  1 stn state (prev I next T) attempts 1
+1656 STN  0 PK  ARRIVAL: pk (num  16, arv 1655.939712 sarv 1656 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 16, 1656,   -1, 0)
+1656 STN  0 NEXT INTARV: next-pk 17 Next time 1655.9397 ms  13.2475 ia 135.625351
+1656 STN  0 NEXT PK ARV: next-pk 17 Next time 1791.5651 ms  14.3325
+1656 STN  0 TRANSMIT : SA  0 DA  5 pk  16 channel state  1 stn state (prev I next T) attempts 1
+1664 STN  3 PK  ARRIVAL: pk (num   9, arv 1663.918030 sarv 1664 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9, 1664,   -1, 0)
+1664 STN  3 NEXT INTARV: next-pk 10 Next time 1663.9180 ms  13.3113 ia 7.144411
+1664 STN  3 NEXT PK ARV: next-pk 10 Next time 1671.0624 ms  13.3685
+1664 STN  3 TRANSMIT : SA  3 DA  5 pk   9 channel state  1 stn state (prev I next T) attempts 1
+1672 STN  3 PK  ARRIVAL: pk (num  10, arv 1671.062441 sarv 1672 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10, 1672,   -1, 0)
+1672 STN  3 NEXT INTARV: next-pk 11 Next time 1671.0624 ms  13.3685 ia 32.277687
+1672 STN  3 NEXT PK ARV: next-pk 11 Next time 1703.3401 ms  13.6267
+1672 STN  3 TRANSMIT : SA  3 DA  5 pk  10 channel state  1 stn state (prev I next T) attempts 1
+1704 STN  3 PK  ARRIVAL: pk (num  11, arv 1703.340128 sarv 1704 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11, 1704,   -1, 0)
+1704 STN  3 NEXT INTARV: next-pk 12 Next time 1703.3401 ms  13.6267 ia 129.863251
+1704 STN  3 NEXT PK ARV: next-pk 12 Next time 1833.2034 ms  14.6656
+1704 STN  3 TRANSMIT : SA  3 DA  5 pk  11 channel state  1 stn state (prev I next T) attempts 1
+1746 STN  2 PK  ARRIVAL: pk (num   8, arv 1745.064264 sarv 1746 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8, 1746,   -1, 0)
+1746 STN  2 NEXT INTARV: next-pk 9 Next time 1745.0643 ms  13.9605 ia 215.257065
+1746 STN  2 NEXT PK ARV: next-pk 9 Next time 1960.3213 ms  15.6826
+1746 STN  2 TRANSMIT : SA  2 DA  5 pk   8 channel state  1 stn state (prev I next T) attempts 1
+1761 STN  4 PK  ARRIVAL: pk (num  12, arv 1760.714512 sarv 1761 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12, 1761,   -1, 0)
+1761 STN  4 NEXT INTARV: next-pk 13 Next time 1760.7145 ms  14.0857 ia 367.895050
+1761 STN  4 NEXT PK ARV: next-pk 13 Next time 2128.6096 ms  17.0289
+1761 STN  4 TRANSMIT : SA  4 DA  5 pk  12 channel state  1 stn state (prev I next T) attempts 1
+1792 STN  0 PK  ARRIVAL: pk (num  17, arv 1791.565063 sarv 1792 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 17, 1792,   -1, 0)
+1792 STN  0 NEXT INTARV: next-pk 18 Next time 1791.5651 ms  14.3325 ia 429.114258
+1792 STN  0 NEXT PK ARV: next-pk 18 Next time 2220.6793 ms  17.7654
+1792 STN  0 TRANSMIT : SA  0 DA  5 pk  17 channel state  1 stn state (prev I next T) attempts 1
+1813 STN  1 PK  ARRIVAL: pk (num  11, arv 1812.887615 sarv 1813 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11, 1813,   -1, 0)
+1813 STN  1 NEXT INTARV: next-pk 12 Next time 1812.8876 ms  14.5031 ia 224.524628
+1813 STN  1 NEXT PK ARV: next-pk 12 Next time 2037.4122 ms  16.2993
+1813 STN  1 TRANSMIT : SA  1 DA  5 pk  11 channel state  1 stn state (prev I next T) attempts 1
+1834 STN  3 PK  ARRIVAL: pk (num  12, arv 1833.203379 sarv 1834 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12, 1834,   -1, 0)
+1834 STN  3 NEXT INTARV: next-pk 13 Next time 1833.2034 ms  14.6656 ia 211.250076
+1834 STN  3 NEXT PK ARV: next-pk 13 Next time 2044.4535 ms  16.3556
+1834 STN  3 TRANSMIT : SA  3 DA  5 pk  12 channel state  1 stn state (prev I next T) attempts 1
+PRINTING STATISTICS -----------------------------
+
+Queue Histogram of station 0
+ Mean: 0.01, Samples: 1875, Min: 0, Max 1
+ Stddev: 0.105236, Jitter: 1, 95th-percentile: 0
+ CI: 0.004763 (0.01, 0.02) r 42.53 %
+   0 |   1854     21      0 
+
+Queue Histogram of station 1
+ Mean: 0.01, Samples: 1875, Min: 0, Max 1
+ Stddev: 0.086087, Jitter: 1, 95th-percentile: 0
+ CI: 0.003897 (0.00, 0.01) r 52.19 %
+   0 |   1861     14      0 
+
+Queue Histogram of station 2
+ Mean: 0.00, Samples: 1875, Min: 0, Max 1
+ Stddev: 0.069116, Jitter: 1, 95th-percentile: 0
+ CI: 0.003128 (0.00, 0.01) r 65.18 %
+   0 |   1866      9      0 
+
+Queue Histogram of station 3
+ Mean: 0.01, Samples: 1875, Min: 0, Max 1
+ Stddev: 0.082977, Jitter: 1, 95th-percentile: 0
+ CI: 0.003756 (0.00, 0.01) r 54.17 %
+   0 |   1862     13      0 
+
+Queue Histogram of station 4
+ Mean: 0.01, Samples: 1875, Min: 0, Max 1
+ Stddev: 0.082977, Jitter: 1, 95th-percentile: 0
+ CI: 0.003756 (0.00, 0.01) r 54.17 %
+   0 |   1862     13      0 
+
+Queue Histogram over all stns
+ Mean: 0.01, Samples: 9375, Min: 0, Max 1
+ Stddev: 0.086087, Jitter: 1, 95th-percentile: 0
+ CI: 0.001743 (0.01, 0.01) r 23.34 %
+   0 |   9305     70      0 
+
+Delay Histogram of station 0
+ Mean: 1.17, Samples: 18, Min: 1, Max 4
+ Stddev: 0.687184, Jitter: 3, 95th-percentile: 4
+ CI: 0.317463 (0.85, 1.48) r 27.21 %
+   0 |      0     17      0      0      1      0 
+
+Delay Histogram of station 1
+ Mean: 1.17, Samples: 12, Min: 1, Max 3
+ Stddev: 0.552771, Jitter: 2, 95th-percentile: 3
+ CI: 0.312760 (0.85, 1.48) r 26.81 %
+   0 |      0     11      0      1      0 
+
+Delay Histogram of station 2
+ Mean: 1.00, Samples: 9, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0      9      0 
+
+Delay Histogram of station 3
+ Mean: 1.00, Samples: 13, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0     13      0 
+
+Delay Histogram of station 4
+ Mean: 1.00, Samples: 13, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0     13      0 
+
+Delay Histogram over all stns
+ Mean: 1.08, Samples: 65, Min: 1, Max 4
+ Stddev: 0.440548, Jitter: 3, 95th-percentile: 1
+ CI: 0.107101 (0.97, 1.18) r 9.95 %
+   0 |      0     63      0      1      1      0 
+
+Service Time Histogram of station 0
+ Mean: 1.17, Samples: 18, Min: 1, Max 4
+ Stddev: 0.687184, Jitter: 3, 95th-percentile: 4
+ CI: 0.317463 (0.85, 1.48) r 27.21 %
+   0 |      0     17      0      0      1      0 
+
+Service Time Histogram of station 1
+ Mean: 1.17, Samples: 12, Min: 1, Max 3
+ Stddev: 0.552771, Jitter: 2, 95th-percentile: 3
+ CI: 0.312760 (0.85, 1.48) r 26.81 %
+   0 |      0     11      0      1      0 
+
+Service Time Histogram of station 2
+ Mean: 1.00, Samples: 9, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0      9      0 
+
+Service Time Histogram of station 3
+ Mean: 1.00, Samples: 13, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0     13      0 
+
+Service Time Histogram of station 4
+ Mean: 1.00, Samples: 13, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0     13      0 
+
+Service Time Histogram over all stns
+ Mean: 1.08, Samples: 65, Min: 1, Max 4
+ Stddev: 0.440548, Jitter: 3, 95th-percentile: 1
+ CI: 0.107101 (0.97, 1.18) r 9.95 %
+   0 |      0     63      0      1      1      0 
+
+Transmission Attempt Histogram of station 0
+ Mean: 1.06, Samples: 18, Min: 1, Max 2
+ Stddev: 0.229061, Jitter: 1, 95th-percentile: 2
+ CI: 0.105821 (0.95, 1.16) r 10.03 %
+   0 |      0     17      1      0 
+
+Transmission Attempt Histogram of station 1
+ Mean: 1.08, Samples: 12, Min: 1, Max 2
+ Stddev: 0.276385, Jitter: 1, 95th-percentile: 2
+ CI: 0.156380 (0.93, 1.24) r 14.44 %
+   0 |      0     11      1      0 
+
+Transmission Attempt Histogram of station 2
+ Mean: 1.00, Samples: 9, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0      9      0 
+
+Transmission Attempt Histogram of station 3
+ Mean: 1.00, Samples: 13, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0     13      0 
+
+Transmission Attempt Histogram of station 4
+ Mean: 1.00, Samples: 13, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0     13      0 
+
+Transmission Attempt Histogram over all stns
+ Mean: 1.03, Samples: 65, Min: 1, Max 2
+ Stddev: 0.172692, Jitter: 1, 95th-percentile: 1
+ CI: 0.041983 (0.99, 1.07) r 4.07 %
+   0 |      0     63      2      0 
+
+Collision Histogram over all stns
+ Mean: 0.04, Samples: 1875, Min: 0, Max 2
+ Stddev: 0.188476, Jitter: 2, 95th-percentile: 0
+ CI: 0.008531 (0.03, 0.04) r 23.87 %
+   0 |   1809     65      1      0 
+
+Paquets sent by each station STSWARMUP (mean     0.00)
+   0 |      0 
+
+Paquets sent by each station STSSTEADY (mean    13.00)
+   0 |     18     12      9     13     13 
+
+Paquets generated by each station STSWARMUP (mean     0.00)
+   0 |      0 
+
+Paquets generated by each station STSSTEADY (mean    13.00)
+   0 |     18     12      9     13     13 
+
+
+SUMMARY OF SIMULATION MEASURES ----------------
+Total offered load                             : 0.034667
+Utilization                                    : 0.034667
+Average Queue Length across stns               : 0.007467 pks
+Average Delay across stns                      :   1.0667 slots  CI: 0.107101 (0.96, 1.17) r 10.04 % samples 65 target 21
+Standard Deviation of Delay across stns        :   0.2480 slots
+Delay jitter (max-min) across stns             :   1.0000 slots
+95th-percentile of Delay across stns           :   2.0000 slots 
+Average Service Time across stns               :   1.0667 slots  CI: 0.107101 (0.96, 1.17) r 10.04 % samples 65 target 21
+Standard Deviation of Service Time across stns :     0.25 slots
+
+THEORETICAL FORMULAS ----------------
+Little's law average delay              :   1.0769 slots
+M/D/1 (small load) average delay        :   1.0180 slots
+M/D/1 (small load) average queue length :   0.0353 pks
+
+**************** END EXECUTION ******************
+  Time : Sun Nov 15 20:51:06 2026
+*************************************************
+ 
+Program has finished Successfully!!!!!!!!!!!

@@ -1,0 +1,18 @@
+CONTRIBUTORS: ADRIÀ DE LA CRUZ (U232997); ALEJANDRO DEXEUS (U214563); RUT CABÚS (U215073); EMMANUEL KWABENA COOPER ACHEAMPONG (U236098); ANNA VILACÍS (U232826)
+
+Arguments: 0 0; exit=1
+Usage: /home/kali/Desktop/SMX/FAST-CODE/mybuild/supermarket-fast TOTAL FAST [SEED [LOGFILE]]
+Require TOTAL >= 1 and 0 <= FAST < TOTAL (at least one regular cashier).
+
+Arguments: 2 2; exit=1
+Usage: /home/kali/Desktop/SMX/FAST-CODE/mybuild/supermarket-fast TOTAL FAST [SEED [LOGFILE]]
+Require TOTAL >= 1 and 0 <= FAST < TOTAL (at least one regular cashier).
+
+Arguments: 2 -1; exit=1
+Usage: /home/kali/Desktop/SMX/FAST-CODE/mybuild/supermarket-fast TOTAL FAST [SEED [LOGFILE]]
+Require TOTAL >= 1 and 0 <= FAST < TOTAL (at least one regular cashier).
+
+Arguments: x 0; exit=1
+Usage: /home/kali/Desktop/SMX/FAST-CODE/mybuild/supermarket-fast TOTAL FAST [SEED [LOGFILE]]
+Require TOTAL >= 1 and 0 <= FAST < TOTAL (at least one regular cashier).
+

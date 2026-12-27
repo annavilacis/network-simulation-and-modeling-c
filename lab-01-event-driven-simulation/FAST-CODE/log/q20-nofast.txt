@@ -1,0 +1,36 @@
+CONFIG total=1 fast=0 seed=56721 opening=0.0 closing=100.0 arrival_mean=15 queue_capacity=10 agenda_capacity=3 threshold=10
+CONTRIBUTORS: ADRIÀ DE LA CRUZ (U232997); ALEJANDRO DEXEUS (U214563); RUT CABÚS (U215073); EMMANUEL KWABENA COOPER ACHEAMPONG (U236098); ANNA VILACÍS (U232826)
+MODEL products=1+floor(expo(20)); service=0.1*products+0.5+expo(0.5)
+Cua 0 (I -1,F -1, L  0): 
+
+0.0000 Posa AGENDA  0: Agenda ( 0): (O,   0.0000, -1)
+0.0000 Posa AGENDA  1: Agenda ( 1): (T, 100.0000, -1)(O,   0.0000, -1)
+0.0000 Treu AGENDA  1 (O,   0.0000, -1)Agenda ( 0): (T, 100.0000, -1)
+CONTROLLED scenario=nofast; expo draws supplied by verification driver, not random sampling
+0.0000 Posa AGENDA  1: Agenda ( 1): (T, 100.0000, -1)(A,   1.0000, -1)
+0.0000 Treu AGENDA  1 (A,   1.0000, -1)Agenda ( 0): (T, 100.0000, -1)
+1.000000 ROUTE_STATE customer=1 cashier=0 type=regular eligible=1 busy=0 waiting=0
+1.000000 ARRIVAL customer=1 products=10 eligible=all cashier=0 type=regular action=serve
+1.000000 SERVICE customer=1 products=10 cashier=0 wait=0.000000 duration=2.000000 departure=3.000000
+1.0000 Posa AGENDA  1: Agenda ( 1): (T, 100.0000, -1)(S,   3.0000,  0)
+1.0000 Posa AGENDA  2: Agenda ( 2): (T, 100.0000, -1)(S,   3.0000,  0)(A,   1.1000, -1)
+1.0000 Treu AGENDA  2 (A,   1.1000, -1)Agenda ( 1): (T, 100.0000, -1)(S,   3.0000,  0)
+1.100000 ROUTE_STATE customer=2 cashier=0 type=regular eligible=1 busy=1 waiting=0
+1.100000 ARRIVAL customer=2 products=11 eligible=regular cashier=0 type=regular action=queue
+1.100000 ENQUEUE customer=2 products=11 cashier=0 stored_duration=2.100000
+1.1000 POSA CUA 0... pos  0 elem  1.1000 Cua 0 (I  0,F  0, L  1): [customer=2 products=11 arrival=1.100000 duration=2.100000] 
+1.1000 Posa AGENDA  2: Agenda ( 2): (A, 101.0000, -1)(T, 100.0000, -1)(S,   3.0000,  0)
+1.1000 Treu AGENDA  2 (S,   3.0000,  0)Agenda ( 1): (A, 101.0000, -1)(T, 100.0000, -1)
+3.000000 DEPARTURE customer=1 cashier=0 served=1
+3.0000 TREU CUA 0... pos  0 [customer=2 products=11 arrival=1.100000 duration=2.100000] (long 1) Cua 0 (I -1,F -1, L  0): 
+3.000000 SERVICE customer=2 products=11 cashier=0 wait=1.900000 duration=2.100000 departure=5.100000
+3.0000 Posa AGENDA  2: Agenda ( 2): (A, 101.0000, -1)(T, 100.0000, -1)(S,   5.1000,  0)
+3.0000 Treu AGENDA  2 (S,   5.1000,  0)Agenda ( 1): (A, 101.0000, -1)(T, 100.0000, -1)
+5.100000 DEPARTURE customer=2 cashier=0 served=2
+5.100000 IDLE cashier=0
+5.1000 Treu AGENDA  1 (T, 100.0000, -1)Agenda ( 0): (A, 101.0000, -1)
+100.000000 CLOSE admitted=2 completed=2; drain existing customers
+100.0000 Treu AGENDA  0 (A, 101.0000, -1)Agenda (-1): 
+101.000000 ARRIVAL_IGNORED customer=3 closed=1
+RESULT admitted=2 served=2 max_wait=1.900000
+CASHIER index=0 type=regular served=2 max_wait=1.900000

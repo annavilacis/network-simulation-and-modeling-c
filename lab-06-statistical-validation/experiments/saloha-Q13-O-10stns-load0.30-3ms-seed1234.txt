@@ -1,0 +1,1487 @@
+**************** START EXECUTION ********************
+  Time : Thu Dec  3 23:02:25 2026
+*****************************************************
+ NETWORK CONFIGURATION ---
+    Number of stations                      :        10
+    Slot Size (bytes)                       :       100
+    Transmission Rate (Mbps)                :    100.00
+    Contention Resolution Algorithm         :         O (D-deterministic, P pPersistence, B BEB, O Optimal pPersistence)
+    Probability of p-persistent protocol    :    0.2000 (only for fixed p-persistence)
+TRAFFIC GENERATOR -------
+    Normalized offered load                 :  0.300000 (   30.0000 Mbps)
+    Interarrival Distribution (E)Exp.       :         E
+SIMULATION PARAMETERS ---
+    Length of simulation in miliseconds     :      3.00 (       375 slots)
+    Start statistics at milisecond          :      0.00 (         0 slots)
+    Seed value (random = 0)                 :      1234
+    Significance level (alpha)              :  0.050000 
+    Z value of 0.975 (1-alpha/2)            :      1.96 
+    Target CI accuracy r in % [0..100]      :      2.00 
+
+End of input data---
+Initializing......
+
+Seed for traffic generator : 1393437958
+   0 STN  0 NEXT INTARV: next-pk -1717986917 Next time   0.0000 ms   0.0000 ia 45.136784
+   0 STN  0 INIT TRAF: Next pak Arrival 45.136784 slots 46 
+   0 STN  1 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 64.932655
+   0 STN  1 INIT TRAF: Next pak Arrival 64.932655 slots 65 
+   0 STN  2 NEXT INTARV: next-pk 1 Next time   0.0000 ms   0.0000 ia 0.266624
+   0 STN  2 INIT TRAF: Next pak Arrival 0.266624 slots 1 
+   0 STN  3 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 14.368531
+   0 STN  3 INIT TRAF: Next pak Arrival 14.368531 slots 15 
+   0 STN  4 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 1.751545
+   0 STN  4 INIT TRAF: Next pak Arrival 1.751545 slots 2 
+   0 STN  5 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 10.270372
+   0 STN  5 INIT TRAF: Next pak Arrival 10.270372 slots 11 
+   0 STN  6 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 37.240044
+   0 STN  6 INIT TRAF: Next pak Arrival 37.240044 slots 38 
+   0 STN  7 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 5.851556
+   0 STN  7 INIT TRAF: Next pak Arrival 5.851556 slots 6 
+   0 STN  8 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 11.951373
+   0 STN  8 INIT TRAF: Next pak Arrival 11.951373 slots 12 
+   0 STN  9 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 27.912380
+   0 STN  9 INIT TRAF: Next pak Arrival 27.912380 slots 28 
+ ___________________________________________________
+
+   1 CRA optimal p-persistence: n 1 p 1.000000
+   1 STN  2 PK  ARRIVAL: pk (num   0, arv  0.266624 sarv    1 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,    1,   -1, 0)
+   1 STN  2 NEXT INTARV: next-pk 1 Next time   0.2666 ms   0.0021 ia 6.858580
+   1 STN  2 NEXT PK ARV: next-pk 1 Next time   7.1252 ms   0.0570
+   1 STN  2 CRA optimal p-persistence: wait  0 (u 0.006437, p 1.000000)
+   1 STN  2 TRANSMIT : SA  2 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+   1 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   2 CRA optimal p-persistence: n 1 p 1.000000
+   2 STN  4 PK  ARRIVAL: pk (num   0, arv  1.751545 sarv    2 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,    2,   -1, 0)
+   2 STN  4 NEXT INTARV: next-pk 1 Next time   1.7515 ms   0.0140 ia 1.524874
+   2 STN  4 NEXT PK ARV: next-pk 1 Next time   3.2764 ms   0.0262
+   2 STN  4 CRA optimal p-persistence: wait  0 (u 0.039276, p 1.000000)
+   2 STN  4 TRANSMIT : SA  4 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+   2 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   4 CRA optimal p-persistence: n 1 p 1.000000
+   4 STN  4 PK  ARRIVAL: pk (num   1, arv  3.276420 sarv    4 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,    4,   -1, 0)
+   4 STN  4 NEXT INTARV: next-pk 2 Next time   3.2764 ms   0.0262 ia 25.341122
+   4 STN  4 NEXT PK ARV: next-pk 2 Next time  28.6175 ms   0.2289
+   4 STN  4 CRA optimal p-persistence: wait  0 (u 0.358622, p 1.000000)
+   4 STN  4 TRANSMIT : SA  4 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+   4 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   6 CRA optimal p-persistence: n 1 p 1.000000
+   6 STN  7 PK  ARRIVAL: pk (num   0, arv  5.851556 sarv    6 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,    6,   -1, 0)
+   6 STN  7 NEXT INTARV: next-pk 1 Next time   5.8516 ms   0.0468 ia 21.212410
+   6 STN  7 NEXT PK ARV: next-pk 1 Next time  27.0640 ms   0.2165
+   6 STN  7 CRA optimal p-persistence: wait  0 (u 0.563228, p 1.000000)
+   6 STN  7 TRANSMIT : SA  7 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+   6 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   8 CRA optimal p-persistence: n 1 p 1.000000
+   8 STN  2 PK  ARRIVAL: pk (num   1, arv  7.125203 sarv    8 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,    8,   -1, 0)
+   8 STN  2 NEXT INTARV: next-pk 2 Next time   7.1252 ms   0.0570 ia 7.973876
+   8 STN  2 NEXT PK ARV: next-pk 2 Next time  15.0991 ms   0.1208
+   8 STN  2 CRA optimal p-persistence: wait  0 (u 0.229621, p 1.000000)
+   8 STN  2 TRANSMIT : SA  2 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+   8 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  11 CRA optimal p-persistence: n 1 p 1.000000
+  11 STN  5 PK  ARRIVAL: pk (num   0, arv 10.270372 sarv   11 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   11,   -1, 0)
+  11 STN  5 NEXT INTARV: next-pk 1 Next time  10.2704 ms   0.0822 ia 104.550407
+  11 STN  5 NEXT PK ARV: next-pk 1 Next time 114.8208 ms   0.9186
+  11 STN  5 CRA optimal p-persistence: wait  0 (u 0.086097, p 1.000000)
+  11 STN  5 TRANSMIT : SA  5 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  11 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  12 CRA optimal p-persistence: n 1 p 1.000000
+  12 STN  8 PK  ARRIVAL: pk (num   0, arv 11.951373 sarv   12 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   12,   -1, 0)
+  12 STN  8 NEXT INTARV: next-pk 1 Next time  11.9514 ms   0.0956 ia 14.188938
+  12 STN  8 NEXT PK ARV: next-pk 1 Next time  26.1403 ms   0.2091
+  12 STN  8 CRA optimal p-persistence: wait  0 (u 0.961677, p 1.000000)
+  12 STN  8 TRANSMIT : SA  8 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  12 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  15 CRA optimal p-persistence: n 1 p 1.000000
+  15 STN  3 PK  ARRIVAL: pk (num   0, arv 14.368531 sarv   15 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   15,   -1, 0)
+  15 STN  3 NEXT INTARV: next-pk 1 Next time  14.3685 ms   0.1149 ia 0.550018
+  15 STN  3 NEXT PK ARV: next-pk 1 Next time  14.9185 ms   0.1193
+  15 STN  3 PK  ARRIVAL: pk (num   1, arv 14.918549 sarv   15 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  0,   15,   -1, 0)  1 (  1,   15,   -1, 0)
+  15 STN  3 NEXT INTARV: next-pk 2 Next time  14.9185 ms   0.1193 ia 0.757909
+  15 STN  3 NEXT PK ARV: next-pk 2 Next time  15.6765 ms   0.1254
+  15 STN  3 CRA optimal p-persistence: wait  0 (u 0.966963, p 1.000000)
+  15 STN  3 TRANSMIT : SA  3 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  15 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  1,   15,   -1, 0)
+  16 CRA optimal p-persistence: n 2 p 0.500000
+  16 STN  2 PK  ARRIVAL: pk (num   2, arv 15.099079 sarv   16 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   16,   -1, 0)
+  16 STN  2 NEXT INTARV: next-pk 3 Next time  15.0991 ms   0.1208 ia 97.036819
+  16 STN  2 NEXT PK ARV: next-pk 3 Next time 112.1359 ms   0.8971
+  16 STN  3 PK  ARRIVAL: pk (num   2, arv 15.676459 sarv   16 Tx-count  0) QU Queue (H  1,T  2, L  2) (NM,SAV, iST,TX):   1 (  1,   15,   -1, 0)  2 (  2,   16,   -1, 0)
+  16 STN  3 NEXT INTARV: next-pk 3 Next time  15.6765 ms   0.1254 ia 6.328780
+  16 STN  3 NEXT PK ARV: next-pk 3 Next time  22.0052 ms   0.1760
+  16 STN  2 CRA optimal p-persistence: wait  1 (u 0.700048, p 0.500000)
+  16 STN  3 CRA optimal p-persistence: wait  0 (u 0.019391, p 0.500000)
+  16 STN  3 TRANSMIT : SA  3 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  16 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  2,T  2, L  1) (NM,SAV, iST,TX):   2 (  2,   16,   -1, 0)
+  17 CRA optimal p-persistence: n 2 p 0.500000
+  17 STN  2 CRA optimal p-persistence: wait  0 (u 0.202286, p 0.500000)
+  17 STN  2 TRANSMIT : SA  2 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  17 STN  3 CRA optimal p-persistence: wait  0 (u 0.431682, p 0.500000)
+  17 STN  3 TRANSMIT : SA  3 DA 10 pk   2 channel state  2 stn state (prev I next T) attempts 1
+  18 CRA optimal p-persistence: n 2 p 0.500000
+  18 STN  2 CRA optimal p-persistence: wait  1 (u 0.917536, p 0.500000)
+  18 STN  2 COLLISION: SA -1 DA -1 pk   2 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  18 STN  3 CRA optimal p-persistence: wait  1 (u 0.500058, p 0.500000)
+  18 STN  3 COLLISION: SA -1 DA -1 pk   2 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  19 CRA optimal p-persistence: n 2 p 0.500000
+  19 STN  2 CRA optimal p-persistence: wait  1 (u 0.808739, p 0.500000)
+  19 STN  2 CRA: wait  1 
+  19 STN  3 CRA optimal p-persistence: wait  1 (u 0.897866, p 0.500000)
+  19 STN  3 CRA: wait  1 
+  20 CRA optimal p-persistence: n 2 p 0.500000
+  20 STN  2 CRA optimal p-persistence: wait  1 (u 0.962023, p 0.500000)
+  20 STN  2 CRA: wait  1 
+  20 STN  3 CRA optimal p-persistence: wait  0 (u 0.132611, p 0.500000)
+  20 STN  3 TRANSMIT : SA  3 DA 10 pk   2 channel state  1 stn state (prev R next T) attempts 2
+  20 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  21 CRA optimal p-persistence: n 1 p 1.000000
+  21 STN  2 CRA optimal p-persistence: wait  0 (u 0.056711, p 1.000000)
+  21 STN  2 TRANSMIT : SA  2 DA 10 pk   2 channel state  1 stn state (prev R next T) attempts 2
+  21 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  23 CRA optimal p-persistence: n 1 p 1.000000
+  23 STN  3 PK  ARRIVAL: pk (num   3, arv 22.005238 sarv   23 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   23,   -1, 0)
+  23 STN  3 NEXT INTARV: next-pk 4 Next time  22.0052 ms   0.1760 ia 53.774517
+  23 STN  3 NEXT PK ARV: next-pk 4 Next time  75.7798 ms   0.6062
+  23 STN  3 CRA optimal p-persistence: wait  0 (u 0.739155, p 1.000000)
+  23 STN  3 TRANSMIT : SA  3 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  23 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  27 CRA optimal p-persistence: n 1 p 1.000000
+  27 STN  8 PK  ARRIVAL: pk (num   1, arv 26.140311 sarv   27 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   27,   -1, 0)
+  27 STN  8 NEXT INTARV: next-pk 2 Next time  26.1403 ms   0.2091 ia 48.364620
+  27 STN  8 NEXT PK ARV: next-pk 2 Next time  74.5049 ms   0.5960
+  27 STN  8 CRA optimal p-persistence: wait  0 (u 0.028444, p 1.000000)
+  27 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  27 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  28 CRA optimal p-persistence: n 2 p 0.500000
+  28 STN  7 PK  ARRIVAL: pk (num   1, arv 27.063966 sarv   28 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   28,   -1, 0)
+  28 STN  7 NEXT INTARV: next-pk 2 Next time  27.0640 ms   0.2165 ia 30.098736
+  28 STN  7 NEXT PK ARV: next-pk 2 Next time  57.1627 ms   0.4573
+  28 STN  9 PK  ARRIVAL: pk (num   0, arv 27.912380 sarv   28 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   28,   -1, 0)
+  28 STN  9 NEXT INTARV: next-pk 1 Next time  27.9124 ms   0.2233 ia 21.930586
+  28 STN  9 NEXT PK ARV: next-pk 1 Next time  49.8430 ms   0.3987
+  28 STN  7 CRA optimal p-persistence: wait  1 (u 0.769127, p 0.500000)
+  28 STN  9 CRA optimal p-persistence: wait  0 (u 0.021057, p 0.500000)
+  28 STN  9 TRANSMIT : SA  9 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  28 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  29 CRA optimal p-persistence: n 2 p 0.500000
+  29 STN  4 PK  ARRIVAL: pk (num   2, arv 28.617541 sarv   29 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   29,   -1, 0)
+  29 STN  4 NEXT INTARV: next-pk 3 Next time  28.6175 ms   0.2289 ia 31.381575
+  29 STN  4 NEXT PK ARV: next-pk 3 Next time  59.9991 ms   0.4800
+  29 STN  4 CRA optimal p-persistence: wait  0 (u 0.106482, p 0.500000)
+  29 STN  4 TRANSMIT : SA  4 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  29 STN  7 CRA optimal p-persistence: wait  1 (u 0.791238, p 0.500000)
+  29 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  30 CRA optimal p-persistence: n 1 p 1.000000
+  30 STN  7 CRA optimal p-persistence: wait  0 (u 0.474878, p 1.000000)
+  30 STN  7 TRANSMIT : SA  7 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  30 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  38 CRA optimal p-persistence: n 1 p 1.000000
+  38 STN  6 PK  ARRIVAL: pk (num   0, arv 37.240044 sarv   38 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   38,   -1, 0)
+  38 STN  6 NEXT INTARV: next-pk 1 Next time  37.2400 ms   0.2979 ia 31.803925
+  38 STN  6 NEXT PK ARV: next-pk 1 Next time  69.0440 ms   0.5524
+  38 STN  6 CRA optimal p-persistence: wait  0 (u 0.360673, p 1.000000)
+  38 STN  6 TRANSMIT : SA  6 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  38 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  46 CRA optimal p-persistence: n 1 p 1.000000
+  46 STN  0 PK  ARRIVAL: pk (num   0, arv 45.136784 sarv   46 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   46,   -1, 0)
+  46 STN  0 NEXT INTARV: next-pk 1 Next time  45.1368 ms   0.3611 ia 104.411743
+  46 STN  0 NEXT PK ARV: next-pk 1 Next time 149.5485 ms   1.1964
+  46 STN  0 CRA optimal p-persistence: wait  0 (u 0.196724, p 1.000000)
+  46 STN  0 TRANSMIT : SA  0 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  46 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  50 CRA optimal p-persistence: n 1 p 1.000000
+  50 STN  9 PK  ARRIVAL: pk (num   1, arv 49.842966 sarv   50 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   50,   -1, 0)
+  50 STN  9 NEXT INTARV: next-pk 2 Next time  49.8430 ms   0.3987 ia 3.559429
+  50 STN  9 NEXT PK ARV: next-pk 2 Next time  53.4024 ms   0.4272
+  50 STN  9 CRA optimal p-persistence: wait  0 (u 0.345889, p 1.000000)
+  50 STN  9 TRANSMIT : SA  9 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  50 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  54 CRA optimal p-persistence: n 1 p 1.000000
+  54 STN  9 PK  ARRIVAL: pk (num   2, arv 53.402395 sarv   54 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   54,   -1, 0)
+  54 STN  9 NEXT INTARV: next-pk 3 Next time  53.4024 ms   0.4272 ia 27.606064
+  54 STN  9 NEXT PK ARV: next-pk 3 Next time  81.0085 ms   0.6481
+  54 STN  9 CRA optimal p-persistence: wait  0 (u 0.286663, p 1.000000)
+  54 STN  9 TRANSMIT : SA  9 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  54 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  58 CRA optimal p-persistence: n 1 p 1.000000
+  58 STN  7 PK  ARRIVAL: pk (num   2, arv 57.162702 sarv   58 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   58,   -1, 0)
+  58 STN  7 NEXT INTARV: next-pk 3 Next time  57.1627 ms   0.4573 ia 8.208863
+  58 STN  7 NEXT PK ARV: next-pk 3 Next time  65.3716 ms   0.5230
+  58 STN  7 CRA optimal p-persistence: wait  0 (u 0.334229, p 1.000000)
+  58 STN  7 TRANSMIT : SA  7 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  58 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  60 CRA optimal p-persistence: n 1 p 1.000000
+  60 STN  4 PK  ARRIVAL: pk (num   3, arv 59.999116 sarv   60 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   60,   -1, 0)
+  60 STN  4 NEXT INTARV: next-pk 4 Next time  59.9991 ms   0.4800 ia 124.221802
+  60 STN  4 NEXT PK ARV: next-pk 4 Next time 184.2209 ms   1.4738
+  60 STN  4 CRA optimal p-persistence: wait  0 (u 0.620005, p 1.000000)
+  60 STN  4 TRANSMIT : SA  4 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  60 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  65 CRA optimal p-persistence: n 1 p 1.000000
+  65 STN  1 PK  ARRIVAL: pk (num   0, arv 64.932655 sarv   65 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   65,   -1, 0)
+  65 STN  1 NEXT INTARV: next-pk 1 Next time  64.9327 ms   0.5195 ia 5.877487
+  65 STN  1 NEXT PK ARV: next-pk 1 Next time  70.8101 ms   0.5665
+  65 STN  1 CRA optimal p-persistence: wait  0 (u 0.506788, p 1.000000)
+  65 STN  1 TRANSMIT : SA  1 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  65 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  66 CRA optimal p-persistence: n 1 p 1.000000
+  66 STN  7 PK  ARRIVAL: pk (num   3, arv 65.371565 sarv   66 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   66,   -1, 0)
+  66 STN  7 NEXT INTARV: next-pk 4 Next time  65.3716 ms   0.5230 ia 44.705158
+  66 STN  7 NEXT PK ARV: next-pk 4 Next time 110.0767 ms   0.8806
+  66 STN  7 CRA optimal p-persistence: wait  0 (u 0.994532, p 1.000000)
+  66 STN  7 TRANSMIT : SA  7 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  66 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  70 CRA optimal p-persistence: n 1 p 1.000000
+  70 STN  6 PK  ARRIVAL: pk (num   1, arv 69.043968 sarv   70 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   70,   -1, 0)
+  70 STN  6 NEXT INTARV: next-pk 2 Next time  69.0440 ms   0.5524 ia 10.286654
+  70 STN  6 NEXT PK ARV: next-pk 2 Next time  79.3306 ms   0.6346
+  70 STN  6 CRA optimal p-persistence: wait  0 (u 0.032314, p 1.000000)
+  70 STN  6 TRANSMIT : SA  6 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  70 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  71 CRA optimal p-persistence: n 1 p 1.000000
+  71 STN  1 PK  ARRIVAL: pk (num   1, arv 70.810143 sarv   71 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   71,   -1, 0)
+  71 STN  1 NEXT INTARV: next-pk 2 Next time  70.8101 ms   0.5665 ia 27.924265
+  71 STN  1 NEXT PK ARV: next-pk 2 Next time  98.7344 ms   0.7899
+  71 STN  1 CRA optimal p-persistence: wait  0 (u 0.242702, p 1.000000)
+  71 STN  1 TRANSMIT : SA  1 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  71 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  75 CRA optimal p-persistence: n 1 p 1.000000
+  75 STN  8 PK  ARRIVAL: pk (num   2, arv 74.504931 sarv   75 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   75,   -1, 0)
+  75 STN  8 NEXT INTARV: next-pk 3 Next time  74.5049 ms   0.5960 ia 55.740646
+  75 STN  8 NEXT PK ARV: next-pk 3 Next time 130.2456 ms   1.0420
+  75 STN  8 CRA optimal p-persistence: wait  0 (u 0.331329, p 1.000000)
+  75 STN  8 TRANSMIT : SA  8 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  75 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  76 CRA optimal p-persistence: n 1 p 1.000000
+  76 STN  3 PK  ARRIVAL: pk (num   4, arv 75.779755 sarv   76 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,   76,   -1, 0)
+  76 STN  3 NEXT INTARV: next-pk 5 Next time  75.7798 ms   0.6062 ia 14.426085
+  76 STN  3 NEXT PK ARV: next-pk 5 Next time  90.2058 ms   0.7216
+  76 STN  3 CRA optimal p-persistence: wait  0 (u 0.460579, p 1.000000)
+  76 STN  3 TRANSMIT : SA  3 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+  76 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  80 CRA optimal p-persistence: n 1 p 1.000000
+  80 STN  6 PK  ARRIVAL: pk (num   2, arv 79.330623 sarv   80 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   80,   -1, 0)
+  80 STN  6 NEXT INTARV: next-pk 3 Next time  79.3306 ms   0.6346 ia 79.893684
+  80 STN  6 NEXT PK ARV: next-pk 3 Next time 159.2243 ms   1.2738
+  80 STN  6 CRA optimal p-persistence: wait  0 (u 0.487582, p 1.000000)
+  80 STN  6 TRANSMIT : SA  6 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  80 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  82 CRA optimal p-persistence: n 1 p 1.000000
+  82 STN  9 PK  ARRIVAL: pk (num   3, arv 81.008459 sarv   82 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   82,   -1, 0)
+  82 STN  9 NEXT INTARV: next-pk 4 Next time  81.0085 ms   0.6481 ia 44.022690
+  82 STN  9 NEXT PK ARV: next-pk 4 Next time 125.0311 ms   1.0002
+  82 STN  9 CRA optimal p-persistence: wait  0 (u 0.355097, p 1.000000)
+  82 STN  9 TRANSMIT : SA  9 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  82 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  91 CRA optimal p-persistence: n 1 p 1.000000
+  91 STN  3 PK  ARRIVAL: pk (num   5, arv 90.205841 sarv   91 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,   91,   -1, 0)
+  91 STN  3 NEXT INTARV: next-pk 6 Next time  90.2058 ms   0.7216 ia 177.815353
+  91 STN  3 NEXT PK ARV: next-pk 6 Next time 268.0212 ms   2.1442
+  91 STN  3 CRA optimal p-persistence: wait  0 (u 0.677011, p 1.000000)
+  91 STN  3 TRANSMIT : SA  3 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+  91 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  99 CRA optimal p-persistence: n 1 p 1.000000
+  99 STN  1 PK  ARRIVAL: pk (num   2, arv 98.734407 sarv   99 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   99,   -1, 0)
+  99 STN  1 NEXT INTARV: next-pk 3 Next time  98.7344 ms   0.7899 ia 28.071213
+  99 STN  1 NEXT PK ARV: next-pk 3 Next time 126.8056 ms   1.0144
+  99 STN  1 CRA optimal p-persistence: wait  0 (u 0.124255, p 1.000000)
+  99 STN  1 TRANSMIT : SA  1 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  99 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 111 CRA optimal p-persistence: n 1 p 1.000000
+ 111 STN  7 PK  ARRIVAL: pk (num   4, arv 110.076723 sarv  111 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  111,   -1, 0)
+ 111 STN  7 NEXT INTARV: next-pk 5 Next time 110.0767 ms   0.8806 ia 72.052483
+ 111 STN  7 NEXT PK ARV: next-pk 5 Next time 182.1292 ms   1.4570
+ 111 STN  7 CRA optimal p-persistence: wait  0 (u 0.667604, p 1.000000)
+ 111 STN  7 TRANSMIT : SA  7 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 111 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 113 CRA optimal p-persistence: n 1 p 1.000000
+ 113 STN  2 PK  ARRIVAL: pk (num   3, arv 112.135899 sarv  113 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  113,   -1, 0)
+ 113 STN  2 NEXT INTARV: next-pk 4 Next time 112.1359 ms   0.8971 ia 20.891380
+ 113 STN  2 NEXT PK ARV: next-pk 4 Next time 133.0273 ms   1.0642
+ 113 STN  2 CRA optimal p-persistence: wait  0 (u 0.679025, p 1.000000)
+ 113 STN  2 TRANSMIT : SA  2 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 113 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 115 CRA optimal p-persistence: n 1 p 1.000000
+ 115 STN  5 PK  ARRIVAL: pk (num   1, arv 114.820780 sarv  115 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  115,   -1, 0)
+ 115 STN  5 NEXT INTARV: next-pk 2 Next time 114.8208 ms   0.9186 ia 25.361294
+ 115 STN  5 NEXT PK ARV: next-pk 2 Next time 140.1821 ms   1.1215
+ 115 STN  5 CRA optimal p-persistence: wait  0 (u 0.567722, p 1.000000)
+ 115 STN  5 TRANSMIT : SA  5 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 115 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 126 CRA optimal p-persistence: n 1 p 1.000000
+ 126 STN  9 PK  ARRIVAL: pk (num   4, arv 125.031149 sarv  126 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  126,   -1, 0)
+ 126 STN  9 NEXT INTARV: next-pk 5 Next time 125.0311 ms   1.0002 ia 5.254796
+ 126 STN  9 NEXT PK ARV: next-pk 5 Next time 130.2859 ms   1.0423
+ 126 STN  9 CRA optimal p-persistence: wait  0 (u 0.924095, p 1.000000)
+ 126 STN  9 TRANSMIT : SA  9 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 126 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 127 CRA optimal p-persistence: n 1 p 1.000000
+ 127 STN  1 PK  ARRIVAL: pk (num   3, arv 126.805620 sarv  127 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  127,   -1, 0)
+ 127 STN  1 NEXT INTARV: next-pk 4 Next time 126.8056 ms   1.0144 ia 3.890575
+ 127 STN  1 NEXT PK ARV: next-pk 4 Next time 130.6962 ms   1.0456
+ 127 STN  1 CRA optimal p-persistence: wait  0 (u 0.612219, p 1.000000)
+ 127 STN  1 TRANSMIT : SA  1 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 127 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 131 CRA optimal p-persistence: n 3 p 0.333333
+ 131 STN  1 PK  ARRIVAL: pk (num   4, arv 130.696195 sarv  131 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  131,   -1, 0)
+ 131 STN  1 NEXT INTARV: next-pk 5 Next time 130.6962 ms   1.0456 ia 18.035332
+ 131 STN  1 NEXT PK ARV: next-pk 5 Next time 148.7315 ms   1.1899
+ 131 STN  8 PK  ARRIVAL: pk (num   3, arv 130.245578 sarv  131 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  131,   -1, 0)
+ 131 STN  8 NEXT INTARV: next-pk 4 Next time 130.2456 ms   1.0420 ia 7.634608
+ 131 STN  8 NEXT PK ARV: next-pk 4 Next time 137.8802 ms   1.1030
+ 131 STN  9 PK  ARRIVAL: pk (num   5, arv 130.285945 sarv  131 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  131,   -1, 0)
+ 131 STN  9 NEXT INTARV: next-pk 6 Next time 130.2859 ms   1.0423 ia 14.878958
+ 131 STN  9 NEXT PK ARV: next-pk 6 Next time 145.1649 ms   1.1613
+ 131 STN  1 CRA optimal p-persistence: wait  1 (u 0.615537, p 0.333333)
+ 131 STN  8 CRA optimal p-persistence: wait  1 (u 0.455270, p 0.333333)
+ 131 STN  9 CRA optimal p-persistence: wait  1 (u 0.561318, p 0.333333)
+ 132 CRA optimal p-persistence: n 3 p 0.333333
+ 132 STN  1 CRA optimal p-persistence: wait  1 (u 0.480617, p 0.333333)
+ 132 STN  8 CRA optimal p-persistence: wait  0 (u 0.234326, p 0.333333)
+ 132 STN  8 TRANSMIT : SA  8 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 132 STN  9 CRA optimal p-persistence: wait  1 (u 0.413850, p 0.333333)
+ 132 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 133 CRA optimal p-persistence: n 2 p 0.500000
+ 133 STN  1 CRA optimal p-persistence: wait  0 (u 0.179601, p 0.500000)
+ 133 STN  1 TRANSMIT : SA  1 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 133 STN  9 CRA optimal p-persistence: wait  0 (u 0.136523, p 0.500000)
+ 133 STN  9 TRANSMIT : SA  9 DA 10 pk   5 channel state  2 stn state (prev I next T) attempts 1
+ 134 CRA optimal p-persistence: n 3 p 0.333333
+ 134 STN  2 PK  ARRIVAL: pk (num   4, arv 133.027279 sarv  134 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  134,   -1, 0)
+ 134 STN  2 NEXT INTARV: next-pk 5 Next time 133.0273 ms   1.0642 ia 24.055206
+ 134 STN  2 NEXT PK ARV: next-pk 5 Next time 157.0825 ms   1.2567
+ 134 STN  1 CRA optimal p-persistence: wait  1 (u 0.960982, p 0.333333)
+ 134 STN  1 COLLISION: SA -1 DA -1 pk   4 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 134 STN  2 CRA optimal p-persistence: wait  0 (u 0.013406, p 0.333333)
+ 134 STN  2 TRANSMIT : SA  2 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 134 STN  9 CRA optimal p-persistence: wait  1 (u 0.926174, p 0.333333)
+ 134 STN  9 COLLISION: SA  2 DA 10 pk   5 channel state  1 stn state (prev T next R) attempts 1 wait  1
+ 134 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 135 CRA optimal p-persistence: n 2 p 0.500000
+ 135 STN  1 CRA optimal p-persistence: wait  0 (u 0.066882, p 0.500000)
+ 135 STN  1 TRANSMIT : SA  1 DA 10 pk   4 channel state  1 stn state (prev R next T) attempts 2
+ 135 STN  9 CRA optimal p-persistence: wait  1 (u 0.607355, p 0.500000)
+ 135 STN  9 CRA: wait  1 
+ 135 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 136 CRA optimal p-persistence: n 1 p 1.000000
+ 136 STN  9 CRA optimal p-persistence: wait  0 (u 0.480573, p 1.000000)
+ 136 STN  9 TRANSMIT : SA  9 DA 10 pk   5 channel state  1 stn state (prev R next T) attempts 2
+ 136 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 138 CRA optimal p-persistence: n 1 p 1.000000
+ 138 STN  8 PK  ARRIVAL: pk (num   4, arv 137.880186 sarv  138 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  138,   -1, 0)
+ 138 STN  8 NEXT INTARV: next-pk 5 Next time 137.8802 ms   1.1030 ia 12.887971
+ 138 STN  8 NEXT PK ARV: next-pk 5 Next time 150.7682 ms   1.2061
+ 138 STN  8 CRA optimal p-persistence: wait  0 (u 0.163646, p 1.000000)
+ 138 STN  8 TRANSMIT : SA  8 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 138 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 141 CRA optimal p-persistence: n 1 p 1.000000
+ 141 STN  5 PK  ARRIVAL: pk (num   2, arv 140.182074 sarv  141 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  141,   -1, 0)
+ 141 STN  5 NEXT INTARV: next-pk 3 Next time 140.1821 ms   1.1215 ia 28.240206
+ 141 STN  5 NEXT PK ARV: next-pk 3 Next time 168.4223 ms   1.3474
+ 141 STN  5 CRA optimal p-persistence: wait  0 (u 0.023315, p 1.000000)
+ 141 STN  5 TRANSMIT : SA  5 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 141 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 146 CRA optimal p-persistence: n 1 p 1.000000
+ 146 STN  9 PK  ARRIVAL: pk (num   6, arv 145.164903 sarv  146 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  146,   -1, 0)
+ 146 STN  9 NEXT INTARV: next-pk 7 Next time 145.1649 ms   1.1613 ia 11.815373
+ 146 STN  9 NEXT PK ARV: next-pk 7 Next time 156.9803 ms   1.2558
+ 146 STN  9 CRA optimal p-persistence: wait  0 (u 0.773893, p 1.000000)
+ 146 STN  9 TRANSMIT : SA  9 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 146 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 149 CRA optimal p-persistence: n 1 p 1.000000
+ 149 STN  1 PK  ARRIVAL: pk (num   5, arv 148.731527 sarv  149 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  149,   -1, 0)
+ 149 STN  1 NEXT INTARV: next-pk 6 Next time 148.7315 ms   1.1899 ia 74.379295
+ 149 STN  1 NEXT PK ARV: next-pk 6 Next time 223.1108 ms   1.7849
+ 149 STN  1 CRA optimal p-persistence: wait  0 (u 0.752525, p 1.000000)
+ 149 STN  1 TRANSMIT : SA  1 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 149 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 150 CRA optimal p-persistence: n 1 p 1.000000
+ 150 STN  0 PK  ARRIVAL: pk (num   1, arv 149.548527 sarv  150 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  150,   -1, 0)
+ 150 STN  0 NEXT INTARV: next-pk 2 Next time 149.5485 ms   1.1964 ia 33.824654
+ 150 STN  0 NEXT PK ARV: next-pk 2 Next time 183.3732 ms   1.4670
+ 150 STN  0 CRA optimal p-persistence: wait  0 (u 0.173208, p 1.000000)
+ 150 STN  0 TRANSMIT : SA  0 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 150 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 151 CRA optimal p-persistence: n 1 p 1.000000
+ 151 STN  8 PK  ARRIVAL: pk (num   5, arv 150.768157 sarv  151 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  151,   -1, 0)
+ 151 STN  8 NEXT INTARV: next-pk 6 Next time 150.7682 ms   1.2061 ia 28.738602
+ 151 STN  8 NEXT PK ARV: next-pk 6 Next time 179.5068 ms   1.4361
+ 151 STN  8 CRA optimal p-persistence: wait  0 (u 0.330830, p 1.000000)
+ 151 STN  8 TRANSMIT : SA  8 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 151 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 157 CRA optimal p-persistence: n 1 p 1.000000
+ 157 STN  9 PK  ARRIVAL: pk (num   7, arv 156.980276 sarv  157 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  157,   -1, 0)
+ 157 STN  9 NEXT INTARV: next-pk 8 Next time 156.9803 ms   1.2558 ia 0.638715
+ 157 STN  9 NEXT PK ARV: next-pk 8 Next time 157.6190 ms   1.2610
+ 157 STN  9 CRA optimal p-persistence: wait  0 (u 0.731270, p 1.000000)
+ 157 STN  9 TRANSMIT : SA  9 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 157 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 158 CRA optimal p-persistence: n 2 p 0.500000
+ 158 STN  2 PK  ARRIVAL: pk (num   5, arv 157.082486 sarv  158 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  158,   -1, 0)
+ 158 STN  2 NEXT INTARV: next-pk 6 Next time 157.0825 ms   1.2567 ia 1.555986
+ 158 STN  2 NEXT PK ARV: next-pk 6 Next time 158.6385 ms   1.2691
+ 158 STN  9 PK  ARRIVAL: pk (num   8, arv 157.618991 sarv  158 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  158,   -1, 0)
+ 158 STN  9 NEXT INTARV: next-pk 9 Next time 157.6190 ms   1.2610 ia 30.843420
+ 158 STN  9 NEXT PK ARV: next-pk 9 Next time 188.4624 ms   1.5077
+ 158 STN  2 CRA optimal p-persistence: wait  0 (u 0.272846, p 0.500000)
+ 158 STN  2 TRANSMIT : SA  2 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 158 STN  9 CRA optimal p-persistence: wait  0 (u 0.443644, p 0.500000)
+ 158 STN  9 TRANSMIT : SA  9 DA 10 pk   8 channel state  2 stn state (prev I next T) attempts 1
+ 159 CRA optimal p-persistence: n 2 p 0.500000
+ 159 STN  2 PK  ARRIVAL: pk (num   6, arv 158.638471 sarv  159 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  5,  158,  158, 1)  1 (  6,  159,   -1, 0)
+ 159 STN  2 NEXT INTARV: next-pk 7 Next time 158.6385 ms   1.2691 ia 68.908257
+ 159 STN  2 NEXT PK ARV: next-pk 7 Next time 227.5467 ms   1.8204
+ 159 STN  2 CRA optimal p-persistence: wait  0 (u 0.165543, p 0.500000)
+ 159 STN  2 COLLISION: SA -1 DA -1 pk   5 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 159 STN  9 CRA optimal p-persistence: wait  1 (u 0.928494, p 0.500000)
+ 159 STN  9 COLLISION: SA -1 DA -1 pk   8 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 160 CRA optimal p-persistence: n 3 p 0.333333
+ 160 STN  6 PK  ARRIVAL: pk (num   3, arv 159.224307 sarv  160 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  160,   -1, 0)
+ 160 STN  6 NEXT INTARV: next-pk 4 Next time 159.2243 ms   1.2738 ia 53.281475
+ 160 STN  6 NEXT PK ARV: next-pk 4 Next time 212.5058 ms   1.7000
+ 160 STN  2 CRA optimal p-persistence: wait  1 (u 0.368264, p 0.333333)
+ 160 STN  2 CRA: wait  1 
+ 160 STN  6 CRA optimal p-persistence: wait  1 (u 0.535100, p 0.333333)
+ 160 STN  9 CRA optimal p-persistence: wait  1 (u 0.960970, p 0.333333)
+ 160 STN  9 CRA: wait  1 
+ 161 CRA optimal p-persistence: n 3 p 0.333333
+ 161 STN  2 CRA optimal p-persistence: wait  1 (u 0.898822, p 0.333333)
+ 161 STN  2 CRA: wait  1 
+ 161 STN  6 CRA optimal p-persistence: wait  0 (u 0.119516, p 0.333333)
+ 161 STN  6 TRANSMIT : SA  6 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 161 STN  9 CRA optimal p-persistence: wait  1 (u 0.718290, p 0.333333)
+ 161 STN  9 CRA: wait  1 
+ 161 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 162 CRA optimal p-persistence: n 2 p 0.500000
+ 162 STN  2 CRA optimal p-persistence: wait  1 (u 0.817484, p 0.500000)
+ 162 STN  2 CRA: wait  1 
+ 162 STN  9 CRA optimal p-persistence: wait  1 (u 0.627313, p 0.500000)
+ 162 STN  9 CRA: wait  1 
+ 163 CRA optimal p-persistence: n 2 p 0.500000
+ 163 STN  2 CRA optimal p-persistence: wait  0 (u 0.065384, p 0.500000)
+ 163 STN  2 TRANSMIT : SA  2 DA 10 pk   5 channel state  1 stn state (prev R next T) attempts 2
+ 163 STN  9 CRA optimal p-persistence: wait  0 (u 0.378158, p 0.500000)
+ 163 STN  9 TRANSMIT : SA  9 DA 10 pk   8 channel state  2 stn state (prev R next T) attempts 2
+ 164 CRA optimal p-persistence: n 2 p 0.500000
+ 164 STN  2 CRA optimal p-persistence: wait  1 (u 0.536524, p 0.500000)
+ 164 STN  2 COLLISION: SA -1 DA -1 pk   5 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 164 STN  9 CRA optimal p-persistence: wait  1 (u 0.891273, p 0.500000)
+ 164 STN  9 COLLISION: SA -1 DA -1 pk   8 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 165 CRA optimal p-persistence: n 2 p 0.500000
+ 165 STN  2 CRA optimal p-persistence: wait  0 (u 0.103375, p 0.500000)
+ 165 STN  2 TRANSMIT : SA  2 DA 10 pk   5 channel state  1 stn state (prev R next T) attempts 3
+ 165 STN  9 CRA optimal p-persistence: wait  1 (u 0.831948, p 0.500000)
+ 165 STN  9 CRA: wait  1 
+ 165 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  6,  159,   -1, 0)
+ 166 CRA optimal p-persistence: n 2 p 0.500000
+ 166 STN  2 CRA optimal p-persistence: wait  0 (u 0.331410, p 0.500000)
+ 166 STN  2 TRANSMIT : SA  2 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 166 STN  9 CRA optimal p-persistence: wait  1 (u 0.711181, p 0.500000)
+ 166 STN  9 CRA: wait  1 
+ 166 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 167 CRA optimal p-persistence: n 1 p 1.000000
+ 167 STN  9 CRA optimal p-persistence: wait  0 (u 0.433395, p 1.000000)
+ 167 STN  9 TRANSMIT : SA  9 DA 10 pk   8 channel state  1 stn state (prev R next T) attempts 3
+ 167 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 169 CRA optimal p-persistence: n 1 p 1.000000
+ 169 STN  5 PK  ARRIVAL: pk (num   3, arv 168.422279 sarv  169 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  169,   -1, 0)
+ 169 STN  5 NEXT INTARV: next-pk 4 Next time 168.4223 ms   1.3474 ia 8.081467
+ 169 STN  5 NEXT PK ARV: next-pk 4 Next time 176.5037 ms   1.4120
+ 169 STN  5 CRA optimal p-persistence: wait  0 (u 0.585544, p 1.000000)
+ 169 STN  5 TRANSMIT : SA  5 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 169 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 177 CRA optimal p-persistence: n 1 p 1.000000
+ 177 STN  5 PK  ARRIVAL: pk (num   4, arv 176.503746 sarv  177 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  177,   -1, 0)
+ 177 STN  5 NEXT INTARV: next-pk 5 Next time 176.5037 ms   1.4120 ia 4.431047
+ 177 STN  5 NEXT PK ARV: next-pk 5 Next time 180.9348 ms   1.4475
+ 177 STN  5 CRA optimal p-persistence: wait  0 (u 0.905175, p 1.000000)
+ 177 STN  5 TRANSMIT : SA  5 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 177 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 180 CRA optimal p-persistence: n 1 p 1.000000
+ 180 STN  8 PK  ARRIVAL: pk (num   6, arv 179.506758 sarv  180 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  180,   -1, 0)
+ 180 STN  8 NEXT INTARV: next-pk 7 Next time 179.5068 ms   1.4361 ia 28.535097
+ 180 STN  8 NEXT PK ARV: next-pk 7 Next time 208.0419 ms   1.6643
+ 180 STN  8 CRA optimal p-persistence: wait  0 (u 0.474895, p 1.000000)
+ 180 STN  8 TRANSMIT : SA  8 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 180 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 181 CRA optimal p-persistence: n 1 p 1.000000
+ 181 STN  5 PK  ARRIVAL: pk (num   5, arv 180.934793 sarv  181 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  181,   -1, 0)
+ 181 STN  5 NEXT INTARV: next-pk 6 Next time 180.9348 ms   1.4475 ia 44.783592
+ 181 STN  5 NEXT PK ARV: next-pk 6 Next time 225.7184 ms   1.8057
+ 181 STN  5 CRA optimal p-persistence: wait  0 (u 0.825684, p 1.000000)
+ 181 STN  5 TRANSMIT : SA  5 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 181 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 183 CRA optimal p-persistence: n 1 p 1.000000
+ 183 STN  7 PK  ARRIVAL: pk (num   5, arv 182.129206 sarv  183 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  183,   -1, 0)
+ 183 STN  7 NEXT INTARV: next-pk 6 Next time 182.1292 ms   1.4570 ia 46.970505
+ 183 STN  7 NEXT PK ARV: next-pk 6 Next time 229.0997 ms   1.8328
+ 183 STN  7 CRA optimal p-persistence: wait  0 (u 0.277119, p 1.000000)
+ 183 STN  7 TRANSMIT : SA  7 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 183 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 184 CRA optimal p-persistence: n 1 p 1.000000
+ 184 STN  0 PK  ARRIVAL: pk (num   2, arv 183.373180 sarv  184 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  184,   -1, 0)
+ 184 STN  0 NEXT INTARV: next-pk 3 Next time 183.3732 ms   1.4670 ia 7.850464
+ 184 STN  0 NEXT PK ARV: next-pk 3 Next time 191.2236 ms   1.5298
+ 184 STN  0 CRA optimal p-persistence: wait  0 (u 0.688785, p 1.000000)
+ 184 STN  0 TRANSMIT : SA  0 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 184 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 185 CRA optimal p-persistence: n 1 p 1.000000
+ 185 STN  4 PK  ARRIVAL: pk (num   4, arv 184.220918 sarv  185 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  185,   -1, 0)
+ 185 STN  4 NEXT INTARV: next-pk 5 Next time 184.2209 ms   1.4738 ia 51.565361
+ 185 STN  4 NEXT PK ARV: next-pk 5 Next time 235.7863 ms   1.8863
+ 185 STN  4 CRA optimal p-persistence: wait  0 (u 0.355387, p 1.000000)
+ 185 STN  4 TRANSMIT : SA  4 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 185 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 189 CRA optimal p-persistence: n 1 p 1.000000
+ 189 STN  9 PK  ARRIVAL: pk (num   9, arv 188.462411 sarv  189 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  189,   -1, 0)
+ 189 STN  9 NEXT INTARV: next-pk 10 Next time 188.4624 ms   1.5077 ia 38.576424
+ 189 STN  9 NEXT PK ARV: next-pk 10 Next time 227.0388 ms   1.8163
+ 189 STN  9 CRA optimal p-persistence: wait  0 (u 0.452402, p 1.000000)
+ 189 STN  9 TRANSMIT : SA  9 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 189 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 192 CRA optimal p-persistence: n 1 p 1.000000
+ 192 STN  0 PK  ARRIVAL: pk (num   3, arv 191.223645 sarv  192 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  192,   -1, 0)
+ 192 STN  0 NEXT INTARV: next-pk 4 Next time 191.2236 ms   1.5298 ia 44.442318
+ 192 STN  0 NEXT PK ARV: next-pk 4 Next time 235.6660 ms   1.8853
+ 192 STN  0 CRA optimal p-persistence: wait  0 (u 0.208855, p 1.000000)
+ 192 STN  0 TRANSMIT : SA  0 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 192 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 209 CRA optimal p-persistence: n 1 p 1.000000
+ 209 STN  8 PK  ARRIVAL: pk (num   7, arv 208.041855 sarv  209 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  209,   -1, 0)
+ 209 STN  8 NEXT INTARV: next-pk 8 Next time 208.0419 ms   1.6643 ia 24.437296
+ 209 STN  8 NEXT PK ARV: next-pk 8 Next time 232.4792 ms   1.8598
+ 209 STN  8 CRA optimal p-persistence: wait  0 (u 0.221814, p 1.000000)
+ 209 STN  8 TRANSMIT : SA  8 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 209 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 213 CRA optimal p-persistence: n 1 p 1.000000
+ 213 STN  6 PK  ARRIVAL: pk (num   4, arv 212.505782 sarv  213 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  213,   -1, 0)
+ 213 STN  6 NEXT INTARV: next-pk 5 Next time 212.5058 ms   1.7000 ia 50.046398
+ 213 STN  6 NEXT PK ARV: next-pk 5 Next time 262.5522 ms   2.1004
+ 213 STN  6 CRA optimal p-persistence: wait  0 (u 0.897384, p 1.000000)
+ 213 STN  6 TRANSMIT : SA  6 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 213 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 224 CRA optimal p-persistence: n 1 p 1.000000
+ 224 STN  1 PK  ARRIVAL: pk (num   6, arv 223.110822 sarv  224 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  224,   -1, 0)
+ 224 STN  1 NEXT INTARV: next-pk 7 Next time 223.1108 ms   1.7849 ia 4.503656
+ 224 STN  1 NEXT PK ARV: next-pk 7 Next time 227.6145 ms   1.8209
+ 224 STN  1 CRA optimal p-persistence: wait  0 (u 0.001647, p 1.000000)
+ 224 STN  1 TRANSMIT : SA  1 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 224 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 226 CRA optimal p-persistence: n 1 p 1.000000
+ 226 STN  5 PK  ARRIVAL: pk (num   6, arv 225.718385 sarv  226 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  226,   -1, 0)
+ 226 STN  5 NEXT INTARV: next-pk 7 Next time 225.7184 ms   1.8057 ia 39.886875
+ 226 STN  5 NEXT PK ARV: next-pk 7 Next time 265.6053 ms   2.1248
+ 226 STN  5 CRA optimal p-persistence: wait  0 (u 0.951838, p 1.000000)
+ 226 STN  5 TRANSMIT : SA  5 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 226 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 228 CRA optimal p-persistence: n 3 p 0.333333
+ 228 STN  1 PK  ARRIVAL: pk (num   7, arv 227.614478 sarv  228 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  228,   -1, 0)
+ 228 STN  1 NEXT INTARV: next-pk 8 Next time 227.6145 ms   1.8209 ia 44.542599
+ 228 STN  1 NEXT PK ARV: next-pk 8 Next time 272.1571 ms   2.1773
+ 228 STN  2 PK  ARRIVAL: pk (num   7, arv 227.546728 sarv  228 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  228,   -1, 0)
+ 228 STN  2 NEXT INTARV: next-pk 8 Next time 227.5467 ms   1.8204 ia 10.622232
+ 228 STN  2 NEXT PK ARV: next-pk 8 Next time 238.1690 ms   1.9054
+ 228 STN  9 PK  ARRIVAL: pk (num  10, arv 227.038835 sarv  228 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  228,   -1, 0)
+ 228 STN  9 NEXT INTARV: next-pk 11 Next time 227.0388 ms   1.8163 ia 16.813747
+ 228 STN  9 NEXT PK ARV: next-pk 11 Next time 243.8526 ms   1.9508
+ 228 STN  1 CRA optimal p-persistence: wait  1 (u 0.847379, p 0.333333)
+ 228 STN  2 CRA optimal p-persistence: wait  0 (u 0.135471, p 0.333333)
+ 228 STN  2 TRANSMIT : SA  2 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 228 STN  9 CRA optimal p-persistence: wait  0 (u 0.021839, p 0.333333)
+ 228 STN  9 TRANSMIT : SA  9 DA 10 pk  10 channel state  2 stn state (prev I next T) attempts 1
+ 229 CRA optimal p-persistence: n 3 p 0.333333
+ 229 STN  1 CRA optimal p-persistence: wait  1 (u 0.707497, p 0.333333)
+ 229 STN  2 CRA optimal p-persistence: wait  1 (u 0.488533, p 0.333333)
+ 229 STN  2 COLLISION: SA -1 DA -1 pk   7 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 229 STN  9 CRA optimal p-persistence: wait  0 (u 0.265049, p 0.333333)
+ 229 STN  9 COLLISION: SA -1 DA -1 pk  10 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 230 CRA optimal p-persistence: n 4 p 0.250000
+ 230 STN  7 PK  ARRIVAL: pk (num   6, arv 229.099710 sarv  230 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  230,   -1, 0)
+ 230 STN  7 NEXT INTARV: next-pk 7 Next time 229.0997 ms   1.8328 ia 3.108921
+ 230 STN  7 NEXT PK ARV: next-pk 7 Next time 232.2086 ms   1.8577
+ 230 STN  1 CRA optimal p-persistence: wait  1 (u 0.304450, p 0.250000)
+ 230 STN  2 CRA optimal p-persistence: wait  1 (u 0.279694, p 0.250000)
+ 230 STN  2 CRA: wait  1 
+ 230 STN  7 CRA optimal p-persistence: wait  1 (u 0.750238, p 0.250000)
+ 230 STN  9 CRA optimal p-persistence: wait  1 (u 0.801483, p 0.250000)
+ 230 STN  9 CRA: wait  1 
+ 231 CRA optimal p-persistence: n 4 p 0.250000
+ 231 STN  1 CRA optimal p-persistence: wait  1 (u 0.463637, p 0.250000)
+ 231 STN  2 CRA optimal p-persistence: wait  1 (u 0.746754, p 0.250000)
+ 231 STN  2 CRA: wait  1 
+ 231 STN  7 CRA optimal p-persistence: wait  1 (u 0.903964, p 0.250000)
+ 231 STN  9 CRA optimal p-persistence: wait  1 (u 0.664420, p 0.250000)
+ 231 STN  9 CRA: wait  1 
+ 232 CRA optimal p-persistence: n 4 p 0.250000
+ 232 STN  1 CRA optimal p-persistence: wait  1 (u 0.516410, p 0.250000)
+ 232 STN  2 CRA optimal p-persistence: wait  1 (u 0.392489, p 0.250000)
+ 232 STN  2 CRA: wait  1 
+ 232 STN  7 CRA optimal p-persistence: wait  1 (u 0.514299, p 0.250000)
+ 232 STN  9 CRA optimal p-persistence: wait  0 (u 0.114905, p 0.250000)
+ 232 STN  9 TRANSMIT : SA  9 DA 10 pk  10 channel state  1 stn state (prev R next T) attempts 2
+ 232 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 233 CRA optimal p-persistence: n 4 p 0.250000
+ 233 STN  7 PK  ARRIVAL: pk (num   7, arv 232.208632 sarv  233 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  6,  230,   -1, 0)  1 (  7,  233,   -1, 0)
+ 233 STN  7 NEXT INTARV: next-pk 8 Next time 232.2086 ms   1.8577 ia 13.869079
+ 233 STN  7 NEXT PK ARV: next-pk 8 Next time 246.0777 ms   1.9686
+ 233 STN  8 PK  ARRIVAL: pk (num   8, arv 232.479151 sarv  233 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  233,   -1, 0)
+ 233 STN  8 NEXT INTARV: next-pk 9 Next time 232.4792 ms   1.8598 ia 10.348184
+ 233 STN  8 NEXT PK ARV: next-pk 9 Next time 242.8273 ms   1.9426
+ 233 STN  1 CRA optimal p-persistence: wait  1 (u 0.667434, p 0.250000)
+ 233 STN  2 CRA optimal p-persistence: wait  1 (u 0.671774, p 0.250000)
+ 233 STN  2 CRA: wait  1 
+ 233 STN  7 CRA optimal p-persistence: wait  1 (u 0.629935, p 0.250000)
+ 233 STN  8 CRA optimal p-persistence: wait  0 (u 0.135848, p 0.250000)
+ 233 STN  8 TRANSMIT : SA  8 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 233 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 234 CRA optimal p-persistence: n 3 p 0.333333
+ 234 STN  1 CRA optimal p-persistence: wait  0 (u 0.124131, p 0.333333)
+ 234 STN  1 TRANSMIT : SA  1 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 234 STN  2 CRA optimal p-persistence: wait  1 (u 0.352528, p 0.333333)
+ 234 STN  2 CRA: wait  1 
+ 234 STN  7 CRA optimal p-persistence: wait  0 (u 0.003896, p 0.333333)
+ 234 STN  7 TRANSMIT : SA  7 DA 10 pk   6 channel state  2 stn state (prev I next T) attempts 1
+ 235 CRA optimal p-persistence: n 3 p 0.333333
+ 235 STN  1 CRA optimal p-persistence: wait  0 (u 0.177156, p 0.333333)
+ 235 STN  1 COLLISION: SA -1 DA -1 pk   7 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 235 STN  2 CRA optimal p-persistence: wait  0 (u 0.033481, p 0.333333)
+ 235 STN  2 TRANSMIT : SA  2 DA 10 pk   7 channel state  1 stn state (prev R next T) attempts 2
+ 235 STN  7 CRA optimal p-persistence: wait  1 (u 0.747718, p 0.333333)
+ 235 STN  7 COLLISION: SA  2 DA 10 pk   6 channel state  1 stn state (prev T next R) attempts 1 wait  1
+ 235 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 236 CRA optimal p-persistence: n 4 p 0.250000
+ 236 STN  0 PK  ARRIVAL: pk (num   4, arv 235.665963 sarv  236 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  236,   -1, 0)
+ 236 STN  0 NEXT INTARV: next-pk 5 Next time 235.6660 ms   1.8853 ia 48.421066
+ 236 STN  0 NEXT PK ARV: next-pk 5 Next time 284.0870 ms   2.2727
+ 236 STN  4 PK  ARRIVAL: pk (num   5, arv 235.786279 sarv  236 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  236,   -1, 0)
+ 236 STN  4 NEXT INTARV: next-pk 6 Next time 235.7863 ms   1.8863 ia 47.494030
+ 236 STN  4 NEXT PK ARV: next-pk 6 Next time 283.2803 ms   2.2662
+ 236 STN  0 CRA optimal p-persistence: wait  1 (u 0.870795, p 0.250000)
+ 236 STN  1 CRA optimal p-persistence: wait  1 (u 0.332533, p 0.250000)
+ 236 STN  1 CRA: wait  1 
+ 236 STN  4 CRA optimal p-persistence: wait  1 (u 0.375073, p 0.250000)
+ 236 STN  7 CRA optimal p-persistence: wait  1 (u 0.548432, p 0.250000)
+ 236 STN  7 CRA: wait  1 
+ 237 CRA optimal p-persistence: n 4 p 0.250000
+ 237 STN  0 CRA optimal p-persistence: wait  0 (u 0.233457, p 0.250000)
+ 237 STN  0 TRANSMIT : SA  0 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 237 STN  1 CRA optimal p-persistence: wait  0 (u 0.059277, p 0.250000)
+ 237 STN  1 TRANSMIT : SA  1 DA 10 pk   7 channel state  2 stn state (prev R next T) attempts 2
+ 237 STN  4 CRA optimal p-persistence: wait  1 (u 0.729861, p 0.250000)
+ 237 STN  7 CRA optimal p-persistence: wait  1 (u 0.699624, p 0.250000)
+ 237 STN  7 CRA: wait  1 
+ 238 CRA optimal p-persistence: n 4 p 0.250000
+ 238 STN  0 CRA optimal p-persistence: wait  1 (u 0.692269, p 0.250000)
+ 238 STN  0 COLLISION: SA -1 DA -1 pk   4 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 238 STN  1 CRA optimal p-persistence: wait  0 (u 0.145842, p 0.250000)
+ 238 STN  1 COLLISION: SA -1 DA -1 pk   7 channel state  0 stn state (prev T next R) attempts 2 wait  0
+ 238 STN  4 CRA optimal p-persistence: wait  1 (u 0.655813, p 0.250000)
+ 238 STN  7 CRA optimal p-persistence: wait  1 (u 0.372668, p 0.250000)
+ 238 STN  7 CRA: wait  1 
+ 239 CRA optimal p-persistence: n 5 p 0.200000
+ 239 STN  2 PK  ARRIVAL: pk (num   8, arv 238.168960 sarv  239 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  239,   -1, 0)
+ 239 STN  2 NEXT INTARV: next-pk 9 Next time 238.1690 ms   1.9054 ia 93.888939
+ 239 STN  2 NEXT PK ARV: next-pk 9 Next time 332.0579 ms   2.6565
+ 239 STN  0 CRA optimal p-persistence: wait  0 (u 0.063117, p 0.200000)
+ 239 STN  0 TRANSMIT : SA  0 DA 10 pk   4 channel state  1 stn state (prev R next T) attempts 2
+ 239 STN  1 CRA optimal p-persistence: wait  1 (u 0.803846, p 0.200000)
+ 239 STN  1 CRA: wait  1 
+ 239 STN  2 CRA optimal p-persistence: wait  1 (u 0.986340, p 0.200000)
+ 239 STN  4 CRA optimal p-persistence: wait  0 (u 0.091815, p 0.200000)
+ 239 STN  4 TRANSMIT : SA  4 DA 10 pk   5 channel state  2 stn state (prev I next T) attempts 1
+ 239 STN  7 CRA optimal p-persistence: wait  1 (u 0.406176, p 0.200000)
+ 239 STN  7 CRA: wait  1 
+ 240 CRA optimal p-persistence: n 5 p 0.200000
+ 240 STN  0 CRA optimal p-persistence: wait  1 (u 0.572821, p 0.200000)
+ 240 STN  0 COLLISION: SA -1 DA -1 pk   4 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 240 STN  1 CRA optimal p-persistence: wait  1 (u 0.889559, p 0.200000)
+ 240 STN  1 CRA: wait  1 
+ 240 STN  2 CRA optimal p-persistence: wait  1 (u 0.271770, p 0.200000)
+ 240 STN  4 CRA optimal p-persistence: wait  1 (u 0.208416, p 0.200000)
+ 240 STN  4 COLLISION: SA -1 DA -1 pk   5 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 240 STN  7 CRA optimal p-persistence: wait  1 (u 0.716452, p 0.200000)
+ 240 STN  7 CRA: wait  1 
+ 241 CRA optimal p-persistence: n 5 p 0.200000
+ 241 STN  0 CRA optimal p-persistence: wait  1 (u 0.212127, p 0.200000)
+ 241 STN  0 CRA: wait  1 
+ 241 STN  1 CRA optimal p-persistence: wait  1 (u 0.416516, p 0.200000)
+ 241 STN  1 CRA: wait  1 
+ 241 STN  2 CRA optimal p-persistence: wait  1 (u 0.396976, p 0.200000)
+ 241 STN  4 CRA optimal p-persistence: wait  1 (u 0.290500, p 0.200000)
+ 241 STN  4 CRA: wait  1 
+ 241 STN  7 CRA optimal p-persistence: wait  0 (u 0.016940, p 0.200000)
+ 241 STN  7 TRANSMIT : SA  7 DA 10 pk   6 channel state  1 stn state (prev R next T) attempts 2
+ 241 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  7,  233,   -1, 0)
+ 242 CRA optimal p-persistence: n 5 p 0.200000
+ 242 STN  0 CRA optimal p-persistence: wait  1 (u 0.324762, p 0.200000)
+ 242 STN  0 CRA: wait  1 
+ 242 STN  1 CRA optimal p-persistence: wait  1 (u 0.344876, p 0.200000)
+ 242 STN  1 CRA: wait  1 
+ 242 STN  2 CRA optimal p-persistence: wait  1 (u 0.525858, p 0.200000)
+ 242 STN  4 CRA optimal p-persistence: wait  1 (u 0.805616, p 0.200000)
+ 242 STN  4 CRA: wait  1 
+ 242 STN  7 CRA optimal p-persistence: wait  0 (u 0.135643, p 0.200000)
+ 242 STN  7 TRANSMIT : SA  7 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 242 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 243 CRA optimal p-persistence: n 5 p 0.200000
+ 243 STN  8 PK  ARRIVAL: pk (num   9, arv 242.827335 sarv  243 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  243,   -1, 0)
+ 243 STN  8 NEXT INTARV: next-pk 10 Next time 242.8273 ms   1.9426 ia 70.137703
+ 243 STN  8 NEXT PK ARV: next-pk 10 Next time 312.9650 ms   2.5037
+ 243 STN  0 CRA optimal p-persistence: wait  1 (u 0.888382, p 0.200000)
+ 243 STN  0 CRA: wait  1 
+ 243 STN  1 CRA optimal p-persistence: wait  1 (u 0.320413, p 0.200000)
+ 243 STN  1 CRA: wait  1 
+ 243 STN  2 CRA optimal p-persistence: wait  0 (u 0.003734, p 0.200000)
+ 243 STN  2 TRANSMIT : SA  2 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 243 STN  4 CRA optimal p-persistence: wait  1 (u 0.709110, p 0.200000)
+ 243 STN  4 CRA: wait  1 
+ 243 STN  8 CRA optimal p-persistence: wait  1 (u 0.490721, p 0.200000)
+ 243 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 244 CRA optimal p-persistence: n 5 p 0.200000
+ 244 STN  9 PK  ARRIVAL: pk (num  11, arv 243.852582 sarv  244 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11,  244,   -1, 0)
+ 244 STN  9 NEXT INTARV: next-pk 12 Next time 243.8526 ms   1.9508 ia 33.317875
+ 244 STN  9 NEXT PK ARV: next-pk 12 Next time 277.1705 ms   2.2174
+ 244 STN  0 CRA optimal p-persistence: wait  1 (u 0.505139, p 0.200000)
+ 244 STN  0 CRA: wait  1 
+ 244 STN  1 CRA optimal p-persistence: wait  1 (u 0.705304, p 0.200000)
+ 244 STN  1 CRA: wait  1 
+ 244 STN  4 CRA optimal p-persistence: wait  1 (u 0.924248, p 0.200000)
+ 244 STN  4 CRA: wait  1 
+ 244 STN  8 CRA optimal p-persistence: wait  0 (u 0.114050, p 0.200000)
+ 244 STN  8 TRANSMIT : SA  8 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 244 STN  9 CRA optimal p-persistence: wait  1 (u 0.841670, p 0.200000)
+ 244 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 245 CRA optimal p-persistence: n 4 p 0.250000
+ 245 STN  0 CRA optimal p-persistence: wait  1 (u 0.978948, p 0.250000)
+ 245 STN  0 CRA: wait  1 
+ 245 STN  1 CRA optimal p-persistence: wait  1 (u 0.593634, p 0.250000)
+ 245 STN  1 CRA: wait  1 
+ 245 STN  4 CRA optimal p-persistence: wait  0 (u 0.202854, p 0.250000)
+ 245 STN  4 TRANSMIT : SA  4 DA 10 pk   5 channel state  1 stn state (prev R next T) attempts 2
+ 245 STN  9 CRA optimal p-persistence: wait  1 (u 0.320319, p 0.250000)
+ 245 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 246 CRA optimal p-persistence: n 3 p 0.333333
+ 246 STN  0 CRA optimal p-persistence: wait  1 (u 0.687709, p 0.333333)
+ 246 STN  0 CRA: wait  1 
+ 246 STN  1 CRA optimal p-persistence: wait  0 (u 0.260499, p 0.333333)
+ 246 STN  1 TRANSMIT : SA  1 DA 10 pk   7 channel state  1 stn state (prev R next T) attempts 3
+ 246 STN  9 CRA optimal p-persistence: wait  1 (u 0.720133, p 0.333333)
+ 246 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 247 CRA optimal p-persistence: n 3 p 0.333333
+ 247 STN  7 PK  ARRIVAL: pk (num   8, arv 246.077710 sarv  247 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  247,   -1, 0)
+ 247 STN  7 NEXT INTARV: next-pk 9 Next time 246.0777 ms   1.9686 ia 9.260708
+ 247 STN  7 NEXT PK ARV: next-pk 9 Next time 255.3384 ms   2.0427
+ 247 STN  0 CRA optimal p-persistence: wait  1 (u 0.778636, p 0.333333)
+ 247 STN  0 CRA: wait  1 
+ 247 STN  7 CRA optimal p-persistence: wait  1 (u 0.851598, p 0.333333)
+ 247 STN  9 CRA optimal p-persistence: wait  0 (u 0.167618, p 0.333333)
+ 247 STN  9 TRANSMIT : SA  9 DA 10 pk  11 channel state  1 stn state (prev I next T) attempts 1
+ 247 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 248 CRA optimal p-persistence: n 2 p 0.500000
+ 248 STN  0 CRA optimal p-persistence: wait  1 (u 0.810117, p 0.500000)
+ 248 STN  0 CRA: wait  1 
+ 248 STN  7 CRA optimal p-persistence: wait  1 (u 0.559147, p 0.500000)
+ 249 CRA optimal p-persistence: n 2 p 0.500000
+ 249 STN  0 CRA optimal p-persistence: wait  0 (u 0.004216, p 0.500000)
+ 249 STN  0 TRANSMIT : SA  0 DA 10 pk   4 channel state  1 stn state (prev R next T) attempts 3
+ 249 STN  7 CRA optimal p-persistence: wait  1 (u 0.710426, p 0.500000)
+ 249 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 250 CRA optimal p-persistence: n 1 p 1.000000
+ 250 STN  7 CRA optimal p-persistence: wait  0 (u 0.461583, p 1.000000)
+ 250 STN  7 TRANSMIT : SA  7 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 250 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 256 CRA optimal p-persistence: n 1 p 1.000000
+ 256 STN  7 PK  ARRIVAL: pk (num   9, arv 255.338418 sarv  256 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  256,   -1, 0)
+ 256 STN  7 NEXT INTARV: next-pk 10 Next time 255.3384 ms   2.0427 ia 60.997936
+ 256 STN  7 NEXT PK ARV: next-pk 10 Next time 316.3364 ms   2.5307
+ 256 STN  7 CRA optimal p-persistence: wait  0 (u 0.804521, p 1.000000)
+ 256 STN  7 TRANSMIT : SA  7 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 256 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 263 CRA optimal p-persistence: n 1 p 1.000000
+ 263 STN  6 PK  ARRIVAL: pk (num   5, arv 262.552180 sarv  263 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  263,   -1, 0)
+ 263 STN  6 NEXT INTARV: next-pk 6 Next time 262.5522 ms   2.1004 ia 35.539951
+ 263 STN  6 NEXT PK ARV: next-pk 6 Next time 298.0921 ms   2.3847
+ 263 STN  6 CRA optimal p-persistence: wait  0 (u 0.908042, p 1.000000)
+ 263 STN  6 TRANSMIT : SA  6 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 263 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 266 CRA optimal p-persistence: n 1 p 1.000000
+ 266 STN  5 PK  ARRIVAL: pk (num   7, arv 265.605260 sarv  266 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  266,   -1, 0)
+ 266 STN  5 NEXT INTARV: next-pk 8 Next time 265.6053 ms   2.1248 ia 6.596361
+ 266 STN  5 NEXT PK ARV: next-pk 8 Next time 272.2016 ms   2.1776
+ 266 STN  5 CRA optimal p-persistence: wait  0 (u 0.231221, p 1.000000)
+ 266 STN  5 TRANSMIT : SA  5 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 266 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 269 CRA optimal p-persistence: n 1 p 1.000000
+ 269 STN  3 PK  ARRIVAL: pk (num   6, arv 268.021194 sarv  269 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  269,   -1, 0)
+ 269 STN  3 NEXT INTARV: next-pk 7 Next time 268.0212 ms   2.1442 ia 65.437485
+ 269 STN  3 NEXT PK ARV: next-pk 7 Next time 333.4587 ms   2.6677
+ 269 STN  3 CRA optimal p-persistence: wait  0 (u 0.216880, p 1.000000)
+ 269 STN  3 TRANSMIT : SA  3 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 269 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 273 CRA optimal p-persistence: n 2 p 0.500000
+ 273 STN  1 PK  ARRIVAL: pk (num   8, arv 272.157077 sarv  273 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  273,   -1, 0)
+ 273 STN  1 NEXT INTARV: next-pk 9 Next time 272.1571 ms   2.1773 ia 69.707260
+ 273 STN  1 NEXT PK ARV: next-pk 9 Next time 341.8643 ms   2.7349
+ 273 STN  5 PK  ARRIVAL: pk (num   8, arv 272.201621 sarv  273 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  273,   -1, 0)
+ 273 STN  5 NEXT INTARV: next-pk 9 Next time 272.2016 ms   2.1776 ia 0.759370
+ 273 STN  5 NEXT PK ARV: next-pk 9 Next time 272.9610 ms   2.1837
+ 273 STN  5 PK  ARRIVAL: pk (num   9, arv 272.960991 sarv  273 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  8,  273,   -1, 0)  1 (  9,  273,   -1, 0)
+ 273 STN  5 NEXT INTARV: next-pk 10 Next time 272.9610 ms   2.1837 ia 14.518630
+ 273 STN  5 NEXT PK ARV: next-pk 10 Next time 287.4796 ms   2.2998
+ 273 STN  1 CRA optimal p-persistence: wait  0 (u 0.204763, p 0.500000)
+ 273 STN  1 TRANSMIT : SA  1 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 273 STN  5 CRA optimal p-persistence: wait  0 (u 0.045009, p 0.500000)
+ 273 STN  5 TRANSMIT : SA  5 DA 10 pk   8 channel state  2 stn state (prev I next T) attempts 1
+ 274 CRA optimal p-persistence: n 2 p 0.500000
+ 274 STN  1 CRA optimal p-persistence: wait  0 (u 0.176900, p 0.500000)
+ 274 STN  1 COLLISION: SA -1 DA -1 pk   8 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 274 STN  5 CRA optimal p-persistence: wait  1 (u 0.716745, p 0.500000)
+ 274 STN  5 COLLISION: SA -1 DA -1 pk   8 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 275 CRA optimal p-persistence: n 2 p 0.500000
+ 275 STN  1 CRA optimal p-persistence: wait  1 (u 0.550661, p 0.500000)
+ 275 STN  1 CRA: wait  1 
+ 275 STN  5 CRA optimal p-persistence: wait  0 (u 0.439523, p 0.500000)
+ 275 STN  5 TRANSMIT : SA  5 DA 10 pk   8 channel state  1 stn state (prev R next T) attempts 2
+ 275 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  9,  273,   -1, 0)
+ 276 CRA optimal p-persistence: n 2 p 0.500000
+ 276 STN  1 CRA optimal p-persistence: wait  1 (u 0.608705, p 0.500000)
+ 276 STN  1 CRA: wait  1 
+ 276 STN  5 CRA optimal p-persistence: wait  1 (u 0.585853, p 0.500000)
+ 277 CRA optimal p-persistence: n 2 p 0.500000
+ 277 STN  1 CRA optimal p-persistence: wait  0 (u 0.345834, p 0.500000)
+ 277 STN  1 TRANSMIT : SA  1 DA 10 pk   8 channel state  1 stn state (prev R next T) attempts 2
+ 277 STN  5 CRA optimal p-persistence: wait  1 (u 0.572899, p 0.500000)
+ 277 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 278 CRA optimal p-persistence: n 2 p 0.500000
+ 278 STN  9 PK  ARRIVAL: pk (num  12, arv 277.170457 sarv  278 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12,  278,   -1, 0)
+ 278 STN  9 NEXT INTARV: next-pk 13 Next time 277.1705 ms   2.2174 ia 26.654181
+ 278 STN  9 NEXT PK ARV: next-pk 13 Next time 303.8246 ms   2.4306
+ 278 STN  5 CRA optimal p-persistence: wait  0 (u 0.182164, p 0.500000)
+ 278 STN  5 TRANSMIT : SA  5 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 278 STN  9 CRA optimal p-persistence: wait  0 (u 0.170136, p 0.500000)
+ 278 STN  9 TRANSMIT : SA  9 DA 10 pk  12 channel state  2 stn state (prev I next T) attempts 1
+ 279 CRA optimal p-persistence: n 2 p 0.500000
+ 279 STN  5 CRA optimal p-persistence: wait  0 (u 0.344534, p 0.500000)
+ 279 STN  5 COLLISION: SA -1 DA -1 pk   9 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 279 STN  9 CRA optimal p-persistence: wait  1 (u 0.798217, p 0.500000)
+ 279 STN  9 COLLISION: SA -1 DA -1 pk  12 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 280 CRA optimal p-persistence: n 2 p 0.500000
+ 280 STN  5 CRA optimal p-persistence: wait  1 (u 0.672720, p 0.500000)
+ 280 STN  5 CRA: wait  1 
+ 280 STN  9 CRA optimal p-persistence: wait  0 (u 0.223092, p 0.500000)
+ 280 STN  9 TRANSMIT : SA  9 DA 10 pk  12 channel state  1 stn state (prev R next T) attempts 2
+ 280 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 281 CRA optimal p-persistence: n 1 p 1.000000
+ 281 STN  5 CRA optimal p-persistence: wait  0 (u 0.981888, p 1.000000)
+ 281 STN  5 TRANSMIT : SA  5 DA 10 pk   9 channel state  1 stn state (prev R next T) attempts 2
+ 281 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 284 CRA optimal p-persistence: n 1 p 1.000000
+ 284 STN  4 PK  ARRIVAL: pk (num   6, arv 283.280309 sarv  284 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  284,   -1, 0)
+ 284 STN  4 NEXT INTARV: next-pk 7 Next time 283.2803 ms   2.2662 ia 70.642197
+ 284 STN  4 NEXT PK ARV: next-pk 7 Next time 353.9225 ms   2.8314
+ 284 STN  4 CRA optimal p-persistence: wait  0 (u 0.504131, p 1.000000)
+ 284 STN  4 TRANSMIT : SA  4 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 284 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 285 CRA optimal p-persistence: n 1 p 1.000000
+ 285 STN  0 PK  ARRIVAL: pk (num   5, arv 284.087029 sarv  285 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  285,   -1, 0)
+ 285 STN  0 NEXT INTARV: next-pk 6 Next time 284.0870 ms   2.2727 ia 6.220788
+ 285 STN  0 NEXT PK ARV: next-pk 6 Next time 290.3078 ms   2.3225
+ 285 STN  0 CRA optimal p-persistence: wait  0 (u 0.062522, p 1.000000)
+ 285 STN  0 TRANSMIT : SA  0 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 285 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 288 CRA optimal p-persistence: n 1 p 1.000000
+ 288 STN  5 PK  ARRIVAL: pk (num  10, arv 287.479621 sarv  288 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  288,   -1, 0)
+ 288 STN  5 NEXT INTARV: next-pk 11 Next time 287.4796 ms   2.2998 ia 9.573458
+ 288 STN  5 NEXT PK ARV: next-pk 11 Next time 297.0531 ms   2.3764
+ 288 STN  5 CRA optimal p-persistence: wait  0 (u 0.869597, p 1.000000)
+ 288 STN  5 TRANSMIT : SA  5 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 288 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 291 CRA optimal p-persistence: n 1 p 1.000000
+ 291 STN  0 PK  ARRIVAL: pk (num   6, arv 290.307817 sarv  291 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  291,   -1, 0)
+ 291 STN  0 NEXT INTARV: next-pk 7 Next time 290.3078 ms   2.3225 ia 28.568695
+ 291 STN  0 NEXT PK ARV: next-pk 7 Next time 318.8765 ms   2.5510
+ 291 STN  0 CRA optimal p-persistence: wait  0 (u 0.088720, p 1.000000)
+ 291 STN  0 TRANSMIT : SA  0 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 291 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 298 CRA optimal p-persistence: n 1 p 1.000000
+ 298 STN  5 PK  ARRIVAL: pk (num  11, arv 297.053079 sarv  298 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11,  298,   -1, 0)
+ 298 STN  5 NEXT INTARV: next-pk 12 Next time 297.0531 ms   2.3764 ia 4.508668
+ 298 STN  5 NEXT PK ARV: next-pk 12 Next time 301.5617 ms   2.4125
+ 298 STN  5 CRA optimal p-persistence: wait  0 (u 0.184897, p 1.000000)
+ 298 STN  5 TRANSMIT : SA  5 DA 10 pk  11 channel state  1 stn state (prev I next T) attempts 1
+ 298 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 299 CRA optimal p-persistence: n 1 p 1.000000
+ 299 STN  6 PK  ARRIVAL: pk (num   6, arv 298.092132 sarv  299 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  299,   -1, 0)
+ 299 STN  6 NEXT INTARV: next-pk 7 Next time 298.0921 ms   2.3847 ia 57.719528
+ 299 STN  6 NEXT PK ARV: next-pk 7 Next time 355.8117 ms   2.8465
+ 299 STN  6 CRA optimal p-persistence: wait  0 (u 0.141009, p 1.000000)
+ 299 STN  6 TRANSMIT : SA  6 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 299 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 302 CRA optimal p-persistence: n 1 p 1.000000
+ 302 STN  5 PK  ARRIVAL: pk (num  12, arv 301.561747 sarv  302 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12,  302,   -1, 0)
+ 302 STN  5 NEXT INTARV: next-pk 13 Next time 301.5617 ms   2.4125 ia 19.812510
+ 302 STN  5 NEXT PK ARV: next-pk 13 Next time 321.3743 ms   2.5710
+ 302 STN  5 CRA optimal p-persistence: wait  0 (u 0.753033, p 1.000000)
+ 302 STN  5 TRANSMIT : SA  5 DA 10 pk  12 channel state  1 stn state (prev I next T) attempts 1
+ 302 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 304 CRA optimal p-persistence: n 1 p 1.000000
+ 304 STN  9 PK  ARRIVAL: pk (num  13, arv 303.824638 sarv  304 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 13,  304,   -1, 0)
+ 304 STN  9 NEXT INTARV: next-pk 14 Next time 303.8246 ms   2.4306 ia 91.519829
+ 304 STN  9 NEXT PK ARV: next-pk 14 Next time 395.3445 ms   3.1628
+ 304 STN  9 CRA optimal p-persistence: wait  0 (u 0.655686, p 1.000000)
+ 304 STN  9 TRANSMIT : SA  9 DA 10 pk  13 channel state  1 stn state (prev I next T) attempts 1
+ 304 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 313 CRA optimal p-persistence: n 1 p 1.000000
+ 313 STN  8 PK  ARRIVAL: pk (num  10, arv 312.965038 sarv  313 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  313,   -1, 0)
+ 313 STN  8 NEXT INTARV: next-pk 11 Next time 312.9650 ms   2.5037 ia 8.413277
+ 313 STN  8 NEXT PK ARV: next-pk 11 Next time 321.3783 ms   2.5710
+ 313 STN  8 CRA optimal p-persistence: wait  0 (u 0.416860, p 1.000000)
+ 313 STN  8 TRANSMIT : SA  8 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 313 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 317 CRA optimal p-persistence: n 1 p 1.000000
+ 317 STN  7 PK  ARRIVAL: pk (num  10, arv 316.336354 sarv  317 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  317,   -1, 0)
+ 317 STN  7 NEXT INTARV: next-pk 11 Next time 316.3364 ms   2.5307 ia 58.367241
+ 317 STN  7 NEXT PK ARV: next-pk 11 Next time 374.7036 ms   2.9976
+ 317 STN  7 CRA optimal p-persistence: wait  0 (u 0.271532, p 1.000000)
+ 317 STN  7 TRANSMIT : SA  7 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 317 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 319 CRA optimal p-persistence: n 1 p 1.000000
+ 319 STN  0 PK  ARRIVAL: pk (num   7, arv 318.876512 sarv  319 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  319,   -1, 0)
+ 319 STN  0 NEXT INTARV: next-pk 8 Next time 318.8765 ms   2.5510 ia 5.133579
+ 319 STN  0 NEXT PK ARV: next-pk 8 Next time 324.0101 ms   2.5921
+ 319 STN  0 CRA optimal p-persistence: wait  0 (u 0.751160, p 1.000000)
+ 319 STN  0 TRANSMIT : SA  0 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 319 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 322 CRA optimal p-persistence: n 2 p 0.500000
+ 322 STN  5 PK  ARRIVAL: pk (num  13, arv 321.374256 sarv  322 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 13,  322,   -1, 0)
+ 322 STN  5 NEXT INTARV: next-pk 14 Next time 321.3743 ms   2.5710 ia 6.082248
+ 322 STN  5 NEXT PK ARV: next-pk 14 Next time 327.4565 ms   2.6197
+ 322 STN  8 PK  ARRIVAL: pk (num  11, arv 321.378314 sarv  322 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11,  322,   -1, 0)
+ 322 STN  8 NEXT INTARV: next-pk 12 Next time 321.3783 ms   2.5710 ia 34.201622
+ 322 STN  8 NEXT PK ARV: next-pk 12 Next time 355.5799 ms   2.8446
+ 322 STN  5 CRA optimal p-persistence: wait  1 (u 0.985627, p 0.500000)
+ 322 STN  8 CRA optimal p-persistence: wait  1 (u 0.518042, p 0.500000)
+ 323 CRA optimal p-persistence: n 2 p 0.500000
+ 323 STN  5 CRA optimal p-persistence: wait  0 (u 0.182148, p 0.500000)
+ 323 STN  5 TRANSMIT : SA  5 DA 10 pk  13 channel state  1 stn state (prev I next T) attempts 1
+ 323 STN  8 CRA optimal p-persistence: wait  0 (u 0.423701, p 0.500000)
+ 323 STN  8 TRANSMIT : SA  8 DA 10 pk  11 channel state  2 stn state (prev I next T) attempts 1
+ 324 CRA optimal p-persistence: n 2 p 0.500000
+ 324 STN  5 CRA optimal p-persistence: wait  0 (u 0.377330, p 0.500000)
+ 324 STN  5 COLLISION: SA -1 DA -1 pk  13 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 324 STN  8 CRA optimal p-persistence: wait  1 (u 0.695021, p 0.500000)
+ 324 STN  8 COLLISION: SA -1 DA -1 pk  11 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 325 CRA optimal p-persistence: n 3 p 0.333333
+ 325 STN  0 PK  ARRIVAL: pk (num   8, arv 324.010091 sarv  325 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  325,   -1, 0)
+ 325 STN  0 NEXT INTARV: next-pk 9 Next time 324.0101 ms   2.5921 ia 34.328892
+ 325 STN  0 NEXT PK ARV: next-pk 9 Next time 358.3390 ms   2.8667
+ 325 STN  0 CRA optimal p-persistence: wait  1 (u 0.452547, p 0.333333)
+ 325 STN  5 CRA optimal p-persistence: wait  1 (u 0.694882, p 0.333333)
+ 325 STN  5 CRA: wait  1 
+ 325 STN  8 CRA optimal p-persistence: wait  1 (u 0.703133, p 0.333333)
+ 325 STN  8 CRA: wait  1 
+ 326 CRA optimal p-persistence: n 3 p 0.333333
+ 326 STN  0 CRA optimal p-persistence: wait  0 (u 0.247773, p 0.333333)
+ 326 STN  0 TRANSMIT : SA  0 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 326 STN  5 CRA optimal p-persistence: wait  1 (u 0.778888, p 0.333333)
+ 326 STN  5 CRA: wait  1 
+ 326 STN  8 CRA optimal p-persistence: wait  1 (u 0.908685, p 0.333333)
+ 326 STN  8 CRA: wait  1 
+ 326 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 327 CRA optimal p-persistence: n 2 p 0.500000
+ 327 STN  5 CRA optimal p-persistence: wait  1 (u 0.631466, p 0.500000)
+ 327 STN  5 CRA: wait  1 
+ 327 STN  8 CRA optimal p-persistence: wait  0 (u 0.354775, p 0.500000)
+ 327 STN  8 TRANSMIT : SA  8 DA 10 pk  11 channel state  1 stn state (prev R next T) attempts 2
+ 327 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 328 CRA optimal p-persistence: n 1 p 1.000000
+ 328 STN  5 PK  ARRIVAL: pk (num  14, arv 327.456504 sarv  328 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 ( 13,  322,  323, 1)  1 ( 14,  328,   -1, 0)
+ 328 STN  5 NEXT INTARV: next-pk 15 Next time 327.4565 ms   2.6197 ia 12.903481
+ 328 STN  5 NEXT PK ARV: next-pk 15 Next time 340.3600 ms   2.7229
+ 328 STN  5 CRA optimal p-persistence: wait  0 (u 0.507821, p 1.000000)
+ 328 STN  5 TRANSMIT : SA  5 DA 10 pk  13 channel state  1 stn state (prev R next T) attempts 2
+ 328 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 ( 14,  328,   -1, 0)
+ 329 CRA optimal p-persistence: n 1 p 1.000000
+ 329 STN  5 CRA optimal p-persistence: wait  0 (u 0.767994, p 1.000000)
+ 329 STN  5 TRANSMIT : SA  5 DA 10 pk  14 channel state  1 stn state (prev I next T) attempts 1
+ 329 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 333 CRA optimal p-persistence: n 1 p 1.000000
+ 333 STN  2 PK  ARRIVAL: pk (num   9, arv 332.057899 sarv  333 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  333,   -1, 0)
+ 333 STN  2 NEXT INTARV: next-pk 10 Next time 332.0579 ms   2.6565 ia 22.002562
+ 333 STN  2 NEXT PK ARV: next-pk 10 Next time 354.0605 ms   2.8325
+ 333 STN  2 CRA optimal p-persistence: wait  0 (u 0.685491, p 1.000000)
+ 333 STN  2 TRANSMIT : SA  2 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 333 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 334 CRA optimal p-persistence: n 1 p 1.000000
+ 334 STN  3 PK  ARRIVAL: pk (num   7, arv 333.458679 sarv  334 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  334,   -1, 0)
+ 334 STN  3 NEXT INTARV: next-pk 8 Next time 333.4587 ms   2.6677 ia 8.542565
+ 334 STN  3 NEXT PK ARV: next-pk 8 Next time 342.0012 ms   2.7360
+ 334 STN  3 CRA optimal p-persistence: wait  0 (u 0.004872, p 1.000000)
+ 334 STN  3 TRANSMIT : SA  3 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 334 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 341 CRA optimal p-persistence: n 1 p 1.000000
+ 341 STN  5 PK  ARRIVAL: pk (num  15, arv 340.359986 sarv  341 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 15,  341,   -1, 0)
+ 341 STN  5 NEXT INTARV: next-pk 16 Next time 340.3600 ms   2.7229 ia 57.894360
+ 341 STN  5 NEXT PK ARV: next-pk 16 Next time 398.2543 ms   3.1860
+ 341 STN  5 CRA optimal p-persistence: wait  0 (u 0.891671, p 1.000000)
+ 341 STN  5 TRANSMIT : SA  5 DA 10 pk  15 channel state  1 stn state (prev I next T) attempts 1
+ 341 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 342 CRA optimal p-persistence: n 1 p 1.000000
+ 342 STN  1 PK  ARRIVAL: pk (num   9, arv 341.864337 sarv  342 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  342,   -1, 0)
+ 342 STN  1 NEXT INTARV: next-pk 10 Next time 341.8643 ms   2.7349 ia 20.377695
+ 342 STN  1 NEXT PK ARV: next-pk 10 Next time 362.2420 ms   2.8979
+ 342 STN  1 CRA optimal p-persistence: wait  0 (u 0.518571, p 1.000000)
+ 342 STN  1 TRANSMIT : SA  1 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 342 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 343 CRA optimal p-persistence: n 1 p 1.000000
+ 343 STN  3 PK  ARRIVAL: pk (num   8, arv 342.001244 sarv  343 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  343,   -1, 0)
+ 343 STN  3 NEXT INTARV: next-pk 9 Next time 342.0012 ms   2.7360 ia 15.779315
+ 343 STN  3 NEXT PK ARV: next-pk 9 Next time 357.7806 ms   2.8622
+ 343 STN  3 CRA optimal p-persistence: wait  0 (u 0.412282, p 1.000000)
+ 343 STN  3 TRANSMIT : SA  3 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 343 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 354 CRA optimal p-persistence: n 1 p 1.000000
+ 354 STN  4 PK  ARRIVAL: pk (num   7, arv 353.922505 sarv  354 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  354,   -1, 0)
+ 354 STN  4 NEXT INTARV: next-pk 8 Next time 353.9225 ms   2.8314 ia 6.010030
+ 354 STN  4 NEXT PK ARV: next-pk 8 Next time 359.9325 ms   2.8795
+ 354 STN  4 CRA optimal p-persistence: wait  0 (u 0.271932, p 1.000000)
+ 354 STN  4 TRANSMIT : SA  4 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 354 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 355 CRA optimal p-persistence: n 1 p 1.000000
+ 355 STN  2 PK  ARRIVAL: pk (num  10, arv 354.060461 sarv  355 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  355,   -1, 0)
+ 355 STN  2 NEXT INTARV: next-pk 11 Next time 354.0605 ms   2.8325 ia 29.224434
+ 355 STN  2 NEXT PK ARV: next-pk 11 Next time 383.2849 ms   3.0663
+ 355 STN  2 CRA optimal p-persistence: wait  0 (u 0.596639, p 1.000000)
+ 355 STN  2 TRANSMIT : SA  2 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 355 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 356 CRA optimal p-persistence: n 2 p 0.500000
+ 356 STN  6 PK  ARRIVAL: pk (num   7, arv 355.811660 sarv  356 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  356,   -1, 0)
+ 356 STN  6 NEXT INTARV: next-pk 8 Next time 355.8117 ms   2.8465 ia 43.384487
+ 356 STN  6 NEXT PK ARV: next-pk 8 Next time 399.1961 ms   3.1936
+ 356 STN  8 PK  ARRIVAL: pk (num  12, arv 355.579937 sarv  356 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12,  356,   -1, 0)
+ 356 STN  8 NEXT INTARV: next-pk 13 Next time 355.5799 ms   2.8446 ia 6.270246
+ 356 STN  8 NEXT PK ARV: next-pk 13 Next time 361.8502 ms   2.8948
+ 356 STN  6 CRA optimal p-persistence: wait  1 (u 0.943561, p 0.500000)
+ 356 STN  8 CRA optimal p-persistence: wait  1 (u 0.577733, p 0.500000)
+ 357 CRA optimal p-persistence: n 2 p 0.500000
+ 357 STN  6 CRA optimal p-persistence: wait  1 (u 0.636921, p 0.500000)
+ 357 STN  8 CRA optimal p-persistence: wait  1 (u 0.632313, p 0.500000)
+ 358 CRA optimal p-persistence: n 3 p 0.333333
+ 358 STN  3 PK  ARRIVAL: pk (num   9, arv 357.780559 sarv  358 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  358,   -1, 0)
+ 358 STN  3 NEXT INTARV: next-pk 10 Next time 357.7806 ms   2.8622 ia 44.944199
+ 358 STN  3 NEXT PK ARV: next-pk 10 Next time 402.7248 ms   3.2218
+ 358 STN  3 CRA optimal p-persistence: wait  1 (u 0.621027, p 0.333333)
+ 358 STN  6 CRA optimal p-persistence: wait  0 (u 0.116307, p 0.333333)
+ 358 STN  6 TRANSMIT : SA  6 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 358 STN  8 CRA optimal p-persistence: wait  1 (u 0.759294, p 0.333333)
+ 358 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 359 CRA optimal p-persistence: n 3 p 0.333333
+ 359 STN  0 PK  ARRIVAL: pk (num   9, arv 358.338983 sarv  359 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  359,   -1, 0)
+ 359 STN  0 NEXT INTARV: next-pk 10 Next time 358.3390 ms   2.8667 ia 5.701418
+ 359 STN  0 NEXT PK ARV: next-pk 10 Next time 364.0404 ms   2.9123
+ 359 STN  0 CRA optimal p-persistence: wait  1 (u 0.629052, p 0.333333)
+ 359 STN  3 CRA optimal p-persistence: wait  0 (u 0.321654, p 0.333333)
+ 359 STN  3 TRANSMIT : SA  3 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 359 STN  8 CRA optimal p-persistence: wait  1 (u 0.553516, p 0.333333)
+ 359 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 360 CRA optimal p-persistence: n 3 p 0.333333
+ 360 STN  4 PK  ARRIVAL: pk (num   8, arv 359.932535 sarv  360 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  360,   -1, 0)
+ 360 STN  4 NEXT INTARV: next-pk 9 Next time 359.9325 ms   2.8795 ia 36.633717
+ 360 STN  4 NEXT PK ARV: next-pk 9 Next time 396.5663 ms   3.1725
+ 360 STN  0 CRA optimal p-persistence: wait  1 (u 0.646340, p 0.333333)
+ 360 STN  4 CRA optimal p-persistence: wait  0 (u 0.165710, p 0.333333)
+ 360 STN  4 TRANSMIT : SA  4 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 360 STN  8 CRA optimal p-persistence: wait  1 (u 0.654367, p 0.333333)
+ 360 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 361 CRA optimal p-persistence: n 2 p 0.500000
+ 361 STN  0 CRA optimal p-persistence: wait  0 (u 0.267452, p 0.500000)
+ 361 STN  0 TRANSMIT : SA  0 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 361 STN  8 CRA optimal p-persistence: wait  0 (u 0.137073, p 0.500000)
+ 361 STN  8 TRANSMIT : SA  8 DA 10 pk  12 channel state  2 stn state (prev I next T) attempts 1
+ 362 CRA optimal p-persistence: n 2 p 0.500000
+ 362 STN  8 PK  ARRIVAL: pk (num  13, arv 361.850183 sarv  362 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 ( 12,  356,  361, 1)  1 ( 13,  362,   -1, 0)
+ 362 STN  8 NEXT INTARV: next-pk 14 Next time 361.8502 ms   2.8948 ia 66.457962
+ 362 STN  8 NEXT PK ARV: next-pk 14 Next time 428.3081 ms   3.4265
+ 362 STN  0 CRA optimal p-persistence: wait  0 (u 0.294088, p 0.500000)
+ 362 STN  0 COLLISION: SA -1 DA -1 pk   9 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 362 STN  8 CRA optimal p-persistence: wait  0 (u 0.211643, p 0.500000)
+ 362 STN  8 COLLISION: SA -1 DA -1 pk  12 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 363 CRA optimal p-persistence: n 3 p 0.333333
+ 363 STN  1 PK  ARRIVAL: pk (num  10, arv 362.242032 sarv  363 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  363,   -1, 0)
+ 363 STN  1 NEXT INTARV: next-pk 11 Next time 362.2420 ms   2.8979 ia 43.891769
+ 363 STN  1 NEXT PK ARV: next-pk 11 Next time 406.1338 ms   3.2491
+ 363 STN  0 CRA optimal p-persistence: wait  1 (u 0.700892, p 0.333333)
+ 363 STN  0 CRA: wait  1 
+ 363 STN  1 CRA optimal p-persistence: wait  0 (u 0.064233, p 0.333333)
+ 363 STN  1 TRANSMIT : SA  1 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 363 STN  8 CRA optimal p-persistence: wait  1 (u 0.692121, p 0.333333)
+ 363 STN  8 CRA: wait  1 
+ 363 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 364 CRA optimal p-persistence: n 2 p 0.500000
+ 364 STN  0 CRA optimal p-persistence: wait  0 (u 0.126917, p 0.500000)
+ 364 STN  0 TRANSMIT : SA  0 DA 10 pk   9 channel state  1 stn state (prev R next T) attempts 2
+ 364 STN  8 CRA optimal p-persistence: wait  0 (u 0.247238, p 0.500000)
+ 364 STN  8 TRANSMIT : SA  8 DA 10 pk  12 channel state  2 stn state (prev R next T) attempts 2
+ 365 CRA optimal p-persistence: n 2 p 0.500000
+ 365 STN  0 PK  ARRIVAL: pk (num  10, arv 364.040401 sarv  365 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  9,  359,  361, 2)  1 ( 10,  365,   -1, 0)
+ 365 STN  0 NEXT INTARV: next-pk 11 Next time 364.0404 ms   2.9123 ia 43.892078
+ 365 STN  0 NEXT PK ARV: next-pk 11 Next time 407.9325 ms   3.2635
+ 365 STN  0 CRA optimal p-persistence: wait  1 (u 0.556728, p 0.500000)
+ 365 STN  0 COLLISION: SA -1 DA -1 pk   9 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 365 STN  8 CRA optimal p-persistence: wait  0 (u 0.220074, p 0.500000)
+ 365 STN  8 COLLISION: SA -1 DA -1 pk  12 channel state  0 stn state (prev T next R) attempts 2 wait  0
+ 366 CRA optimal p-persistence: n 2 p 0.500000
+ 366 STN  0 CRA optimal p-persistence: wait  1 (u 0.852692, p 0.500000)
+ 366 STN  0 CRA: wait  1 
+ 366 STN  8 CRA optimal p-persistence: wait  0 (u 0.387211, p 0.500000)
+ 366 STN  8 TRANSMIT : SA  8 DA 10 pk  12 channel state  1 stn state (prev R next T) attempts 3
+ 366 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 ( 13,  362,   -1, 0)
+ 367 CRA optimal p-persistence: n 2 p 0.500000
+ 367 STN  0 CRA optimal p-persistence: wait  1 (u 0.720102, p 0.500000)
+ 367 STN  0 CRA: wait  1 
+ 367 STN  8 CRA optimal p-persistence: wait  1 (u 0.698736, p 0.500000)
+ 368 CRA optimal p-persistence: n 2 p 0.500000
+ 368 STN  0 CRA optimal p-persistence: wait  1 (u 0.612014, p 0.500000)
+ 368 STN  0 CRA: wait  1 
+ 368 STN  8 CRA optimal p-persistence: wait  0 (u 0.271831, p 0.500000)
+ 368 STN  8 TRANSMIT : SA  8 DA 10 pk  13 channel state  1 stn state (prev I next T) attempts 1
+ 368 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 369 CRA optimal p-persistence: n 1 p 1.000000
+ 369 STN  0 CRA optimal p-persistence: wait  0 (u 0.320248, p 1.000000)
+ 369 STN  0 TRANSMIT : SA  0 DA 10 pk   9 channel state  1 stn state (prev R next T) attempts 3
+ 369 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 ( 10,  365,   -1, 0)
+ 370 CRA optimal p-persistence: n 1 p 1.000000
+ 370 STN  0 CRA optimal p-persistence: wait  0 (u 0.328732, p 1.000000)
+ 370 STN  0 TRANSMIT : SA  0 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 370 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+PRINTING STATISTICS -----------------------------
+
+Queue Histogram of station 0
+ Mean: 0.11, Samples: 375, Min: 0, Max 2
+ Stddev: 0.349221, Jitter: 2, 95th-percentile: 1
+ CI: 0.035346 (0.07, 0.14) r 33.14 %
+   0 |    340     30      5      0 
+
+Queue Histogram of station 1
+ Mean: 0.10, Samples: 375, Min: 0, Max 1
+ Stddev: 0.298214, Jitter: 1, 95th-percentile: 1
+ CI: 0.030183 (0.07, 0.13) r 30.59 %
+   0 |    338     37      0 
+
+Queue Histogram of station 2
+ Mean: 0.11, Samples: 375, Min: 0, Max 2
+ Stddev: 0.367033, Jitter: 2, 95th-percentile: 1
+ CI: 0.037149 (0.07, 0.15) r 33.98 %
+   0 |    341     27      7      0 
+
+Queue Histogram of station 3
+ Mean: 0.04, Samples: 375, Min: 0, Max 2
+ Stddev: 0.226965, Jitter: 2, 95th-percentile: 0
+ CI: 0.022972 (0.02, 0.07) r 53.84 %
+   0 |    361     12      2      0 
+
+Queue Histogram of station 4
+ Mean: 0.05, Samples: 375, Min: 0, Max 1
+ Stddev: 0.213766, Jitter: 1, 95th-percentile: 0
+ CI: 0.021636 (0.03, 0.07) r 45.08 %
+   0 |    357     18      0 
+
+Queue Histogram of station 5
+ Mean: 0.09, Samples: 375, Min: 0, Max 2
+ Stddev: 0.318731, Jitter: 2, 95th-percentile: 1
+ CI: 0.032260 (0.06, 0.12) r 36.66 %
+   0 |    346     25      4      0 
+
+Queue Histogram of station 6
+ Mean: 0.03, Samples: 375, Min: 0, Max 1
+ Stddev: 0.168739, Jitter: 1, 95th-percentile: 0
+ CI: 0.017079 (0.01, 0.05) r 58.22 %
+   0 |    364     11      0 
+
+Queue Histogram of station 7
+ Mean: 0.10, Samples: 375, Min: 0, Max 2
+ Stddev: 0.367129, Jitter: 2, 95th-percentile: 1
+ CI: 0.037159 (0.06, 0.13) r 38.71 %
+   0 |    348     18      9      0 
+
+Queue Histogram of station 8
+ Mean: 0.10, Samples: 375, Min: 0, Max 2
+ Stddev: 0.339997, Jitter: 2, 95th-percentile: 1
+ CI: 0.034412 (0.06, 0.13) r 34.88 %
+   0 |    343     27      5      0 
+
+Queue Histogram of station 9
+ Mean: 0.10, Samples: 375, Min: 0, Max 1
+ Stddev: 0.298214, Jitter: 1, 95th-percentile: 1
+ CI: 0.030183 (0.07, 0.13) r 30.59 %
+   0 |    338     37      0 
+
+Queue Histogram over all stns
+ Mean: 0.08, Samples: 3750, Min: 0, Max 2
+ Stddev: 0.303328, Jitter: 2, 95th-percentile: 1
+ CI: 0.009709 (0.07, 0.09) r 11.90 %
+   0 |   3476    242     32      0 
+
+Delay Histogram of station 0
+ Mean: 3.64, Samples: 11, Min: 1, Max 14
+ Stddev: 4.457328, Jitter: 13, 95th-percentile: 14
+ CI: 2.634112 (1.00, 6.27) r 72.44 %
+   0 |      0      7      1      0      0      0      1      0      0      0 
+  10 |      0      1      0      0      1      0 
+
+Delay Histogram of station 1
+ Mean: 3.36, Samples: 11, Min: 1, Max 19
+ Stddev: 5.174636, Jitter: 18, 95th-percentile: 19
+ CI: 3.058015 (0.31, 6.42) r 90.91 %
+   0 |      0      8      0      0      0      2      0      0      0      0 
+  10 |      0      0      0      0      0      0      0      0      0      1 
+  20 |      0 
+
+Delay Histogram of station 2
+ Mean: 3.73, Samples: 11, Min: 1, Max 8
+ Stddev: 3.106910, Jitter: 7, 95th-percentile: 8
+ CI: 1.836067 (1.89, 5.56) r 49.26 %
+   0 |      0      6      0      0      0      1      1      0      3      0 
+
+Delay Histogram of station 3
+ Mean: 1.60, Samples: 10, Min: 1, Max 5
+ Stddev: 1.200000, Jitter: 4, 95th-percentile: 5
+ CI: 0.743768 (0.86, 2.34) r 46.49 %
+   0 |      0      7      2      0      0      1      0 
+
+Delay Histogram of station 4
+ Mean: 2.00, Samples: 9, Min: 1, Max 10
+ Stddev: 2.828427, Jitter: 9, 95th-percentile: 10
+ CI: 1.847906 (0.15, 3.85) r 92.40 %
+   0 |      0      8      0      0      0      0      0      0      0      0 
+  10 |      1      0 
+
+Delay Histogram of station 5
+ Mean: 2.06, Samples: 16, Min: 1, Max 9
+ Stddev: 2.331007, Jitter: 8, 95th-percentile: 9
+ CI: 1.142193 (0.92, 3.20) r 55.38 %
+   0 |      0     12      1      1      0      0      0      1      0      1 
+  10 |      0 
+
+Delay Histogram of station 6
+ Mean: 1.38, Samples: 8, Min: 1, Max 3
+ Stddev: 0.695971, Jitter: 2, 95th-percentile: 3
+ CI: 0.482283 (0.89, 1.86) r 35.08 %
+   0 |      0      6      1      1      0 
+
+Delay Histogram of station 7
+ Mean: 3.27, Samples: 11, Min: 1, Max 12
+ Stddev: 3.792119, Jitter: 11, 95th-percentile: 12
+ CI: 2.240999 (1.03, 5.51) r 68.47 %
+   0 |      0      7      0      1      1      0      0      0      0      0 
+  10 |      1      0      1      0 
+
+Delay Histogram of station 8
+ Mean: 2.64, Samples: 14, Min: 1, Max 11
+ Stddev: 2.990632, Jitter: 10, 95th-percentile: 11
+ CI: 1.566589 (1.08, 4.21) r 59.28 %
+   0 |      0      9      2      0      0      0      1      1      0      0 
+  10 |      0      1      0 
+
+Delay Histogram of station 9
+ Mean: 2.64, Samples: 14, Min: 1, Max 10
+ Stddev: 2.635124, Jitter: 9, 95th-percentile: 10
+ CI: 1.380362 (1.26, 4.02) r 52.23 %
+   0 |      0      9      0      1      1      1      1      0      0      0 
+  10 |      1      0 
+
+Delay Histogram over all stns
+ Mean: 2.66, Samples: 115, Min: 1, Max 19
+ Stddev: 3.288681, Jitter: 18, 95th-percentile: 10
+ CI: 0.601075 (2.06, 3.26) r 22.59 %
+   0 |      0     79      7      4      2      5      4      2      3      1 
+  10 |      3      2      1      0      1      0      0      0      0      1 
+  20 |      0 
+
+Service Time Histogram of station 0
+ Mean: 2.82, Samples: 11, Min: 1, Max 13
+ Stddev: 3.950102, Jitter: 12, 95th-percentile: 13
+ CI: 2.334361 (0.48, 5.15) r 82.83 %
+   0 |      0      9      0      0      0      0      0      0      0      1 
+  10 |      0      0      0      1      0 
+
+Service Time Histogram of station 1
+ Mean: 2.64, Samples: 11, Min: 1, Max 13
+ Stddev: 3.497343, Jitter: 12, 95th-percentile: 13
+ CI: 2.066797 (0.57, 4.70) r 78.40 %
+   0 |      0      8      0      1      0      1      0      0      0      0 
+  10 |      0      0      0      1      0 
+
+Service Time Histogram of station 2
+ Mean: 2.64, Samples: 11, Min: 1, Max 8
+ Stddev: 2.772355, Jitter: 7, 95th-percentile: 8
+ CI: 1.638357 (1.00, 4.27) r 62.14 %
+   0 |      0      8      0      0      0      1      0      0      2      0 
+
+Service Time Histogram of station 3
+ Mean: 1.30, Samples: 10, Min: 1, Max 4
+ Stddev: 0.900000, Jitter: 3, 95th-percentile: 4
+ CI: 0.557826 (0.74, 1.86) r 42.91 %
+   0 |      0      9      0      0      1      0 
+
+Service Time Histogram of station 4
+ Mean: 1.67, Samples: 9, Min: 1, Max 7
+ Stddev: 1.885618, Jitter: 6, 95th-percentile: 7
+ CI: 1.231937 (0.43, 2.90) r 73.92 %
+   0 |      0      8      0      0      0      0      0      1      0 
+
+Service Time Histogram of station 5
+ Mean: 1.62, Samples: 16, Min: 1, Max 6
+ Stddev: 1.408678, Jitter: 5, 95th-percentile: 6
+ CI: 0.690252 (0.93, 2.32) r 42.48 %
+   0 |      0     13      0      1      1      0      1      0 
+
+Service Time Histogram of station 6
+ Mean: 1.00, Samples: 8, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0      8      0 
+
+Service Time Histogram of station 7
+ Mean: 1.64, Samples: 11, Min: 1, Max 8
+ Stddev: 2.012359, Jitter: 7, 95th-percentile: 8
+ CI: 1.189228 (0.45, 2.83) r 72.68 %
+   0 |      0     10      0      0      0      0      0      0      1      0 
+
+Service Time Histogram of station 8
+ Mean: 1.64, Samples: 14, Min: 1, Max 6
+ Stddev: 1.585972, Jitter: 5, 95th-percentile: 6
+ CI: 0.830783 (0.81, 2.47) r 50.57 %
+   0 |      0     12      0      0      0      1      1      0 
+
+Service Time Histogram of station 9
+ Mean: 2.29, Samples: 14, Min: 1, Max 10
+ Stddev: 2.490799, Jitter: 9, 95th-percentile: 10
+ CI: 1.304761 (0.98, 3.59) r 57.08 %
+   0 |      0     10      0      1      1      1      0      0      0      0 
+  10 |      1      0 
+
+Service Time Histogram over all stns
+ Mean: 1.95, Samples: 115, Min: 1, Max 13
+ Stddev: 2.405947, Jitter: 12, 95th-percentile: 8
+ CI: 0.439737 (1.51, 2.39) r 22.58 %
+   0 |      0     95      0      3      3      4      2      1      3      1 
+  10 |      1      0      0      2      0 
+
+Transmission Attempt Histogram of station 0
+ Mean: 1.36, Samples: 11, Min: 1, Max 3
+ Stddev: 0.771389, Jitter: 2, 95th-percentile: 3
+ CI: 0.455862 (0.91, 1.82) r 33.43 %
+   0 |      0      9      0      2      0 
+
+Transmission Attempt Histogram of station 1
+ Mean: 1.36, Samples: 11, Min: 1, Max 3
+ Stddev: 0.642824, Jitter: 2, 95th-percentile: 3
+ CI: 0.379885 (0.98, 1.74) r 27.86 %
+   0 |      0      8      2      1      0 
+
+Transmission Attempt Histogram of station 2
+ Mean: 1.36, Samples: 11, Min: 1, Max 3
+ Stddev: 0.642824, Jitter: 2, 95th-percentile: 3
+ CI: 0.379885 (0.98, 1.74) r 27.86 %
+   0 |      0      8      2      1      0 
+
+Transmission Attempt Histogram of station 3
+ Mean: 1.10, Samples: 10, Min: 1, Max 2
+ Stddev: 0.300000, Jitter: 1, 95th-percentile: 2
+ CI: 0.185942 (0.91, 1.29) r 16.90 %
+   0 |      0      9      1      0 
+
+Transmission Attempt Histogram of station 4
+ Mean: 1.11, Samples: 9, Min: 1, Max 2
+ Stddev: 0.314270, Jitter: 1, 95th-percentile: 2
+ CI: 0.205323 (0.91, 1.32) r 18.48 %
+   0 |      0      8      1      0 
+
+Transmission Attempt Histogram of station 5
+ Mean: 1.19, Samples: 16, Min: 1, Max 2
+ Stddev: 0.390312, Jitter: 1, 95th-percentile: 2
+ CI: 0.191253 (1.00, 1.38) r 16.11 %
+   0 |      0     13      3      0 
+
+Transmission Attempt Histogram of station 6
+ Mean: 1.00, Samples: 8, Min: 1, Max 1
+ Stddev: 0.000000, Jitter: 0, 95th-percentile: 1
+ CI: 0.000000 (1.00, 1.00) r 0.00 %
+   0 |      0      8      0 
+
+Transmission Attempt Histogram of station 7
+ Mean: 1.09, Samples: 11, Min: 1, Max 2
+ Stddev: 0.287480, Jitter: 1, 95th-percentile: 2
+ CI: 0.169890 (0.92, 1.26) r 15.57 %
+   0 |      0     10      1      0 
+
+Transmission Attempt Histogram of station 8
+ Mean: 1.21, Samples: 14, Min: 1, Max 3
+ Stddev: 0.557875, Jitter: 2, 95th-percentile: 3
+ CI: 0.292233 (0.92, 1.51) r 24.07 %
+   0 |      0     12      1      1      0 
+
+Transmission Attempt Histogram of station 9
+ Mean: 1.36, Samples: 14, Min: 1, Max 3
+ Stddev: 0.610286, Jitter: 2, 95th-percentile: 3
+ CI: 0.319687 (1.04, 1.68) r 23.56 %
+   0 |      0     10      3      1      0 
+
+Transmission Attempt Histogram over all stns
+ Mean: 1.23, Samples: 115, Min: 1, Max 3
+ Stddev: 0.528507, Jitter: 2, 95th-percentile: 3
+ CI: 0.096596 (1.13, 1.32) r 7.88 %
+   0 |      0     95     14      6      0 
+
+Collision Histogram over all stns
+ Mean: 0.38, Samples: 375, Min: 0, Max 2
+ Stddev: 0.551323, Jitter: 2, 95th-percentile: 1
+ CI: 0.055802 (0.32, 0.43) r 14.84 %
+   0 |    247    115     13      0 
+
+Optimal N Histogram for optimal p-persistence
+ Mean: 0.73, Samples: 375, Min: 0, Max 5
+ Stddev: 1.119282, Jitter: 5, 95th-percentile: 3
+ CI: 0.113287 (0.62, 0.84) r 15.50 %
+   0 |    222     83     39     17      8      6      0 
+
+Paquets sent by each station STSWARMUP (mean     0.00)
+   0 |      0 
+
+Paquets sent by each station STSSTEADY (mean    11.50)
+   0 |     11     11     11     10      9     16      8     11     14     14 
+
+Paquets generated by each station STSWARMUP (mean     0.00)
+   0 |      0 
+
+Paquets generated by each station STSSTEADY (mean    11.50)
+   0 |     11     11     11     10      9     16      8     11     14     14 
+
+
+SUMMARY OF SIMULATION MEASURES ----------------
+Total offered load                             : 0.306667
+Utilization                                    : 0.306667
+Average Queue Length across stns               : 0.081600 pks
+Average Delay across stns                      :   2.6323 slots  CI: 0.601075 (2.03, 3.23) r 22.83 %
+compute target n: z 1.960000 r 2.000000 mean 2.632321 stddev 2.921215 n 11827.731307 return 11828 
+ samples 115 target 11828
+Standard Deviation of Delay across stns        :   2.9212 slots
+Delay jitter (max-min) across stns             :   9.1000 slots
+95th-percentile of Delay across stns           :  10.1000 slots 
+Average Service Time across stns               :   1.9248 slots  CI: 0.439737 (1.49, 2.36) r 22.85 %
+compute target n: z 1.960000 r 2.000000 mean 1.924751 stddev 2.050323 n 10898.014362 return 10899 
+ samples 115 target 10899
+Standard Deviation of Service Time across stns :     2.05 slots
+
+THEORETICAL FORMULAS ----------------
+Little's law average delay              :   2.6609 slots
+M/D/1 (small load) average delay        :   1.2212 slots
+M/D/1 (small load) average queue length :   0.3745 pks
+
+**************** END EXECUTION ******************
+  Time : Thu Dec  3 23:02:25 2026
+*************************************************
+ 
+Program has finished Successfully!!!!!!!!!!!

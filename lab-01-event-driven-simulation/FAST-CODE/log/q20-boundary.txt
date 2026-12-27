@@ -1,0 +1,18 @@
+CONFIG total=2 fast=1 seed=56721 opening=0.0 closing=100.0 arrival_mean=15 queue_capacity=10 agenda_capacity=4 threshold=10
+CONTRIBUTORS: ADRIÀ DE LA CRUZ (U232997); ALEJANDRO DEXEUS (U214563); RUT CABÚS (U215073); EMMANUEL KWABENA COOPER ACHEAMPONG (U236098); ANNA VILACÍS (U232826)
+MODEL products=1+floor(expo(20)); service=0.1*products+0.5+expo(0.5)
+Cua 0 (I -1,F -1, L  0): 
+Cua 1 (I -1,F -1, L  0): 
+
+0.0000 Posa AGENDA  0: Agenda ( 0): (O,   0.0000, -1)
+0.0000 Posa AGENDA  1: Agenda ( 1): (T, 100.0000, -1)(O,   0.0000, -1)
+0.0000 Treu AGENDA  1 (O,   0.0000, -1)Agenda ( 0): (T, 100.0000, -1)
+CONTROLLED scenario=boundary; expo draws supplied by verification driver, not random sampling
+0.0000 Posa AGENDA  1: Agenda ( 1): (T, 100.0000, -1)(A, 100.0000, -1)
+0.0000 Treu AGENDA  1 (A, 100.0000, -1)Agenda ( 0): (T, 100.0000, -1)
+100.000000 ARRIVAL_IGNORED customer=1 closed=1
+100.0000 Treu AGENDA  0 (T, 100.0000, -1)Agenda (-1): 
+100.000000 CLOSE admitted=0 completed=0; drain existing customers
+RESULT admitted=0 served=0 max_wait=0.000000
+CASHIER index=0 type=fast served=0 max_wait=0.000000
+CASHIER index=1 type=regular served=0 max_wait=0.000000

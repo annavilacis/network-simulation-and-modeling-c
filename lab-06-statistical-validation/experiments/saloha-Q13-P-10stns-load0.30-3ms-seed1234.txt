@@ -1,0 +1,1922 @@
+**************** START EXECUTION ********************
+  Time : Thu Dec  3 23:02:25 2026
+*****************************************************
+ NETWORK CONFIGURATION ---
+    Number of stations                      :        10
+    Slot Size (bytes)                       :       100
+    Transmission Rate (Mbps)                :    100.00
+    Contention Resolution Algorithm         :         P (D-deterministic, P pPersistence, B BEB, O Optimal pPersistence)
+    Probability of p-persistent protocol    :    0.2000 (only for fixed p-persistence)
+TRAFFIC GENERATOR -------
+    Normalized offered load                 :  0.300000 (   30.0000 Mbps)
+    Interarrival Distribution (E)Exp.       :         E
+SIMULATION PARAMETERS ---
+    Length of simulation in miliseconds     :      3.00 (       375 slots)
+    Start statistics at milisecond          :      0.00 (         0 slots)
+    Seed value (random = 0)                 :      1234
+    Significance level (alpha)              :  0.050000 
+    Z value of 0.975 (1-alpha/2)            :      1.96 
+    Target CI accuracy r in % [0..100]      :      2.00 
+
+End of input data---
+Initializing......
+
+Seed for traffic generator : 1393437958
+   0 STN  0 NEXT INTARV: next-pk -1717986917 Next time   0.0000 ms   0.0000 ia 45.136784
+   0 STN  0 INIT TRAF: Next pak Arrival 45.136784 slots 46 
+   0 STN  1 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 64.932655
+   0 STN  1 INIT TRAF: Next pak Arrival 64.932655 slots 65 
+   0 STN  2 NEXT INTARV: next-pk 1 Next time   0.0000 ms   0.0000 ia 0.266624
+   0 STN  2 INIT TRAF: Next pak Arrival 0.266624 slots 1 
+   0 STN  3 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 14.368531
+   0 STN  3 INIT TRAF: Next pak Arrival 14.368531 slots 15 
+   0 STN  4 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 1.751545
+   0 STN  4 INIT TRAF: Next pak Arrival 1.751545 slots 2 
+   0 STN  5 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 10.270372
+   0 STN  5 INIT TRAF: Next pak Arrival 10.270372 slots 11 
+   0 STN  6 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 37.240044
+   0 STN  6 INIT TRAF: Next pak Arrival 37.240044 slots 38 
+   0 STN  7 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 5.851556
+   0 STN  7 INIT TRAF: Next pak Arrival 5.851556 slots 6 
+   0 STN  8 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 11.951373
+   0 STN  8 INIT TRAF: Next pak Arrival 11.951373 slots 12 
+   0 STN  9 NEXT INTARV: next-pk 0 Next time   0.0000 ms   0.0000 ia 27.912380
+   0 STN  9 INIT TRAF: Next pak Arrival 27.912380 slots 28 
+ ___________________________________________________
+
+   1 STN  2 PK  ARRIVAL: pk (num   0, arv  0.266624 sarv    1 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,    1,   -1, 0)
+   1 STN  2 NEXT INTARV: next-pk 1 Next time   0.2666 ms   0.0021 ia 6.858580
+   1 STN  2 NEXT PK ARV: next-pk 1 Next time   7.1252 ms   0.0570
+   1 STN  2 CRA p-persistence: wait  0 (u 0.006437)
+   1 STN  2 TRANSMIT : SA  2 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+   1 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   2 STN  4 PK  ARRIVAL: pk (num   0, arv  1.751545 sarv    2 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,    2,   -1, 0)
+   2 STN  4 NEXT INTARV: next-pk 1 Next time   1.7515 ms   0.0140 ia 1.524874
+   2 STN  4 NEXT PK ARV: next-pk 1 Next time   3.2764 ms   0.0262
+   2 STN  4 CRA p-persistence: wait  0 (u 0.039276)
+   2 STN  4 TRANSMIT : SA  4 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+   2 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   4 STN  4 PK  ARRIVAL: pk (num   1, arv  3.276420 sarv    4 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,    4,   -1, 0)
+   4 STN  4 NEXT INTARV: next-pk 2 Next time   3.2764 ms   0.0262 ia 25.341122
+   4 STN  4 NEXT PK ARV: next-pk 2 Next time  28.6175 ms   0.2289
+   4 STN  4 CRA p-persistence: wait  1 (u 0.358622)
+   5 STN  4 CRA p-persistence: wait  1 (u 0.845639)
+   6 STN  7 PK  ARRIVAL: pk (num   0, arv  5.851556 sarv    6 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,    6,   -1, 0)
+   6 STN  7 NEXT INTARV: next-pk 1 Next time   5.8516 ms   0.0468 ia 21.212410
+   6 STN  7 NEXT PK ARV: next-pk 1 Next time  27.0640 ms   0.2165
+   6 STN  4 CRA p-persistence: wait  1 (u 0.288602)
+   6 STN  7 CRA p-persistence: wait  1 (u 0.734480)
+   7 STN  4 CRA p-persistence: wait  1 (u 0.561095)
+   7 STN  7 CRA p-persistence: wait  1 (u 0.950482)
+   8 STN  2 PK  ARRIVAL: pk (num   1, arv  7.125203 sarv    8 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,    8,   -1, 0)
+   8 STN  2 NEXT INTARV: next-pk 2 Next time   7.1252 ms   0.0570 ia 7.973876
+   8 STN  2 NEXT PK ARV: next-pk 2 Next time  15.0991 ms   0.1208
+   8 STN  2 CRA p-persistence: wait  1 (u 0.261153)
+   8 STN  4 CRA p-persistence: wait  0 (u 0.068234)
+   8 STN  4 TRANSMIT : SA  4 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+   8 STN  7 CRA p-persistence: wait  1 (u 0.992545)
+   8 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+   9 STN  2 CRA p-persistence: wait  1 (u 0.539344)
+   9 STN  7 CRA p-persistence: wait  1 (u 0.617892)
+  10 STN  2 CRA p-persistence: wait  1 (u 0.484052)
+  10 STN  7 CRA p-persistence: wait  1 (u 0.810916)
+  11 STN  5 PK  ARRIVAL: pk (num   0, arv 10.270372 sarv   11 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   11,   -1, 0)
+  11 STN  5 NEXT INTARV: next-pk 1 Next time  10.2704 ms   0.0822 ia 104.550407
+  11 STN  5 NEXT PK ARV: next-pk 1 Next time 114.8208 ms   0.9186
+  11 STN  2 CRA p-persistence: wait  1 (u 0.564820)
+  11 STN  5 CRA p-persistence: wait  1 (u 0.721949)
+  11 STN  7 CRA p-persistence: wait  1 (u 0.643333)
+  12 STN  8 PK  ARRIVAL: pk (num   0, arv 11.951373 sarv   12 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   12,   -1, 0)
+  12 STN  8 NEXT INTARV: next-pk 1 Next time  11.9514 ms   0.0956 ia 14.188938
+  12 STN  8 NEXT PK ARV: next-pk 1 Next time  26.1403 ms   0.2091
+  12 STN  2 CRA p-persistence: wait  1 (u 0.361605)
+  12 STN  5 CRA p-persistence: wait  1 (u 0.928547)
+  12 STN  7 CRA p-persistence: wait  1 (u 0.922788)
+  12 STN  8 CRA p-persistence: wait  0 (u 0.037152)
+  12 STN  8 TRANSMIT : SA  8 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  12 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  13 STN  2 CRA p-persistence: wait  1 (u 0.699940)
+  13 STN  5 CRA p-persistence: wait  0 (u 0.056186)
+  13 STN  5 TRANSMIT : SA  5 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  13 STN  7 CRA p-persistence: wait  1 (u 0.367547)
+  13 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  14 STN  2 CRA p-persistence: wait  1 (u 0.805671)
+  14 STN  7 CRA p-persistence: wait  1 (u 0.270830)
+  15 STN  3 PK  ARRIVAL: pk (num   0, arv 14.368531 sarv   15 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   15,   -1, 0)
+  15 STN  3 NEXT INTARV: next-pk 1 Next time  14.3685 ms   0.1149 ia 0.550018
+  15 STN  3 NEXT PK ARV: next-pk 1 Next time  14.9185 ms   0.1193
+  15 STN  3 PK  ARRIVAL: pk (num   1, arv 14.918549 sarv   15 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  0,   15,   -1, 0)  1 (  1,   15,   -1, 0)
+  15 STN  3 NEXT INTARV: next-pk 2 Next time  14.9185 ms   0.1193 ia 0.757909
+  15 STN  3 NEXT PK ARV: next-pk 2 Next time  15.6765 ms   0.1254
+  15 STN  2 CRA p-persistence: wait  0 (u 0.062717)
+  15 STN  2 TRANSMIT : SA  2 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  15 STN  3 CRA p-persistence: wait  1 (u 0.307184)
+  15 STN  7 CRA p-persistence: wait  1 (u 0.348900)
+  15 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  16 STN  2 PK  ARRIVAL: pk (num   2, arv 15.099079 sarv   16 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   16,   -1, 0)
+  16 STN  2 NEXT INTARV: next-pk 3 Next time  15.0991 ms   0.1208 ia 97.036819
+  16 STN  2 NEXT PK ARV: next-pk 3 Next time 112.1359 ms   0.8971
+  16 STN  3 PK  ARRIVAL: pk (num   2, arv 15.676459 sarv   16 Tx-count  0) QU Queue (H  0,T  2, L  3) (NM,SAV, iST,TX):   0 (  0,   15,   -1, 0)  1 (  1,   15,   -1, 0)  2 (  2,   16,   -1, 0)
+  16 STN  3 NEXT INTARV: next-pk 3 Next time  15.6765 ms   0.1254 ia 6.328780
+  16 STN  3 NEXT PK ARV: next-pk 3 Next time  22.0052 ms   0.1760
+  16 STN  2 CRA p-persistence: wait  1 (u 0.683788)
+  16 STN  3 CRA p-persistence: wait  1 (u 0.974413)
+  16 STN  7 CRA p-persistence: wait  1 (u 0.857561)
+  17 STN  2 CRA p-persistence: wait  1 (u 0.746134)
+  17 STN  3 CRA p-persistence: wait  1 (u 0.799254)
+  17 STN  7 CRA p-persistence: wait  1 (u 0.301841)
+  18 STN  2 CRA p-persistence: wait  1 (u 0.992642)
+  18 STN  3 CRA p-persistence: wait  1 (u 0.671771)
+  18 STN  7 CRA p-persistence: wait  1 (u 0.583604)
+  19 STN  2 CRA p-persistence: wait  1 (u 0.993004)
+  19 STN  3 CRA p-persistence: wait  1 (u 0.401094)
+  19 STN  7 CRA p-persistence: wait  1 (u 0.653458)
+  20 STN  2 CRA p-persistence: wait  0 (u 0.017138)
+  20 STN  2 TRANSMIT : SA  2 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  20 STN  3 CRA p-persistence: wait  1 (u 0.885782)
+  20 STN  7 CRA p-persistence: wait  1 (u 0.881245)
+  20 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  21 STN  3 CRA p-persistence: wait  1 (u 0.366443)
+  21 STN  7 CRA p-persistence: wait  1 (u 0.938703)
+  22 STN  3 CRA p-persistence: wait  1 (u 0.799889)
+  22 STN  7 CRA p-persistence: wait  1 (u 0.276743)
+  23 STN  3 PK  ARRIVAL: pk (num   3, arv 22.005238 sarv   23 Tx-count  0) QU Queue (H  0,T  3, L  4) (NM,SAV, iST,TX):   0 (  0,   15,   -1, 0)  1 (  1,   15,   -1, 0)  2 (  2,   16,   -1, 0)  3 (  3,   23,   -1, 0)
+  23 STN  3 NEXT INTARV: next-pk 4 Next time  22.0052 ms   0.1760 ia 53.774517
+  23 STN  3 NEXT PK ARV: next-pk 4 Next time  75.7798 ms   0.6062
+  23 STN  3 CRA p-persistence: wait  1 (u 0.395325)
+  23 STN  7 CRA p-persistence: wait  1 (u 0.307317)
+  24 STN  3 CRA p-persistence: wait  1 (u 0.225025)
+  24 STN  7 CRA p-persistence: wait  1 (u 0.315329)
+  25 STN  3 CRA p-persistence: wait  1 (u 0.736043)
+  25 STN  7 CRA p-persistence: wait  1 (u 0.860449)
+  26 STN  3 CRA p-persistence: wait  1 (u 0.394727)
+  26 STN  7 CRA p-persistence: wait  0 (u 0.175660)
+  26 STN  7 TRANSMIT : SA  7 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  26 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  27 STN  8 PK  ARRIVAL: pk (num   1, arv 26.140311 sarv   27 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   27,   -1, 0)
+  27 STN  8 NEXT INTARV: next-pk 2 Next time  26.1403 ms   0.2091 ia 48.364620
+  27 STN  8 NEXT PK ARV: next-pk 2 Next time  74.5049 ms   0.5960
+  27 STN  3 CRA p-persistence: wait  1 (u 0.677331)
+  27 STN  8 CRA p-persistence: wait  1 (u 0.939663)
+  28 STN  7 PK  ARRIVAL: pk (num   1, arv 27.063966 sarv   28 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   28,   -1, 0)
+  28 STN  7 NEXT INTARV: next-pk 2 Next time  27.0640 ms   0.2165 ia 30.098736
+  28 STN  7 NEXT PK ARV: next-pk 2 Next time  57.1627 ms   0.4573
+  28 STN  9 PK  ARRIVAL: pk (num   0, arv 27.912380 sarv   28 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   28,   -1, 0)
+  28 STN  9 NEXT INTARV: next-pk 1 Next time  27.9124 ms   0.2233 ia 21.930586
+  28 STN  9 NEXT PK ARV: next-pk 1 Next time  49.8430 ms   0.3987
+  28 STN  3 CRA p-persistence: wait  1 (u 0.998797)
+  28 STN  7 CRA p-persistence: wait  1 (u 0.582091)
+  28 STN  8 CRA p-persistence: wait  0 (u 0.095840)
+  28 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  28 STN  9 CRA p-persistence: wait  0 (u 0.155189)
+  28 STN  9 TRANSMIT : SA  9 DA 10 pk   0 channel state  2 stn state (prev I next T) attempts 1
+  29 STN  4 PK  ARRIVAL: pk (num   2, arv 28.617541 sarv   29 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   29,   -1, 0)
+  29 STN  4 NEXT INTARV: next-pk 3 Next time  28.6175 ms   0.2289 ia 31.381575
+  29 STN  4 NEXT PK ARV: next-pk 3 Next time  59.9991 ms   0.4800
+  29 STN  3 CRA p-persistence: wait  1 (u 0.676179)
+  29 STN  4 CRA p-persistence: wait  1 (u 0.974233)
+  29 STN  7 CRA p-persistence: wait  1 (u 0.999501)
+  29 STN  8 CRA p-persistence: wait  1 (u 0.915261)
+  29 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  29 STN  9 CRA p-persistence: wait  1 (u 0.974176)
+  29 STN  9 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  30 STN  3 CRA p-persistence: wait  1 (u 0.789871)
+  30 STN  4 CRA p-persistence: wait  0 (u 0.043057)
+  30 STN  4 TRANSMIT : SA  4 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  30 STN  7 CRA p-persistence: wait  1 (u 0.499661)
+  30 STN  8 CRA p-persistence: wait  0 (u 0.191746)
+  30 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 2
+  30 STN  9 CRA p-persistence: wait  1 (u 0.425910)
+  30 STN  9 CRA: wait  1 
+  31 STN  3 CRA p-persistence: wait  1 (u 0.397267)
+  31 STN  4 CRA p-persistence: wait  0 (u 0.018847)
+  31 STN  4 COLLISION: SA -1 DA -1 pk   2 channel state  0 stn state (prev T next R) attempts 1 wait  0
+  31 STN  7 CRA p-persistence: wait  1 (u 0.558157)
+  31 STN  8 CRA p-persistence: wait  1 (u 0.543164)
+  31 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 2 wait  1
+  31 STN  9 CRA p-persistence: wait  1 (u 0.616276)
+  31 STN  9 CRA: wait  1 
+  32 STN  3 CRA p-persistence: wait  1 (u 0.754128)
+  32 STN  4 CRA p-persistence: wait  1 (u 0.837783)
+  32 STN  4 CRA: wait  1 
+  32 STN  7 CRA p-persistence: wait  1 (u 0.566448)
+  32 STN  8 CRA p-persistence: wait  1 (u 0.902874)
+  32 STN  8 CRA: wait  1 
+  32 STN  9 CRA p-persistence: wait  1 (u 0.799620)
+  32 STN  9 CRA: wait  1 
+  33 STN  3 CRA p-persistence: wait  1 (u 0.963389)
+  33 STN  4 CRA p-persistence: wait  1 (u 0.749028)
+  33 STN  4 CRA: wait  1 
+  33 STN  7 CRA p-persistence: wait  1 (u 0.533793)
+  33 STN  8 CRA p-persistence: wait  0 (u 0.033990)
+  33 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 3
+  33 STN  9 CRA p-persistence: wait  0 (u 0.013009)
+  33 STN  9 TRANSMIT : SA  9 DA 10 pk   0 channel state  2 stn state (prev R next T) attempts 2
+  34 STN  3 CRA p-persistence: wait  1 (u 0.765666)
+  34 STN  4 CRA p-persistence: wait  1 (u 0.581209)
+  34 STN  4 CRA: wait  1 
+  34 STN  7 CRA p-persistence: wait  1 (u 0.854579)
+  34 STN  8 CRA p-persistence: wait  1 (u 0.706377)
+  34 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 3 wait  1
+  34 STN  9 CRA p-persistence: wait  1 (u 0.630281)
+  34 STN  9 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 2 wait  1
+  35 STN  3 CRA p-persistence: wait  1 (u 0.984722)
+  35 STN  4 CRA p-persistence: wait  1 (u 0.588764)
+  35 STN  4 CRA: wait  1 
+  35 STN  7 CRA p-persistence: wait  1 (u 0.283663)
+  35 STN  8 CRA p-persistence: wait  1 (u 0.488220)
+  35 STN  8 CRA: wait  1 
+  35 STN  9 CRA p-persistence: wait  0 (u 0.085677)
+  35 STN  9 TRANSMIT : SA  9 DA 10 pk   0 channel state  1 stn state (prev R next T) attempts 3
+  35 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  36 STN  3 CRA p-persistence: wait  1 (u 0.572278)
+  36 STN  4 CRA p-persistence: wait  1 (u 0.801737)
+  36 STN  4 CRA: wait  1 
+  36 STN  7 CRA p-persistence: wait  0 (u 0.064235)
+  36 STN  7 TRANSMIT : SA  7 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  36 STN  8 CRA p-persistence: wait  0 (u 0.053766)
+  36 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 4
+  37 STN  3 CRA p-persistence: wait  1 (u 0.959678)
+  37 STN  4 CRA p-persistence: wait  1 (u 0.986678)
+  37 STN  4 CRA: wait  1 
+  37 STN  7 CRA p-persistence: wait  1 (u 0.988916)
+  37 STN  7 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  37 STN  8 CRA p-persistence: wait  1 (u 0.641596)
+  37 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 4 wait  1
+  38 STN  6 PK  ARRIVAL: pk (num   0, arv 37.240044 sarv   38 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   38,   -1, 0)
+  38 STN  6 NEXT INTARV: next-pk 1 Next time  37.2400 ms   0.2979 ia 31.803925
+  38 STN  6 NEXT PK ARV: next-pk 1 Next time  69.0440 ms   0.5524
+  38 STN  3 CRA p-persistence: wait  1 (u 0.923375)
+  38 STN  4 CRA p-persistence: wait  1 (u 0.579141)
+  38 STN  4 CRA: wait  1 
+  38 STN  6 CRA p-persistence: wait  1 (u 0.805966)
+  38 STN  7 CRA p-persistence: wait  1 (u 0.370420)
+  38 STN  7 CRA: wait  1 
+  38 STN  8 CRA p-persistence: wait  1 (u 0.446060)
+  38 STN  8 CRA: wait  1 
+  39 STN  3 CRA p-persistence: wait  0 (u 0.118547)
+  39 STN  3 TRANSMIT : SA  3 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  39 STN  4 CRA p-persistence: wait  1 (u 0.959386)
+  39 STN  4 CRA: wait  1 
+  39 STN  6 CRA p-persistence: wait  1 (u 0.767931)
+  39 STN  7 CRA p-persistence: wait  0 (u 0.155949)
+  39 STN  7 TRANSMIT : SA  7 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 2
+  39 STN  8 CRA p-persistence: wait  1 (u 0.579749)
+  39 STN  8 CRA: wait  1 
+  40 STN  3 CRA p-persistence: wait  1 (u 0.690625)
+  40 STN  3 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  40 STN  4 CRA p-persistence: wait  0 (u 0.069500)
+  40 STN  4 TRANSMIT : SA  4 DA 10 pk   2 channel state  1 stn state (prev R next T) attempts 2
+  40 STN  6 CRA p-persistence: wait  1 (u 0.770949)
+  40 STN  7 CRA p-persistence: wait  0 (u 0.174059)
+  40 STN  7 COLLISION: SA  4 DA 10 pk   1 channel state  1 stn state (prev T next R) attempts 2 wait  0
+  40 STN  8 CRA p-persistence: wait  1 (u 0.308802)
+  40 STN  8 CRA: wait  1 
+  40 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  41 STN  3 CRA p-persistence: wait  1 (u 0.817636)
+  41 STN  3 CRA: wait  1 
+  41 STN  6 CRA p-persistence: wait  0 (u 0.195457)
+  41 STN  6 TRANSMIT : SA  6 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  41 STN  7 CRA p-persistence: wait  1 (u 0.991326)
+  41 STN  7 CRA: wait  1 
+  41 STN  8 CRA p-persistence: wait  1 (u 0.828049)
+  41 STN  8 CRA: wait  1 
+  41 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  42 STN  3 CRA p-persistence: wait  0 (u 0.010808)
+  42 STN  3 TRANSMIT : SA  3 DA 10 pk   0 channel state  1 stn state (prev R next T) attempts 2
+  42 STN  7 CRA p-persistence: wait  0 (u 0.105464)
+  42 STN  7 TRANSMIT : SA  7 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 3
+  42 STN  8 CRA p-persistence: wait  1 (u 0.891259)
+  42 STN  8 CRA: wait  1 
+  43 STN  3 CRA p-persistence: wait  1 (u 0.509388)
+  43 STN  3 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 2 wait  1
+  43 STN  7 CRA p-persistence: wait  0 (u 0.047839)
+  43 STN  7 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 3 wait  0
+  43 STN  8 CRA p-persistence: wait  1 (u 0.964366)
+  43 STN  8 CRA: wait  1 
+  44 STN  3 CRA p-persistence: wait  0 (u 0.125950)
+  44 STN  3 TRANSMIT : SA  3 DA 10 pk   0 channel state  1 stn state (prev R next T) attempts 3
+  44 STN  7 CRA p-persistence: wait  1 (u 0.795421)
+  44 STN  7 CRA: wait  1 
+  44 STN  8 CRA p-persistence: wait  1 (u 0.865642)
+  44 STN  8 CRA: wait  1 
+  44 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  3, L  3) (NM,SAV, iST,TX):   1 (  1,   15,   -1, 0)  2 (  2,   16,   -1, 0)  3 (  3,   23,   -1, 0)
+  45 STN  3 CRA p-persistence: wait  1 (u 0.813677)
+  45 STN  7 CRA p-persistence: wait  0 (u 0.077126)
+  45 STN  7 TRANSMIT : SA  7 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 4
+  45 STN  8 CRA p-persistence: wait  1 (u 0.761702)
+  45 STN  8 CRA: wait  1 
+  45 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 4 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  46 STN  0 PK  ARRIVAL: pk (num   0, arv 45.136784 sarv   46 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   46,   -1, 0)
+  46 STN  0 NEXT INTARV: next-pk 1 Next time  45.1368 ms   0.3611 ia 104.411743
+  46 STN  0 NEXT PK ARV: next-pk 1 Next time 149.5485 ms   1.1964
+  46 STN  0 CRA p-persistence: wait  1 (u 0.591209)
+  46 STN  3 CRA p-persistence: wait  1 (u 0.715044)
+  46 STN  8 CRA p-persistence: wait  1 (u 0.252238)
+  46 STN  8 CRA: wait  1 
+  47 STN  0 CRA p-persistence: wait  1 (u 0.507254)
+  47 STN  3 CRA p-persistence: wait  0 (u 0.007891)
+  47 STN  3 TRANSMIT : SA  3 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  47 STN  8 CRA p-persistence: wait  1 (u 0.499292)
+  47 STN  8 CRA: wait  1 
+  47 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  2,T  3, L  2) (NM,SAV, iST,TX):   2 (  2,   16,   -1, 0)  3 (  3,   23,   -1, 0)
+  48 STN  0 CRA p-persistence: wait  1 (u 0.587885)
+  48 STN  3 CRA p-persistence: wait  0 (u 0.106719)
+  48 STN  3 TRANSMIT : SA  3 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  48 STN  8 CRA p-persistence: wait  1 (u 0.280448)
+  48 STN  8 CRA: wait  1 
+  48 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  3,T  3, L  1) (NM,SAV, iST,TX):   3 (  3,   23,   -1, 0)
+  49 STN  0 CRA p-persistence: wait  1 (u 0.656895)
+  49 STN  3 CRA p-persistence: wait  0 (u 0.059475)
+  49 STN  3 TRANSMIT : SA  3 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  49 STN  8 CRA p-persistence: wait  0 (u 0.188161)
+  49 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 5
+  50 STN  9 PK  ARRIVAL: pk (num   1, arv 49.842966 sarv   50 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   50,   -1, 0)
+  50 STN  9 NEXT INTARV: next-pk 2 Next time  49.8430 ms   0.3987 ia 3.559429
+  50 STN  9 NEXT PK ARV: next-pk 2 Next time  53.4024 ms   0.4272
+  50 STN  0 CRA p-persistence: wait  1 (u 0.288008)
+  50 STN  3 CRA p-persistence: wait  1 (u 0.219313)
+  50 STN  3 COLLISION: SA -1 DA -1 pk   3 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  50 STN  8 CRA p-persistence: wait  0 (u 0.046596)
+  50 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 5 wait  0
+  50 STN  9 CRA p-persistence: wait  1 (u 0.900248)
+  51 STN  0 CRA p-persistence: wait  1 (u 0.633398)
+  51 STN  3 CRA p-persistence: wait  1 (u 0.763781)
+  51 STN  3 CRA: wait  1 
+  51 STN  8 CRA p-persistence: wait  1 (u 0.242148)
+  51 STN  8 CRA: wait  1 
+  51 STN  9 CRA p-persistence: wait  1 (u 0.342553)
+  52 STN  0 CRA p-persistence: wait  1 (u 0.884680)
+  52 STN  3 CRA p-persistence: wait  0 (u 0.016465)
+  52 STN  3 TRANSMIT : SA  3 DA 10 pk   3 channel state  1 stn state (prev R next T) attempts 2
+  52 STN  8 CRA p-persistence: wait  1 (u 0.674634)
+  52 STN  8 CRA: wait  1 
+  52 STN  9 CRA p-persistence: wait  1 (u 0.461398)
+  52 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  53 STN  0 CRA p-persistence: wait  0 (u 0.181191)
+  53 STN  0 TRANSMIT : SA  0 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  53 STN  8 CRA p-persistence: wait  1 (u 0.641338)
+  53 STN  8 CRA: wait  1 
+  53 STN  9 CRA p-persistence: wait  0 (u 0.099958)
+  53 STN  9 TRANSMIT : SA  9 DA 10 pk   1 channel state  2 stn state (prev I next T) attempts 1
+  54 STN  9 PK  ARRIVAL: pk (num   2, arv 53.402395 sarv   54 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  1,   50,   53, 1)  1 (  2,   54,   -1, 0)
+  54 STN  9 NEXT INTARV: next-pk 3 Next time  53.4024 ms   0.4272 ia 27.606064
+  54 STN  9 NEXT PK ARV: next-pk 3 Next time  81.0085 ms   0.6481
+  54 STN  0 CRA p-persistence: wait  1 (u 0.549205)
+  54 STN  0 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  54 STN  8 CRA p-persistence: wait  1 (u 0.305987)
+  54 STN  8 CRA: wait  1 
+  54 STN  9 CRA p-persistence: wait  1 (u 0.374989)
+  54 STN  9 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  55 STN  0 CRA p-persistence: wait  1 (u 0.469596)
+  55 STN  0 CRA: wait  1 
+  55 STN  8 CRA p-persistence: wait  1 (u 0.353558)
+  55 STN  8 CRA: wait  1 
+  55 STN  9 CRA p-persistence: wait  1 (u 0.307010)
+  55 STN  9 CRA: wait  1 
+  56 STN  0 CRA p-persistence: wait  1 (u 0.203223)
+  56 STN  0 CRA: wait  1 
+  56 STN  8 CRA p-persistence: wait  1 (u 0.343848)
+  56 STN  8 CRA: wait  1 
+  56 STN  9 CRA p-persistence: wait  1 (u 0.549166)
+  56 STN  9 CRA: wait  1 
+  57 STN  0 CRA p-persistence: wait  1 (u 0.284318)
+  57 STN  0 CRA: wait  1 
+  57 STN  8 CRA p-persistence: wait  1 (u 0.487969)
+  57 STN  8 CRA: wait  1 
+  57 STN  9 CRA p-persistence: wait  1 (u 0.541639)
+  57 STN  9 CRA: wait  1 
+  58 STN  7 PK  ARRIVAL: pk (num   2, arv 57.162702 sarv   58 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   58,   -1, 0)
+  58 STN  7 NEXT INTARV: next-pk 3 Next time  57.1627 ms   0.4573 ia 8.208863
+  58 STN  7 NEXT PK ARV: next-pk 3 Next time  65.3716 ms   0.5230
+  58 STN  0 CRA p-persistence: wait  1 (u 0.726888)
+  58 STN  0 CRA: wait  1 
+  58 STN  7 CRA p-persistence: wait  1 (u 0.689524)
+  58 STN  8 CRA p-persistence: wait  1 (u 0.338171)
+  58 STN  8 CRA: wait  1 
+  58 STN  9 CRA p-persistence: wait  1 (u 0.343345)
+  58 STN  9 CRA: wait  1 
+  59 STN  0 CRA p-persistence: wait  1 (u 0.866801)
+  59 STN  0 CRA: wait  1 
+  59 STN  7 CRA p-persistence: wait  1 (u 0.239801)
+  59 STN  8 CRA p-persistence: wait  1 (u 0.684187)
+  59 STN  8 CRA: wait  1 
+  59 STN  9 CRA p-persistence: wait  0 (u 0.048566)
+  59 STN  9 TRANSMIT : SA  9 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 2
+  59 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  2,   54,   -1, 0)
+  60 STN  4 PK  ARRIVAL: pk (num   3, arv 59.999116 sarv   60 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   60,   -1, 0)
+  60 STN  4 NEXT INTARV: next-pk 4 Next time  59.9991 ms   0.4800 ia 124.221802
+  60 STN  4 NEXT PK ARV: next-pk 4 Next time 184.2209 ms   1.4738
+  60 STN  0 CRA p-persistence: wait  1 (u 0.459369)
+  60 STN  0 CRA: wait  1 
+  60 STN  4 CRA p-persistence: wait  1 (u 0.399233)
+  60 STN  7 CRA p-persistence: wait  1 (u 0.881814)
+  60 STN  8 CRA p-persistence: wait  1 (u 0.910707)
+  60 STN  8 CRA: wait  1 
+  60 STN  9 CRA p-persistence: wait  0 (u 0.193592)
+  60 STN  9 TRANSMIT : SA  9 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  60 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  61 STN  0 CRA p-persistence: wait  1 (u 0.981736)
+  61 STN  0 CRA: wait  1 
+  61 STN  4 CRA p-persistence: wait  1 (u 0.677141)
+  61 STN  7 CRA p-persistence: wait  1 (u 0.946073)
+  61 STN  8 CRA p-persistence: wait  1 (u 0.975587)
+  61 STN  8 CRA: wait  1 
+  62 STN  0 CRA p-persistence: wait  1 (u 0.893131)
+  62 STN  0 CRA: wait  1 
+  62 STN  4 CRA p-persistence: wait  1 (u 0.429161)
+  62 STN  7 CRA p-persistence: wait  1 (u 0.681554)
+  62 STN  8 CRA p-persistence: wait  1 (u 0.523283)
+  62 STN  8 CRA: wait  1 
+  63 STN  0 CRA p-persistence: wait  1 (u 0.716977)
+  63 STN  0 CRA: wait  1 
+  63 STN  4 CRA p-persistence: wait  0 (u 0.122148)
+  63 STN  4 TRANSMIT : SA  4 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  63 STN  7 CRA p-persistence: wait  1 (u 0.240621)
+  63 STN  8 CRA p-persistence: wait  1 (u 0.248796)
+  63 STN  8 CRA: wait  1 
+  63 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  64 STN  0 CRA p-persistence: wait  1 (u 0.565741)
+  64 STN  0 CRA: wait  1 
+  64 STN  7 CRA p-persistence: wait  1 (u 0.416320)
+  64 STN  8 CRA p-persistence: wait  1 (u 0.619960)
+  64 STN  8 CRA: wait  1 
+  65 STN  1 PK  ARRIVAL: pk (num   0, arv 64.932655 sarv   65 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  0,   65,   -1, 0)
+  65 STN  1 NEXT INTARV: next-pk 1 Next time  64.9327 ms   0.5195 ia 5.877487
+  65 STN  1 NEXT PK ARV: next-pk 1 Next time  70.8101 ms   0.5665
+  65 STN  0 CRA p-persistence: wait  1 (u 0.353808)
+  65 STN  0 CRA: wait  1 
+  65 STN  1 CRA p-persistence: wait  1 (u 0.402070)
+  65 STN  7 CRA p-persistence: wait  0 (u 0.066867)
+  65 STN  7 TRANSMIT : SA  7 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  65 STN  8 CRA p-persistence: wait  1 (u 0.362524)
+  65 STN  8 CRA: wait  1 
+  65 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  66 STN  7 PK  ARRIVAL: pk (num   3, arv 65.371565 sarv   66 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   66,   -1, 0)
+  66 STN  7 NEXT INTARV: next-pk 4 Next time  65.3716 ms   0.5230 ia 44.705158
+  66 STN  7 NEXT PK ARV: next-pk 4 Next time 110.0767 ms   0.8806
+  66 STN  0 CRA p-persistence: wait  1 (u 0.945737)
+  66 STN  0 CRA: wait  1 
+  66 STN  1 CRA p-persistence: wait  1 (u 0.762441)
+  66 STN  7 CRA p-persistence: wait  1 (u 0.749056)
+  66 STN  8 CRA p-persistence: wait  1 (u 0.892125)
+  66 STN  8 CRA: wait  1 
+  67 STN  0 CRA p-persistence: wait  1 (u 0.576534)
+  67 STN  0 CRA: wait  1 
+  67 STN  1 CRA p-persistence: wait  0 (u 0.060880)
+  67 STN  1 TRANSMIT : SA  1 DA 10 pk   0 channel state  1 stn state (prev I next T) attempts 1
+  67 STN  7 CRA p-persistence: wait  1 (u 0.412002)
+  67 STN  8 CRA p-persistence: wait  0 (u 0.076568)
+  67 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 6
+  68 STN  0 CRA p-persistence: wait  1 (u 0.704240)
+  68 STN  0 CRA: wait  1 
+  68 STN  1 CRA p-persistence: wait  1 (u 0.317040)
+  68 STN  1 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  68 STN  7 CRA p-persistence: wait  1 (u 0.368247)
+  68 STN  8 CRA p-persistence: wait  0 (u 0.089477)
+  68 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 6 wait  0
+  69 STN  0 CRA p-persistence: wait  0 (u 0.007723)
+  69 STN  0 TRANSMIT : SA  0 DA 10 pk   0 channel state  1 stn state (prev R next T) attempts 2
+  69 STN  1 CRA p-persistence: wait  1 (u 0.799986)
+  69 STN  1 CRA: wait  1 
+  69 STN  7 CRA p-persistence: wait  1 (u 0.642237)
+  69 STN  8 CRA p-persistence: wait  1 (u 0.627014)
+  69 STN  8 CRA: wait  1 
+  69 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  70 STN  6 PK  ARRIVAL: pk (num   1, arv 69.043968 sarv   70 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,   70,   -1, 0)
+  70 STN  6 NEXT INTARV: next-pk 2 Next time  69.0440 ms   0.5524 ia 10.286654
+  70 STN  6 NEXT PK ARV: next-pk 2 Next time  79.3306 ms   0.6346
+  70 STN  1 CRA p-persistence: wait  0 (u 0.007029)
+  70 STN  1 TRANSMIT : SA  1 DA 10 pk   0 channel state  1 stn state (prev R next T) attempts 2
+  70 STN  6 CRA p-persistence: wait  0 (u 0.014592)
+  70 STN  6 TRANSMIT : SA  6 DA 10 pk   1 channel state  2 stn state (prev I next T) attempts 1
+  70 STN  7 CRA p-persistence: wait  1 (u 0.394045)
+  70 STN  8 CRA p-persistence: wait  0 (u 0.105963)
+  70 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  3 stn state (prev R next T) attempts 7
+  71 STN  1 PK  ARRIVAL: pk (num   1, arv 70.810143 sarv   71 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  0,   65,   67, 2)  1 (  1,   71,   -1, 0)
+  71 STN  1 NEXT INTARV: next-pk 2 Next time  70.8101 ms   0.5665 ia 27.924265
+  71 STN  1 NEXT PK ARV: next-pk 2 Next time  98.7344 ms   0.7899
+  71 STN  1 CRA p-persistence: wait  1 (u 0.456466)
+  71 STN  1 COLLISION: SA -1 DA -1 pk   0 channel state  0 stn state (prev T next R) attempts 2 wait  1
+  71 STN  6 CRA p-persistence: wait  1 (u 0.706233)
+  71 STN  6 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  71 STN  7 CRA p-persistence: wait  1 (u 0.751933)
+  71 STN  8 CRA p-persistence: wait  1 (u 0.858534)
+  71 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 7 wait  1
+  72 STN  1 CRA p-persistence: wait  0 (u 0.044878)
+  72 STN  1 TRANSMIT : SA  1 DA 10 pk   0 channel state  1 stn state (prev R next T) attempts 3
+  72 STN  6 CRA p-persistence: wait  1 (u 0.222747)
+  72 STN  6 CRA: wait  1 
+  72 STN  7 CRA p-persistence: wait  1 (u 0.598472)
+  72 STN  8 CRA p-persistence: wait  1 (u 0.624383)
+  72 STN  8 CRA: wait  1 
+  72 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  1,   71,   -1, 0)
+  73 STN  1 CRA p-persistence: wait  1 (u 0.589503)
+  73 STN  6 CRA p-persistence: wait  1 (u 0.944152)
+  73 STN  6 CRA: wait  1 
+  73 STN  7 CRA p-persistence: wait  1 (u 0.420407)
+  73 STN  8 CRA p-persistence: wait  1 (u 0.743477)
+  73 STN  8 CRA: wait  1 
+  74 STN  1 CRA p-persistence: wait  0 (u 0.078582)
+  74 STN  1 TRANSMIT : SA  1 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+  74 STN  6 CRA p-persistence: wait  1 (u 0.887347)
+  74 STN  6 CRA: wait  1 
+  74 STN  7 CRA p-persistence: wait  1 (u 0.918167)
+  74 STN  8 CRA p-persistence: wait  1 (u 0.517619)
+  74 STN  8 CRA: wait  1 
+  74 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  75 STN  8 PK  ARRIVAL: pk (num   2, arv 74.504931 sarv   75 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  1,   27,   28, 7)  1 (  2,   75,   -1, 0)
+  75 STN  8 NEXT INTARV: next-pk 3 Next time  74.5049 ms   0.5960 ia 55.740646
+  75 STN  8 NEXT PK ARV: next-pk 3 Next time 130.2456 ms   1.0420
+  75 STN  6 CRA p-persistence: wait  0 (u 0.018270)
+  75 STN  6 TRANSMIT : SA  6 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 2
+  75 STN  7 CRA p-persistence: wait  1 (u 0.230452)
+  75 STN  8 CRA p-persistence: wait  0 (u 0.146016)
+  75 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  2 stn state (prev R next T) attempts 8
+  76 STN  3 PK  ARRIVAL: pk (num   4, arv 75.779755 sarv   76 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,   76,   -1, 0)
+  76 STN  3 NEXT INTARV: next-pk 5 Next time  75.7798 ms   0.6062 ia 14.426085
+  76 STN  3 NEXT PK ARV: next-pk 5 Next time  90.2058 ms   0.7216
+  76 STN  3 CRA p-persistence: wait  1 (u 0.334323)
+  76 STN  6 CRA p-persistence: wait  1 (u 0.514944)
+  76 STN  6 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 2 wait  1
+  76 STN  7 CRA p-persistence: wait  1 (u 0.466949)
+  76 STN  8 CRA p-persistence: wait  1 (u 0.687801)
+  76 STN  8 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 8 wait  1
+  77 STN  3 CRA p-persistence: wait  0 (u 0.109279)
+  77 STN  3 TRANSMIT : SA  3 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+  77 STN  6 CRA p-persistence: wait  1 (u 0.754173)
+  77 STN  6 CRA: wait  1 
+  77 STN  7 CRA p-persistence: wait  1 (u 0.554446)
+  77 STN  8 CRA p-persistence: wait  1 (u 0.379441)
+  77 STN  8 CRA: wait  1 
+  77 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  78 STN  6 CRA p-persistence: wait  1 (u 0.537669)
+  78 STN  6 CRA: wait  1 
+  78 STN  7 CRA p-persistence: wait  1 (u 0.960048)
+  78 STN  8 CRA p-persistence: wait  1 (u 0.286650)
+  78 STN  8 CRA: wait  1 
+  79 STN  6 CRA p-persistence: wait  1 (u 0.974184)
+  79 STN  6 CRA: wait  1 
+  79 STN  7 CRA p-persistence: wait  1 (u 0.712494)
+  79 STN  8 CRA p-persistence: wait  0 (u 0.019780)
+  79 STN  8 TRANSMIT : SA  8 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 9
+  79 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 9 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  2,   75,   -1, 0)
+  80 STN  6 PK  ARRIVAL: pk (num   2, arv 79.330623 sarv   80 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  1,   70,   70, 2)  1 (  2,   80,   -1, 0)
+  80 STN  6 NEXT INTARV: next-pk 3 Next time  79.3306 ms   0.6346 ia 79.893684
+  80 STN  6 NEXT PK ARV: next-pk 3 Next time 159.2243 ms   1.2738
+  80 STN  6 CRA p-persistence: wait  1 (u 0.310800)
+  80 STN  6 CRA: wait  1 
+  80 STN  7 CRA p-persistence: wait  1 (u 0.440624)
+  80 STN  8 CRA p-persistence: wait  1 (u 0.487066)
+  81 STN  6 CRA p-persistence: wait  1 (u 0.286995)
+  81 STN  6 CRA: wait  1 
+  81 STN  7 CRA p-persistence: wait  1 (u 0.857670)
+  81 STN  8 CRA p-persistence: wait  0 (u 0.168695)
+  81 STN  8 TRANSMIT : SA  8 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  81 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  82 STN  9 PK  ARRIVAL: pk (num   3, arv 81.008459 sarv   82 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,   82,   -1, 0)
+  82 STN  9 NEXT INTARV: next-pk 4 Next time  81.0085 ms   0.6481 ia 44.022690
+  82 STN  9 NEXT PK ARV: next-pk 4 Next time 125.0311 ms   1.0002
+  82 STN  6 CRA p-persistence: wait  1 (u 0.477662)
+  82 STN  6 CRA: wait  1 
+  82 STN  7 CRA p-persistence: wait  1 (u 0.572015)
+  82 STN  9 CRA p-persistence: wait  1 (u 0.767378)
+  83 STN  6 CRA p-persistence: wait  1 (u 0.261444)
+  83 STN  6 CRA: wait  1 
+  83 STN  7 CRA p-persistence: wait  1 (u 0.275531)
+  83 STN  9 CRA p-persistence: wait  1 (u 0.822752)
+  84 STN  6 CRA p-persistence: wait  1 (u 0.950577)
+  84 STN  6 CRA: wait  1 
+  84 STN  7 CRA p-persistence: wait  1 (u 0.738639)
+  84 STN  9 CRA p-persistence: wait  1 (u 0.660175)
+  85 STN  6 CRA p-persistence: wait  0 (u 0.089431)
+  85 STN  6 TRANSMIT : SA  6 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 3
+  85 STN  7 CRA p-persistence: wait  1 (u 0.493556)
+  85 STN  9 CRA p-persistence: wait  1 (u 0.893109)
+  85 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  2,   80,   -1, 0)
+  86 STN  6 CRA p-persistence: wait  1 (u 0.993938)
+  86 STN  7 CRA p-persistence: wait  1 (u 0.797280)
+  86 STN  9 CRA p-persistence: wait  1 (u 0.664897)
+  87 STN  6 CRA p-persistence: wait  0 (u 0.087921)
+  87 STN  6 TRANSMIT : SA  6 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+  87 STN  7 CRA p-persistence: wait  1 (u 0.661395)
+  87 STN  9 CRA p-persistence: wait  1 (u 0.767437)
+  87 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  88 STN  7 CRA p-persistence: wait  1 (u 0.692115)
+  88 STN  9 CRA p-persistence: wait  1 (u 0.993476)
+  89 STN  7 CRA p-persistence: wait  1 (u 0.310408)
+  89 STN  9 CRA p-persistence: wait  1 (u 0.415587)
+  90 STN  7 CRA p-persistence: wait  0 (u 0.034489)
+  90 STN  7 TRANSMIT : SA  7 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+  90 STN  9 CRA p-persistence: wait  1 (u 0.298819)
+  90 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  91 STN  3 PK  ARRIVAL: pk (num   5, arv 90.205841 sarv   91 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,   91,   -1, 0)
+  91 STN  3 NEXT INTARV: next-pk 6 Next time  90.2058 ms   0.7216 ia 177.815353
+  91 STN  3 NEXT PK ARV: next-pk 6 Next time 268.0212 ms   2.1442
+  91 STN  3 CRA p-persistence: wait  1 (u 0.934586)
+  91 STN  9 CRA p-persistence: wait  1 (u 0.489000)
+  92 STN  3 CRA p-persistence: wait  0 (u 0.124995)
+  92 STN  3 TRANSMIT : SA  3 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+  92 STN  9 CRA p-persistence: wait  0 (u 0.012755)
+  92 STN  9 TRANSMIT : SA  9 DA 10 pk   3 channel state  2 stn state (prev I next T) attempts 1
+  93 STN  3 CRA p-persistence: wait  1 (u 0.476315)
+  93 STN  3 COLLISION: SA -1 DA -1 pk   5 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  93 STN  9 CRA p-persistence: wait  1 (u 0.927177)
+  93 STN  9 COLLISION: SA -1 DA -1 pk   3 channel state  0 stn state (prev T next R) attempts 1 wait  1
+  94 STN  3 CRA p-persistence: wait  1 (u 0.923453)
+  94 STN  3 CRA: wait  1 
+  94 STN  9 CRA p-persistence: wait  1 (u 0.267361)
+  94 STN  9 CRA: wait  1 
+  95 STN  3 CRA p-persistence: wait  0 (u 0.002802)
+  95 STN  3 TRANSMIT : SA  3 DA 10 pk   5 channel state  1 stn state (prev R next T) attempts 2
+  95 STN  9 CRA p-persistence: wait  1 (u 0.703208)
+  95 STN  9 CRA: wait  1 
+  95 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  96 STN  9 CRA p-persistence: wait  0 (u 0.017215)
+  96 STN  9 TRANSMIT : SA  9 DA 10 pk   3 channel state  1 stn state (prev R next T) attempts 2
+  96 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+  99 STN  1 PK  ARRIVAL: pk (num   2, arv 98.734407 sarv   99 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,   99,   -1, 0)
+  99 STN  1 NEXT INTARV: next-pk 3 Next time  98.7344 ms   0.7899 ia 28.071213
+  99 STN  1 NEXT PK ARV: next-pk 3 Next time 126.8056 ms   1.0144
+  99 STN  1 CRA p-persistence: wait  1 (u 0.394674)
+ 100 STN  1 CRA p-persistence: wait  1 (u 0.822905)
+ 101 STN  1 CRA p-persistence: wait  1 (u 0.305796)
+ 102 STN  1 CRA p-persistence: wait  0 (u 0.144814)
+ 102 STN  1 TRANSMIT : SA  1 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 102 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 111 STN  7 PK  ARRIVAL: pk (num   4, arv 110.076723 sarv  111 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  111,   -1, 0)
+ 111 STN  7 NEXT INTARV: next-pk 5 Next time 110.0767 ms   0.8806 ia 72.052483
+ 111 STN  7 NEXT PK ARV: next-pk 5 Next time 182.1292 ms   1.4570
+ 111 STN  7 CRA p-persistence: wait  1 (u 0.303655)
+ 112 STN  7 CRA p-persistence: wait  1 (u 0.959537)
+ 113 STN  2 PK  ARRIVAL: pk (num   3, arv 112.135899 sarv  113 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  113,   -1, 0)
+ 113 STN  2 NEXT INTARV: next-pk 4 Next time 112.1359 ms   0.8971 ia 20.891380
+ 113 STN  2 NEXT PK ARV: next-pk 4 Next time 133.0273 ms   1.0642
+ 113 STN  2 CRA p-persistence: wait  1 (u 0.343653)
+ 113 STN  7 CRA p-persistence: wait  1 (u 0.428421)
+ 114 STN  2 CRA p-persistence: wait  1 (u 0.450631)
+ 114 STN  7 CRA p-persistence: wait  1 (u 0.761637)
+ 115 STN  5 PK  ARRIVAL: pk (num   1, arv 114.820780 sarv  115 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  115,   -1, 0)
+ 115 STN  5 NEXT INTARV: next-pk 2 Next time 114.8208 ms   0.9186 ia 25.361294
+ 115 STN  5 NEXT PK ARV: next-pk 2 Next time 140.1821 ms   1.1215
+ 115 STN  2 CRA p-persistence: wait  1 (u 0.598889)
+ 115 STN  5 CRA p-persistence: wait  1 (u 0.807250)
+ 115 STN  7 CRA p-persistence: wait  1 (u 0.535436)
+ 116 STN  2 CRA p-persistence: wait  1 (u 0.590688)
+ 116 STN  5 CRA p-persistence: wait  1 (u 0.843824)
+ 116 STN  7 CRA p-persistence: wait  1 (u 0.976859)
+ 117 STN  2 CRA p-persistence: wait  1 (u 0.292921)
+ 117 STN  5 CRA p-persistence: wait  1 (u 0.251793)
+ 117 STN  7 CRA p-persistence: wait  1 (u 0.779597)
+ 118 STN  2 CRA p-persistence: wait  1 (u 0.539960)
+ 118 STN  5 CRA p-persistence: wait  0 (u 0.196018)
+ 118 STN  5 TRANSMIT : SA  5 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 118 STN  7 CRA p-persistence: wait  0 (u 0.193100)
+ 118 STN  7 TRANSMIT : SA  7 DA 10 pk   4 channel state  2 stn state (prev I next T) attempts 1
+ 119 STN  2 CRA p-persistence: wait  0 (u 0.139400)
+ 119 STN  2 TRANSMIT : SA  2 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 119 STN  5 CRA p-persistence: wait  1 (u 0.225528)
+ 119 STN  5 COLLISION: SA  2 DA 10 pk   1 channel state  1 stn state (prev T next R) attempts 1 wait  1
+ 119 STN  7 CRA p-persistence: wait  1 (u 0.613566)
+ 119 STN  7 COLLISION: SA  2 DA 10 pk   4 channel state  1 stn state (prev T next R) attempts 1 wait  1
+ 119 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 120 STN  5 CRA p-persistence: wait  0 (u 0.191831)
+ 120 STN  5 TRANSMIT : SA  5 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 2
+ 120 STN  7 CRA p-persistence: wait  0 (u 0.198689)
+ 120 STN  7 TRANSMIT : SA  7 DA 10 pk   4 channel state  2 stn state (prev R next T) attempts 2
+ 121 STN  5 CRA p-persistence: wait  1 (u 0.594183)
+ 121 STN  5 COLLISION: SA -1 DA -1 pk   1 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 121 STN  7 CRA p-persistence: wait  1 (u 0.626531)
+ 121 STN  7 COLLISION: SA -1 DA -1 pk   4 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 122 STN  5 CRA p-persistence: wait  1 (u 0.318757)
+ 122 STN  5 CRA: wait  1 
+ 122 STN  7 CRA p-persistence: wait  0 (u 0.186252)
+ 122 STN  7 TRANSMIT : SA  7 DA 10 pk   4 channel state  1 stn state (prev R next T) attempts 3
+ 122 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 123 STN  5 CRA p-persistence: wait  1 (u 0.515934)
+ 123 STN  5 CRA: wait  1 
+ 124 STN  5 CRA p-persistence: wait  0 (u 0.079362)
+ 124 STN  5 TRANSMIT : SA  5 DA 10 pk   1 channel state  1 stn state (prev R next T) attempts 3
+ 124 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 126 STN  9 PK  ARRIVAL: pk (num   4, arv 125.031149 sarv  126 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  126,   -1, 0)
+ 126 STN  9 NEXT INTARV: next-pk 5 Next time 125.0311 ms   1.0002 ia 5.254796
+ 126 STN  9 NEXT PK ARV: next-pk 5 Next time 130.2859 ms   1.0423
+ 126 STN  9 CRA p-persistence: wait  1 (u 0.333059)
+ 127 STN  1 PK  ARRIVAL: pk (num   3, arv 126.805620 sarv  127 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  127,   -1, 0)
+ 127 STN  1 NEXT INTARV: next-pk 4 Next time 126.8056 ms   1.0144 ia 3.890575
+ 127 STN  1 NEXT PK ARV: next-pk 4 Next time 130.6962 ms   1.0456
+ 127 STN  1 CRA p-persistence: wait  1 (u 0.824429)
+ 127 STN  9 CRA p-persistence: wait  1 (u 0.941222)
+ 128 STN  1 CRA p-persistence: wait  1 (u 0.876768)
+ 128 STN  9 CRA p-persistence: wait  1 (u 0.358503)
+ 129 STN  1 CRA p-persistence: wait  0 (u 0.155474)
+ 129 STN  1 TRANSMIT : SA  1 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 129 STN  9 CRA p-persistence: wait  1 (u 0.936868)
+ 129 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 130 STN  9 CRA p-persistence: wait  1 (u 0.922302)
+ 131 STN  1 PK  ARRIVAL: pk (num   4, arv 130.696195 sarv  131 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  131,   -1, 0)
+ 131 STN  1 NEXT INTARV: next-pk 5 Next time 130.6962 ms   1.0456 ia 18.035332
+ 131 STN  1 NEXT PK ARV: next-pk 5 Next time 148.7315 ms   1.1899
+ 131 STN  8 PK  ARRIVAL: pk (num   3, arv 130.245578 sarv  131 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  131,   -1, 0)
+ 131 STN  8 NEXT INTARV: next-pk 4 Next time 130.2456 ms   1.0420 ia 7.634608
+ 131 STN  8 NEXT PK ARV: next-pk 4 Next time 137.8802 ms   1.1030
+ 131 STN  9 PK  ARRIVAL: pk (num   5, arv 130.285945 sarv  131 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  4,  126,   -1, 0)  1 (  5,  131,   -1, 0)
+ 131 STN  9 NEXT INTARV: next-pk 6 Next time 130.2859 ms   1.0423 ia 14.878958
+ 131 STN  9 NEXT PK ARV: next-pk 6 Next time 145.1649 ms   1.1613
+ 131 STN  1 CRA p-persistence: wait  1 (u 0.487827)
+ 131 STN  8 CRA p-persistence: wait  1 (u 0.898649)
+ 131 STN  9 CRA p-persistence: wait  1 (u 0.511691)
+ 132 STN  1 CRA p-persistence: wait  1 (u 0.510589)
+ 132 STN  8 CRA p-persistence: wait  0 (u 0.158520)
+ 132 STN  8 TRANSMIT : SA  8 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 132 STN  9 CRA p-persistence: wait  0 (u 0.081251)
+ 132 STN  9 TRANSMIT : SA  9 DA 10 pk   4 channel state  2 stn state (prev I next T) attempts 1
+ 133 STN  1 CRA p-persistence: wait  1 (u 0.417375)
+ 133 STN  8 CRA p-persistence: wait  1 (u 0.886437)
+ 133 STN  8 COLLISION: SA -1 DA -1 pk   3 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 133 STN  9 CRA p-persistence: wait  0 (u 0.014372)
+ 133 STN  9 COLLISION: SA -1 DA -1 pk   4 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 134 STN  2 PK  ARRIVAL: pk (num   4, arv 133.027279 sarv  134 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  134,   -1, 0)
+ 134 STN  2 NEXT INTARV: next-pk 5 Next time 133.0273 ms   1.0642 ia 24.055206
+ 134 STN  2 NEXT PK ARV: next-pk 5 Next time 157.0825 ms   1.2567
+ 134 STN  1 CRA p-persistence: wait  1 (u 0.609437)
+ 134 STN  2 CRA p-persistence: wait  0 (u 0.116333)
+ 134 STN  2 TRANSMIT : SA  2 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 134 STN  8 CRA p-persistence: wait  1 (u 0.531650)
+ 134 STN  8 CRA: wait  1 
+ 134 STN  9 CRA p-persistence: wait  1 (u 0.741451)
+ 134 STN  9 CRA: wait  1 
+ 134 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 135 STN  1 CRA p-persistence: wait  0 (u 0.148236)
+ 135 STN  1 TRANSMIT : SA  1 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 135 STN  8 CRA p-persistence: wait  0 (u 0.129361)
+ 135 STN  8 TRANSMIT : SA  8 DA 10 pk   3 channel state  2 stn state (prev R next T) attempts 2
+ 135 STN  9 CRA p-persistence: wait  1 (u 0.766502)
+ 135 STN  9 CRA: wait  1 
+ 136 STN  1 CRA p-persistence: wait  1 (u 0.310692)
+ 136 STN  1 COLLISION: SA -1 DA -1 pk   4 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 136 STN  8 CRA p-persistence: wait  1 (u 0.601180)
+ 136 STN  8 COLLISION: SA -1 DA -1 pk   3 channel state  0 stn state (prev T next R) attempts 2 wait  1
+ 136 STN  9 CRA p-persistence: wait  1 (u 0.667614)
+ 136 STN  9 CRA: wait  1 
+ 137 STN  1 CRA p-persistence: wait  1 (u 0.858803)
+ 137 STN  1 CRA: wait  1 
+ 137 STN  8 CRA p-persistence: wait  1 (u 0.603542)
+ 137 STN  8 CRA: wait  1 
+ 137 STN  9 CRA p-persistence: wait  0 (u 0.135205)
+ 137 STN  9 TRANSMIT : SA  9 DA 10 pk   4 channel state  1 stn state (prev R next T) attempts 2
+ 137 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  5,  131,   -1, 0)
+ 138 STN  8 PK  ARRIVAL: pk (num   4, arv 137.880186 sarv  138 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  3,  131,  132, 2)  1 (  4,  138,   -1, 0)
+ 138 STN  8 NEXT INTARV: next-pk 5 Next time 137.8802 ms   1.1030 ia 12.887971
+ 138 STN  8 NEXT PK ARV: next-pk 5 Next time 150.7682 ms   1.2061
+ 138 STN  1 CRA p-persistence: wait  1 (u 0.779367)
+ 138 STN  1 CRA: wait  1 
+ 138 STN  8 CRA p-persistence: wait  0 (u 0.134650)
+ 138 STN  8 TRANSMIT : SA  8 DA 10 pk   3 channel state  1 stn state (prev R next T) attempts 3
+ 138 STN  9 CRA p-persistence: wait  1 (u 0.665146)
+ 138 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 3 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  4,  138,   -1, 0)
+ 139 STN  1 CRA p-persistence: wait  1 (u 0.296606)
+ 139 STN  1 CRA: wait  1 
+ 139 STN  8 CRA p-persistence: wait  1 (u 0.407152)
+ 139 STN  9 CRA p-persistence: wait  1 (u 0.722132)
+ 140 STN  1 CRA p-persistence: wait  1 (u 0.295783)
+ 140 STN  1 CRA: wait  1 
+ 140 STN  8 CRA p-persistence: wait  0 (u 0.058774)
+ 140 STN  8 TRANSMIT : SA  8 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 140 STN  9 CRA p-persistence: wait  1 (u 0.516138)
+ 140 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 141 STN  5 PK  ARRIVAL: pk (num   2, arv 140.182074 sarv  141 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  141,   -1, 0)
+ 141 STN  5 NEXT INTARV: next-pk 3 Next time 140.1821 ms   1.1215 ia 28.240206
+ 141 STN  5 NEXT PK ARV: next-pk 3 Next time 168.4223 ms   1.3474
+ 141 STN  1 CRA p-persistence: wait  0 (u 0.175841)
+ 141 STN  1 TRANSMIT : SA  1 DA 10 pk   4 channel state  1 stn state (prev R next T) attempts 2
+ 141 STN  5 CRA p-persistence: wait  1 (u 0.492550)
+ 141 STN  9 CRA p-persistence: wait  1 (u 0.687025)
+ 141 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 142 STN  5 CRA p-persistence: wait  1 (u 0.656163)
+ 142 STN  9 CRA p-persistence: wait  1 (u 0.495302)
+ 143 STN  5 CRA p-persistence: wait  0 (u 0.099303)
+ 143 STN  5 TRANSMIT : SA  5 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 143 STN  9 CRA p-persistence: wait  1 (u 0.961065)
+ 143 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 144 STN  9 CRA p-persistence: wait  1 (u 0.717472)
+ 145 STN  9 CRA p-persistence: wait  1 (u 0.435665)
+ 146 STN  9 PK  ARRIVAL: pk (num   6, arv 145.164903 sarv  146 Tx-count  0) QU Queue (H  1,T  2, L  2) (NM,SAV, iST,TX):   1 (  5,  131,   -1, 0)  2 (  6,  146,   -1, 0)
+ 146 STN  9 NEXT INTARV: next-pk 7 Next time 145.1649 ms   1.1613 ia 11.815373
+ 146 STN  9 NEXT PK ARV: next-pk 7 Next time 156.9803 ms   1.2558
+ 146 STN  9 CRA p-persistence: wait  1 (u 0.252696)
+ 147 STN  9 CRA p-persistence: wait  1 (u 0.563732)
+ 148 STN  9 CRA p-persistence: wait  1 (u 0.442569)
+ 149 STN  1 PK  ARRIVAL: pk (num   5, arv 148.731527 sarv  149 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  149,   -1, 0)
+ 149 STN  1 NEXT INTARV: next-pk 6 Next time 148.7315 ms   1.1899 ia 74.379295
+ 149 STN  1 NEXT PK ARV: next-pk 6 Next time 223.1108 ms   1.7849
+ 149 STN  1 CRA p-persistence: wait  1 (u 0.979316)
+ 149 STN  9 CRA p-persistence: wait  1 (u 0.321229)
+ 150 STN  0 PK  ARRIVAL: pk (num   1, arv 149.548527 sarv  150 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  1,  150,   -1, 0)
+ 150 STN  0 NEXT INTARV: next-pk 2 Next time 149.5485 ms   1.1964 ia 33.824654
+ 150 STN  0 NEXT PK ARV: next-pk 2 Next time 183.3732 ms   1.4670
+ 150 STN  0 CRA p-persistence: wait  0 (u 0.192832)
+ 150 STN  0 TRANSMIT : SA  0 DA 10 pk   1 channel state  1 stn state (prev I next T) attempts 1
+ 150 STN  1 CRA p-persistence: wait  1 (u 0.485410)
+ 150 STN  9 CRA p-persistence: wait  1 (u 0.702562)
+ 150 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 151 STN  8 PK  ARRIVAL: pk (num   5, arv 150.768157 sarv  151 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  151,   -1, 0)
+ 151 STN  8 NEXT INTARV: next-pk 6 Next time 150.7682 ms   1.2061 ia 28.738602
+ 151 STN  8 NEXT PK ARV: next-pk 6 Next time 179.5068 ms   1.4361
+ 151 STN  1 CRA p-persistence: wait  1 (u 0.522384)
+ 151 STN  8 CRA p-persistence: wait  1 (u 0.792750)
+ 151 STN  9 CRA p-persistence: wait  1 (u 0.316374)
+ 152 STN  1 CRA p-persistence: wait  1 (u 0.335300)
+ 152 STN  8 CRA p-persistence: wait  1 (u 0.259017)
+ 152 STN  9 CRA p-persistence: wait  1 (u 0.391735)
+ 153 STN  1 CRA p-persistence: wait  1 (u 0.609212)
+ 153 STN  8 CRA p-persistence: wait  1 (u 0.321734)
+ 153 STN  9 CRA p-persistence: wait  0 (u 0.071128)
+ 153 STN  9 TRANSMIT : SA  9 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 153 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  2,T  2, L  1) (NM,SAV, iST,TX):   2 (  6,  146,   -1, 0)
+ 154 STN  1 CRA p-persistence: wait  1 (u 0.627632)
+ 154 STN  8 CRA p-persistence: wait  0 (u 0.189740)
+ 154 STN  8 TRANSMIT : SA  8 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 154 STN  9 CRA p-persistence: wait  1 (u 0.700762)
+ 154 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 155 STN  1 CRA p-persistence: wait  1 (u 0.567250)
+ 155 STN  9 CRA p-persistence: wait  1 (u 0.354842)
+ 156 STN  1 CRA p-persistence: wait  0 (u 0.154502)
+ 156 STN  1 TRANSMIT : SA  1 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 156 STN  9 CRA p-persistence: wait  1 (u 0.321079)
+ 156 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 157 STN  9 PK  ARRIVAL: pk (num   7, arv 156.980276 sarv  157 Tx-count  0) QU Queue (H  2,T  3, L  2) (NM,SAV, iST,TX):   2 (  6,  146,   -1, 0)  3 (  7,  157,   -1, 0)
+ 157 STN  9 NEXT INTARV: next-pk 8 Next time 156.9803 ms   1.2558 ia 0.638715
+ 157 STN  9 NEXT PK ARV: next-pk 8 Next time 157.6190 ms   1.2610
+ 157 STN  9 CRA p-persistence: wait  0 (u 0.090774)
+ 157 STN  9 TRANSMIT : SA  9 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 157 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  3,T  3, L  1) (NM,SAV, iST,TX):   3 (  7,  157,   -1, 0)
+ 158 STN  2 PK  ARRIVAL: pk (num   5, arv 157.082486 sarv  158 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  158,   -1, 0)
+ 158 STN  2 NEXT INTARV: next-pk 6 Next time 157.0825 ms   1.2567 ia 1.555986
+ 158 STN  2 NEXT PK ARV: next-pk 6 Next time 158.6385 ms   1.2691
+ 158 STN  9 PK  ARRIVAL: pk (num   8, arv 157.618991 sarv  158 Tx-count  0) QU Queue (H  3,T  4, L  2) (NM,SAV, iST,TX):   3 (  7,  157,   -1, 0)  4 (  8,  158,   -1, 0)
+ 158 STN  9 NEXT INTARV: next-pk 9 Next time 157.6190 ms   1.2610 ia 30.843420
+ 158 STN  9 NEXT PK ARV: next-pk 9 Next time 188.4624 ms   1.5077
+ 158 STN  2 CRA p-persistence: wait  1 (u 0.337806)
+ 158 STN  9 CRA p-persistence: wait  0 (u 0.121353)
+ 158 STN  9 TRANSMIT : SA  9 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 158 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  4,T  4, L  1) (NM,SAV, iST,TX):   4 (  8,  158,   -1, 0)
+ 159 STN  2 PK  ARRIVAL: pk (num   6, arv 158.638471 sarv  159 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  5,  158,   -1, 0)  1 (  6,  159,   -1, 0)
+ 159 STN  2 NEXT INTARV: next-pk 7 Next time 158.6385 ms   1.2691 ia 68.908257
+ 159 STN  2 NEXT PK ARV: next-pk 7 Next time 227.5467 ms   1.8204
+ 159 STN  2 CRA p-persistence: wait  1 (u 0.547965)
+ 159 STN  9 CRA p-persistence: wait  0 (u 0.130893)
+ 159 STN  9 TRANSMIT : SA  9 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 159 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 160 STN  6 PK  ARRIVAL: pk (num   3, arv 159.224307 sarv  160 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  160,   -1, 0)
+ 160 STN  6 NEXT INTARV: next-pk 4 Next time 159.2243 ms   1.2738 ia 53.281475
+ 160 STN  6 NEXT PK ARV: next-pk 4 Next time 212.5058 ms   1.7000
+ 160 STN  2 CRA p-persistence: wait  1 (u 0.935551)
+ 160 STN  6 CRA p-persistence: wait  1 (u 0.546758)
+ 161 STN  2 CRA p-persistence: wait  1 (u 0.808902)
+ 161 STN  6 CRA p-persistence: wait  1 (u 0.401416)
+ 162 STN  2 CRA p-persistence: wait  1 (u 0.473321)
+ 162 STN  6 CRA p-persistence: wait  1 (u 0.327295)
+ 163 STN  2 CRA p-persistence: wait  1 (u 0.750910)
+ 163 STN  6 CRA p-persistence: wait  1 (u 0.738725)
+ 164 STN  2 CRA p-persistence: wait  0 (u 0.134577)
+ 164 STN  2 TRANSMIT : SA  2 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 164 STN  6 CRA p-persistence: wait  1 (u 0.973187)
+ 164 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  6,  159,   -1, 0)
+ 165 STN  2 CRA p-persistence: wait  1 (u 0.256562)
+ 165 STN  6 CRA p-persistence: wait  1 (u 0.463122)
+ 166 STN  2 CRA p-persistence: wait  1 (u 0.542295)
+ 166 STN  6 CRA p-persistence: wait  1 (u 0.528616)
+ 167 STN  2 CRA p-persistence: wait  0 (u 0.175225)
+ 167 STN  2 TRANSMIT : SA  2 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 167 STN  6 CRA p-persistence: wait  1 (u 0.791455)
+ 167 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 168 STN  6 CRA p-persistence: wait  0 (u 0.060592)
+ 168 STN  6 TRANSMIT : SA  6 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 168 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 169 STN  5 PK  ARRIVAL: pk (num   3, arv 168.422279 sarv  169 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  169,   -1, 0)
+ 169 STN  5 NEXT INTARV: next-pk 4 Next time 168.4223 ms   1.3474 ia 8.081467
+ 169 STN  5 NEXT PK ARV: next-pk 4 Next time 176.5037 ms   1.4120
+ 169 STN  5 CRA p-persistence: wait  0 (u 0.183585)
+ 169 STN  5 TRANSMIT : SA  5 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 169 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 177 STN  5 PK  ARRIVAL: pk (num   4, arv 176.503746 sarv  177 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  177,   -1, 0)
+ 177 STN  5 NEXT INTARV: next-pk 5 Next time 176.5037 ms   1.4120 ia 4.431047
+ 177 STN  5 NEXT PK ARV: next-pk 5 Next time 180.9348 ms   1.4475
+ 177 STN  5 CRA p-persistence: wait  0 (u 0.146447)
+ 177 STN  5 TRANSMIT : SA  5 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 177 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 180 STN  8 PK  ARRIVAL: pk (num   6, arv 179.506758 sarv  180 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  180,   -1, 0)
+ 180 STN  8 NEXT INTARV: next-pk 7 Next time 179.5068 ms   1.4361 ia 28.535097
+ 180 STN  8 NEXT PK ARV: next-pk 7 Next time 208.0419 ms   1.6643
+ 180 STN  8 CRA p-persistence: wait  1 (u 0.205839)
+ 181 STN  5 PK  ARRIVAL: pk (num   5, arv 180.934793 sarv  181 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  181,   -1, 0)
+ 181 STN  5 NEXT INTARV: next-pk 6 Next time 180.9348 ms   1.4475 ia 44.783592
+ 181 STN  5 NEXT PK ARV: next-pk 6 Next time 225.7184 ms   1.8057
+ 181 STN  5 CRA p-persistence: wait  1 (u 0.518523)
+ 181 STN  8 CRA p-persistence: wait  0 (u 0.158143)
+ 181 STN  8 TRANSMIT : SA  8 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 181 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 182 STN  5 CRA p-persistence: wait  0 (u 0.027402)
+ 182 STN  5 TRANSMIT : SA  5 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 182 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 183 STN  7 PK  ARRIVAL: pk (num   5, arv 182.129206 sarv  183 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  183,   -1, 0)
+ 183 STN  7 NEXT INTARV: next-pk 6 Next time 182.1292 ms   1.4570 ia 46.970505
+ 183 STN  7 NEXT PK ARV: next-pk 6 Next time 229.0997 ms   1.8328
+ 183 STN  7 CRA p-persistence: wait  0 (u 0.005795)
+ 183 STN  7 TRANSMIT : SA  7 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 183 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 184 STN  0 PK  ARRIVAL: pk (num   2, arv 183.373180 sarv  184 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  2,  184,   -1, 0)
+ 184 STN  0 NEXT INTARV: next-pk 3 Next time 183.3732 ms   1.4670 ia 7.850464
+ 184 STN  0 NEXT PK ARV: next-pk 3 Next time 191.2236 ms   1.5298
+ 184 STN  0 CRA p-persistence: wait  1 (u 0.284975)
+ 185 STN  4 PK  ARRIVAL: pk (num   4, arv 184.220918 sarv  185 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  185,   -1, 0)
+ 185 STN  4 NEXT INTARV: next-pk 5 Next time 184.2209 ms   1.4738 ia 51.565361
+ 185 STN  4 NEXT PK ARV: next-pk 5 Next time 235.7863 ms   1.8863
+ 185 STN  0 CRA p-persistence: wait  1 (u 0.429944)
+ 185 STN  4 CRA p-persistence: wait  0 (u 0.039560)
+ 185 STN  4 TRANSMIT : SA  4 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 185 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 186 STN  0 CRA p-persistence: wait  1 (u 0.439086)
+ 187 STN  0 CRA p-persistence: wait  1 (u 0.868063)
+ 188 STN  0 CRA p-persistence: wait  0 (u 0.075971)
+ 188 STN  0 TRANSMIT : SA  0 DA 10 pk   2 channel state  1 stn state (prev I next T) attempts 1
+ 188 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 189 STN  9 PK  ARRIVAL: pk (num   9, arv 188.462411 sarv  189 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  189,   -1, 0)
+ 189 STN  9 NEXT INTARV: next-pk 10 Next time 188.4624 ms   1.5077 ia 38.576424
+ 189 STN  9 NEXT PK ARV: next-pk 10 Next time 227.0388 ms   1.8163
+ 189 STN  9 CRA p-persistence: wait  1 (u 0.370264)
+ 190 STN  9 CRA p-persistence: wait  1 (u 0.495198)
+ 191 STN  9 CRA p-persistence: wait  1 (u 0.696075)
+ 192 STN  0 PK  ARRIVAL: pk (num   3, arv 191.223645 sarv  192 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  3,  192,   -1, 0)
+ 192 STN  0 NEXT INTARV: next-pk 4 Next time 191.2236 ms   1.5298 ia 44.442318
+ 192 STN  0 NEXT PK ARV: next-pk 4 Next time 235.6660 ms   1.8853
+ 192 STN  0 CRA p-persistence: wait  1 (u 0.912172)
+ 192 STN  9 CRA p-persistence: wait  1 (u 0.796693)
+ 193 STN  0 CRA p-persistence: wait  1 (u 0.571977)
+ 193 STN  9 CRA p-persistence: wait  1 (u 0.961159)
+ 194 STN  0 CRA p-persistence: wait  1 (u 0.786856)
+ 194 STN  9 CRA p-persistence: wait  1 (u 0.908400)
+ 195 STN  0 CRA p-persistence: wait  1 (u 0.716075)
+ 195 STN  9 CRA p-persistence: wait  1 (u 0.906892)
+ 196 STN  0 CRA p-persistence: wait  1 (u 0.521346)
+ 196 STN  9 CRA p-persistence: wait  0 (u 0.054057)
+ 196 STN  9 TRANSMIT : SA  9 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 196 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 197 STN  0 CRA p-persistence: wait  0 (u 0.030859)
+ 197 STN  0 TRANSMIT : SA  0 DA 10 pk   3 channel state  1 stn state (prev I next T) attempts 1
+ 197 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 209 STN  8 PK  ARRIVAL: pk (num   7, arv 208.041855 sarv  209 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  209,   -1, 0)
+ 209 STN  8 NEXT INTARV: next-pk 8 Next time 208.0419 ms   1.6643 ia 24.437296
+ 209 STN  8 NEXT PK ARV: next-pk 8 Next time 232.4792 ms   1.8598
+ 209 STN  8 CRA p-persistence: wait  1 (u 0.536694)
+ 210 STN  8 CRA p-persistence: wait  1 (u 0.714905)
+ 211 STN  8 CRA p-persistence: wait  1 (u 0.893834)
+ 212 STN  8 CRA p-persistence: wait  1 (u 0.511872)
+ 213 STN  6 PK  ARRIVAL: pk (num   4, arv 212.505782 sarv  213 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  213,   -1, 0)
+ 213 STN  6 NEXT INTARV: next-pk 5 Next time 212.5058 ms   1.7000 ia 50.046398
+ 213 STN  6 NEXT PK ARV: next-pk 5 Next time 262.5522 ms   2.1004
+ 213 STN  6 CRA p-persistence: wait  1 (u 0.320203)
+ 213 STN  8 CRA p-persistence: wait  1 (u 0.654829)
+ 214 STN  6 CRA p-persistence: wait  1 (u 0.430652)
+ 214 STN  8 CRA p-persistence: wait  1 (u 0.369822)
+ 215 STN  6 CRA p-persistence: wait  0 (u 0.019024)
+ 215 STN  6 TRANSMIT : SA  6 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 215 STN  8 CRA p-persistence: wait  1 (u 0.840787)
+ 215 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 216 STN  8 CRA p-persistence: wait  0 (u 0.109826)
+ 216 STN  8 TRANSMIT : SA  8 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 216 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 224 STN  1 PK  ARRIVAL: pk (num   6, arv 223.110822 sarv  224 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  224,   -1, 0)
+ 224 STN  1 NEXT INTARV: next-pk 7 Next time 223.1108 ms   1.7849 ia 4.503656
+ 224 STN  1 NEXT PK ARV: next-pk 7 Next time 227.6145 ms   1.8209
+ 224 STN  1 CRA p-persistence: wait  1 (u 0.268358)
+ 225 STN  1 CRA p-persistence: wait  1 (u 0.636976)
+ 226 STN  5 PK  ARRIVAL: pk (num   6, arv 225.718385 sarv  226 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  226,   -1, 0)
+ 226 STN  5 NEXT INTARV: next-pk 7 Next time 225.7184 ms   1.8057 ia 39.886875
+ 226 STN  5 NEXT PK ARV: next-pk 7 Next time 265.6053 ms   2.1248
+ 226 STN  1 CRA p-persistence: wait  1 (u 0.259581)
+ 226 STN  5 CRA p-persistence: wait  0 (u 0.078559)
+ 226 STN  5 TRANSMIT : SA  5 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 226 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 227 STN  1 CRA p-persistence: wait  1 (u 0.993892)
+ 228 STN  1 PK  ARRIVAL: pk (num   7, arv 227.614478 sarv  228 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  6,  224,   -1, 0)  1 (  7,  228,   -1, 0)
+ 228 STN  1 NEXT INTARV: next-pk 8 Next time 227.6145 ms   1.8209 ia 44.542599
+ 228 STN  1 NEXT PK ARV: next-pk 8 Next time 272.1571 ms   2.1773
+ 228 STN  2 PK  ARRIVAL: pk (num   7, arv 227.546728 sarv  228 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  228,   -1, 0)
+ 228 STN  2 NEXT INTARV: next-pk 8 Next time 227.5467 ms   1.8204 ia 10.622232
+ 228 STN  2 NEXT PK ARV: next-pk 8 Next time 238.1690 ms   1.9054
+ 228 STN  9 PK  ARRIVAL: pk (num  10, arv 227.038835 sarv  228 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  228,   -1, 0)
+ 228 STN  9 NEXT INTARV: next-pk 11 Next time 227.0388 ms   1.8163 ia 16.813747
+ 228 STN  9 NEXT PK ARV: next-pk 11 Next time 243.8526 ms   1.9508
+ 228 STN  1 CRA p-persistence: wait  1 (u 0.958824)
+ 228 STN  2 CRA p-persistence: wait  1 (u 0.414501)
+ 228 STN  9 CRA p-persistence: wait  1 (u 0.963725)
+ 229 STN  1 CRA p-persistence: wait  1 (u 0.343886)
+ 229 STN  2 CRA p-persistence: wait  1 (u 0.841310)
+ 229 STN  9 CRA p-persistence: wait  1 (u 0.327951)
+ 230 STN  7 PK  ARRIVAL: pk (num   6, arv 229.099710 sarv  230 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  230,   -1, 0)
+ 230 STN  7 NEXT INTARV: next-pk 7 Next time 229.0997 ms   1.8328 ia 3.108921
+ 230 STN  7 NEXT PK ARV: next-pk 7 Next time 232.2086 ms   1.8577
+ 230 STN  1 CRA p-persistence: wait  1 (u 0.248469)
+ 230 STN  2 CRA p-persistence: wait  0 (u 0.114778)
+ 230 STN  2 TRANSMIT : SA  2 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 230 STN  7 CRA p-persistence: wait  1 (u 0.944014)
+ 230 STN  9 CRA p-persistence: wait  1 (u 0.305049)
+ 230 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 231 STN  1 CRA p-persistence: wait  1 (u 0.893604)
+ 231 STN  7 CRA p-persistence: wait  1 (u 0.385918)
+ 231 STN  9 CRA p-persistence: wait  1 (u 0.956396)
+ 232 STN  1 CRA p-persistence: wait  0 (u 0.075152)
+ 232 STN  1 TRANSMIT : SA  1 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 232 STN  7 CRA p-persistence: wait  1 (u 0.327030)
+ 232 STN  9 CRA p-persistence: wait  1 (u 0.932595)
+ 232 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  7,  228,   -1, 0)
+ 233 STN  7 PK  ARRIVAL: pk (num   7, arv 232.208632 sarv  233 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  6,  230,   -1, 0)  1 (  7,  233,   -1, 0)
+ 233 STN  7 NEXT INTARV: next-pk 8 Next time 232.2086 ms   1.8577 ia 13.869079
+ 233 STN  7 NEXT PK ARV: next-pk 8 Next time 246.0777 ms   1.9686
+ 233 STN  8 PK  ARRIVAL: pk (num   8, arv 232.479151 sarv  233 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  233,   -1, 0)
+ 233 STN  8 NEXT INTARV: next-pk 9 Next time 232.4792 ms   1.8598 ia 10.348184
+ 233 STN  8 NEXT PK ARV: next-pk 9 Next time 242.8273 ms   1.9426
+ 233 STN  1 CRA p-persistence: wait  1 (u 0.811441)
+ 233 STN  7 CRA p-persistence: wait  0 (u 0.160915)
+ 233 STN  7 TRANSMIT : SA  7 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 233 STN  8 CRA p-persistence: wait  1 (u 0.599310)
+ 233 STN  9 CRA p-persistence: wait  1 (u 0.763491)
+ 233 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  7,  233,   -1, 0)
+ 234 STN  1 CRA p-persistence: wait  1 (u 0.848932)
+ 234 STN  7 CRA p-persistence: wait  1 (u 0.553132)
+ 234 STN  8 CRA p-persistence: wait  1 (u 0.577564)
+ 234 STN  9 CRA p-persistence: wait  1 (u 0.974978)
+ 235 STN  1 CRA p-persistence: wait  1 (u 0.547464)
+ 235 STN  7 CRA p-persistence: wait  0 (u 0.169763)
+ 235 STN  7 TRANSMIT : SA  7 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 235 STN  8 CRA p-persistence: wait  1 (u 0.864049)
+ 235 STN  9 CRA p-persistence: wait  1 (u 0.868912)
+ 235 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 236 STN  0 PK  ARRIVAL: pk (num   4, arv 235.665963 sarv  236 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  4,  236,   -1, 0)
+ 236 STN  0 NEXT INTARV: next-pk 5 Next time 235.6660 ms   1.8853 ia 48.421066
+ 236 STN  0 NEXT PK ARV: next-pk 5 Next time 284.0870 ms   2.2727
+ 236 STN  4 PK  ARRIVAL: pk (num   5, arv 235.786279 sarv  236 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  236,   -1, 0)
+ 236 STN  4 NEXT INTARV: next-pk 6 Next time 235.7863 ms   1.8863 ia 47.494030
+ 236 STN  4 NEXT PK ARV: next-pk 6 Next time 283.2803 ms   2.2662
+ 236 STN  0 CRA p-persistence: wait  1 (u 0.294986)
+ 236 STN  1 CRA p-persistence: wait  0 (u 0.017491)
+ 236 STN  1 TRANSMIT : SA  1 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 236 STN  4 CRA p-persistence: wait  1 (u 0.757336)
+ 236 STN  8 CRA p-persistence: wait  1 (u 0.656994)
+ 236 STN  9 CRA p-persistence: wait  1 (u 0.726448)
+ 236 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 237 STN  0 CRA p-persistence: wait  1 (u 0.589509)
+ 237 STN  4 CRA p-persistence: wait  1 (u 0.779081)
+ 237 STN  8 CRA p-persistence: wait  1 (u 0.330178)
+ 237 STN  9 CRA p-persistence: wait  1 (u 0.233504)
+ 238 STN  0 CRA p-persistence: wait  1 (u 0.947007)
+ 238 STN  4 CRA p-persistence: wait  1 (u 0.400504)
+ 238 STN  8 CRA p-persistence: wait  1 (u 0.685188)
+ 238 STN  9 CRA p-persistence: wait  0 (u 0.184205)
+ 238 STN  9 TRANSMIT : SA  9 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 238 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 239 STN  2 PK  ARRIVAL: pk (num   8, arv 238.168960 sarv  239 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  239,   -1, 0)
+ 239 STN  2 NEXT INTARV: next-pk 9 Next time 238.1690 ms   1.9054 ia 93.888939
+ 239 STN  2 NEXT PK ARV: next-pk 9 Next time 332.0579 ms   2.6565
+ 239 STN  0 CRA p-persistence: wait  0 (u 0.017465)
+ 239 STN  0 TRANSMIT : SA  0 DA 10 pk   4 channel state  1 stn state (prev I next T) attempts 1
+ 239 STN  2 CRA p-persistence: wait  1 (u 0.413468)
+ 239 STN  4 CRA p-persistence: wait  1 (u 0.249084)
+ 239 STN  8 CRA p-persistence: wait  1 (u 0.763486)
+ 239 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 240 STN  2 CRA p-persistence: wait  1 (u 0.647079)
+ 240 STN  4 CRA p-persistence: wait  1 (u 0.741610)
+ 240 STN  8 CRA p-persistence: wait  1 (u 0.988048)
+ 241 STN  2 CRA p-persistence: wait  0 (u 0.038612)
+ 241 STN  2 TRANSMIT : SA  2 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 241 STN  4 CRA p-persistence: wait  1 (u 0.580148)
+ 241 STN  8 CRA p-persistence: wait  1 (u 0.252903)
+ 241 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 242 STN  4 CRA p-persistence: wait  1 (u 0.542457)
+ 242 STN  8 CRA p-persistence: wait  1 (u 0.479187)
+ 243 STN  8 PK  ARRIVAL: pk (num   9, arv 242.827335 sarv  243 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  8,  233,   -1, 0)  1 (  9,  243,   -1, 0)
+ 243 STN  8 NEXT INTARV: next-pk 10 Next time 242.8273 ms   1.9426 ia 70.137703
+ 243 STN  8 NEXT PK ARV: next-pk 10 Next time 312.9650 ms   2.5037
+ 243 STN  4 CRA p-persistence: wait  0 (u 0.047783)
+ 243 STN  4 TRANSMIT : SA  4 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 243 STN  8 CRA p-persistence: wait  1 (u 0.341809)
+ 243 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 244 STN  9 PK  ARRIVAL: pk (num  11, arv 243.852582 sarv  244 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11,  244,   -1, 0)
+ 244 STN  9 NEXT INTARV: next-pk 12 Next time 243.8526 ms   1.9508 ia 33.317875
+ 244 STN  9 NEXT PK ARV: next-pk 12 Next time 277.1705 ms   2.2174
+ 244 STN  8 CRA p-persistence: wait  1 (u 0.595327)
+ 244 STN  9 CRA p-persistence: wait  1 (u 0.492307)
+ 245 STN  8 CRA p-persistence: wait  1 (u 0.939589)
+ 245 STN  9 CRA p-persistence: wait  1 (u 0.354323)
+ 246 STN  8 CRA p-persistence: wait  1 (u 0.584729)
+ 246 STN  9 CRA p-persistence: wait  1 (u 0.941282)
+ 247 STN  7 PK  ARRIVAL: pk (num   8, arv 246.077710 sarv  247 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  247,   -1, 0)
+ 247 STN  7 NEXT INTARV: next-pk 9 Next time 246.0777 ms   1.9686 ia 9.260708
+ 247 STN  7 NEXT PK ARV: next-pk 9 Next time 255.3384 ms   2.0427
+ 247 STN  7 CRA p-persistence: wait  1 (u 0.277526)
+ 247 STN  8 CRA p-persistence: wait  1 (u 0.745010)
+ 247 STN  9 CRA p-persistence: wait  1 (u 0.963285)
+ 248 STN  7 CRA p-persistence: wait  1 (u 0.811929)
+ 248 STN  8 CRA p-persistence: wait  1 (u 0.596470)
+ 248 STN  9 CRA p-persistence: wait  1 (u 0.939448)
+ 249 STN  7 CRA p-persistence: wait  1 (u 0.252241)
+ 249 STN  8 CRA p-persistence: wait  1 (u 0.888159)
+ 249 STN  9 CRA p-persistence: wait  0 (u 0.056283)
+ 249 STN  9 TRANSMIT : SA  9 DA 10 pk  11 channel state  1 stn state (prev I next T) attempts 1
+ 249 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 250 STN  7 CRA p-persistence: wait  0 (u 0.050469)
+ 250 STN  7 TRANSMIT : SA  7 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 250 STN  8 CRA p-persistence: wait  1 (u 0.833420)
+ 250 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 251 STN  8 CRA p-persistence: wait  1 (u 0.679909)
+ 252 STN  8 CRA p-persistence: wait  1 (u 0.366758)
+ 253 STN  8 CRA p-persistence: wait  1 (u 0.655923)
+ 254 STN  8 CRA p-persistence: wait  1 (u 0.306293)
+ 255 STN  8 CRA p-persistence: wait  1 (u 0.279843)
+ 256 STN  7 PK  ARRIVAL: pk (num   9, arv 255.338418 sarv  256 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  256,   -1, 0)
+ 256 STN  7 NEXT INTARV: next-pk 10 Next time 255.3384 ms   2.0427 ia 60.997936
+ 256 STN  7 NEXT PK ARV: next-pk 10 Next time 316.3364 ms   2.5307
+ 256 STN  7 CRA p-persistence: wait  1 (u 0.322413)
+ 256 STN  8 CRA p-persistence: wait  0 (u 0.146998)
+ 256 STN  8 TRANSMIT : SA  8 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 256 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  9,  243,   -1, 0)
+ 257 STN  7 CRA p-persistence: wait  1 (u 0.882992)
+ 257 STN  8 CRA p-persistence: wait  1 (u 0.859171)
+ 258 STN  7 CRA p-persistence: wait  1 (u 0.896512)
+ 258 STN  8 CRA p-persistence: wait  0 (u 0.096648)
+ 258 STN  8 TRANSMIT : SA  8 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 258 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 259 STN  7 CRA p-persistence: wait  1 (u 0.313605)
+ 260 STN  7 CRA p-persistence: wait  1 (u 0.423775)
+ 261 STN  7 CRA p-persistence: wait  1 (u 0.722394)
+ 262 STN  7 CRA p-persistence: wait  1 (u 0.346009)
+ 263 STN  6 PK  ARRIVAL: pk (num   5, arv 262.552180 sarv  263 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  263,   -1, 0)
+ 263 STN  6 NEXT INTARV: next-pk 6 Next time 262.5522 ms   2.1004 ia 35.539951
+ 263 STN  6 NEXT PK ARV: next-pk 6 Next time 298.0921 ms   2.3847
+ 263 STN  6 CRA p-persistence: wait  1 (u 0.468609)
+ 263 STN  7 CRA p-persistence: wait  1 (u 0.933248)
+ 264 STN  6 CRA p-persistence: wait  1 (u 0.608049)
+ 264 STN  7 CRA p-persistence: wait  1 (u 0.937748)
+ 265 STN  6 CRA p-persistence: wait  1 (u 0.943176)
+ 265 STN  7 CRA p-persistence: wait  0 (u 0.170345)
+ 265 STN  7 TRANSMIT : SA  7 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 265 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 266 STN  5 PK  ARRIVAL: pk (num   7, arv 265.605260 sarv  266 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  266,   -1, 0)
+ 266 STN  5 NEXT INTARV: next-pk 8 Next time 265.6053 ms   2.1248 ia 6.596361
+ 266 STN  5 NEXT PK ARV: next-pk 8 Next time 272.2016 ms   2.1776
+ 266 STN  5 CRA p-persistence: wait  1 (u 0.953486)
+ 266 STN  6 CRA p-persistence: wait  0 (u 0.197948)
+ 266 STN  6 TRANSMIT : SA  6 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 266 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 267 STN  5 CRA p-persistence: wait  1 (u 0.973274)
+ 268 STN  5 CRA p-persistence: wait  1 (u 0.892300)
+ 269 STN  3 PK  ARRIVAL: pk (num   6, arv 268.021194 sarv  269 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  269,   -1, 0)
+ 269 STN  3 NEXT INTARV: next-pk 7 Next time 268.0212 ms   2.1442 ia 65.437485
+ 269 STN  3 NEXT PK ARV: next-pk 7 Next time 333.4587 ms   2.6677
+ 269 STN  3 CRA p-persistence: wait  1 (u 0.934025)
+ 269 STN  5 CRA p-persistence: wait  0 (u 0.094630)
+ 269 STN  5 TRANSMIT : SA  5 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 269 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 270 STN  3 CRA p-persistence: wait  1 (u 0.617182)
+ 271 STN  3 CRA p-persistence: wait  0 (u 0.106944)
+ 271 STN  3 TRANSMIT : SA  3 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 271 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 273 STN  1 PK  ARRIVAL: pk (num   8, arv 272.157077 sarv  273 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  273,   -1, 0)
+ 273 STN  1 NEXT INTARV: next-pk 9 Next time 272.1571 ms   2.1773 ia 69.707260
+ 273 STN  1 NEXT PK ARV: next-pk 9 Next time 341.8643 ms   2.7349
+ 273 STN  5 PK  ARRIVAL: pk (num   8, arv 272.201621 sarv  273 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  273,   -1, 0)
+ 273 STN  5 NEXT INTARV: next-pk 9 Next time 272.2016 ms   2.1776 ia 0.759370
+ 273 STN  5 NEXT PK ARV: next-pk 9 Next time 272.9610 ms   2.1837
+ 273 STN  5 PK  ARRIVAL: pk (num   9, arv 272.960991 sarv  273 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  8,  273,   -1, 0)  1 (  9,  273,   -1, 0)
+ 273 STN  5 NEXT INTARV: next-pk 10 Next time 272.9610 ms   2.1837 ia 14.518630
+ 273 STN  5 NEXT PK ARV: next-pk 10 Next time 287.4796 ms   2.2998
+ 273 STN  1 CRA p-persistence: wait  0 (u 0.140803)
+ 273 STN  1 TRANSMIT : SA  1 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 273 STN  5 CRA p-persistence: wait  1 (u 0.213115)
+ 273 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 274 STN  5 CRA p-persistence: wait  1 (u 0.509730)
+ 275 STN  5 CRA p-persistence: wait  1 (u 0.905309)
+ 276 STN  5 CRA p-persistence: wait  0 (u 0.082276)
+ 276 STN  5 TRANSMIT : SA  5 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 276 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  9,  273,   -1, 0)
+ 277 STN  5 CRA p-persistence: wait  1 (u 0.620084)
+ 278 STN  9 PK  ARRIVAL: pk (num  12, arv 277.170457 sarv  278 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12,  278,   -1, 0)
+ 278 STN  9 NEXT INTARV: next-pk 13 Next time 277.1705 ms   2.2174 ia 26.654181
+ 278 STN  9 NEXT PK ARV: next-pk 13 Next time 303.8246 ms   2.4306
+ 278 STN  5 CRA p-persistence: wait  1 (u 0.244488)
+ 278 STN  9 CRA p-persistence: wait  1 (u 0.634948)
+ 279 STN  5 CRA p-persistence: wait  0 (u 0.181691)
+ 279 STN  5 TRANSMIT : SA  5 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 279 STN  9 CRA p-persistence: wait  1 (u 0.536539)
+ 279 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 280 STN  9 CRA p-persistence: wait  1 (u 0.457804)
+ 281 STN  9 CRA p-persistence: wait  0 (u 0.139451)
+ 281 STN  9 TRANSMIT : SA  9 DA 10 pk  12 channel state  1 stn state (prev I next T) attempts 1
+ 281 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 284 STN  4 PK  ARRIVAL: pk (num   6, arv 283.280309 sarv  284 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  284,   -1, 0)
+ 284 STN  4 NEXT INTARV: next-pk 7 Next time 283.2803 ms   2.2662 ia 70.642197
+ 284 STN  4 NEXT PK ARV: next-pk 7 Next time 353.9225 ms   2.8314
+ 284 STN  4 CRA p-persistence: wait  1 (u 0.328764)
+ 285 STN  0 PK  ARRIVAL: pk (num   5, arv 284.087029 sarv  285 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  5,  285,   -1, 0)
+ 285 STN  0 NEXT INTARV: next-pk 6 Next time 284.0870 ms   2.2727 ia 6.220788
+ 285 STN  0 NEXT PK ARV: next-pk 6 Next time 290.3078 ms   2.3225
+ 285 STN  0 CRA p-persistence: wait  1 (u 0.577170)
+ 285 STN  4 CRA p-persistence: wait  1 (u 0.434693)
+ 286 STN  0 CRA p-persistence: wait  1 (u 0.230158)
+ 286 STN  4 CRA p-persistence: wait  0 (u 0.139564)
+ 286 STN  4 TRANSMIT : SA  4 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 286 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 287 STN  0 CRA p-persistence: wait  1 (u 0.937170)
+ 288 STN  5 PK  ARRIVAL: pk (num  10, arv 287.479621 sarv  288 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  288,   -1, 0)
+ 288 STN  5 NEXT INTARV: next-pk 11 Next time 287.4796 ms   2.2998 ia 9.573458
+ 288 STN  5 NEXT PK ARV: next-pk 11 Next time 297.0531 ms   2.3764
+ 288 STN  0 CRA p-persistence: wait  1 (u 0.693155)
+ 288 STN  5 CRA p-persistence: wait  0 (u 0.179259)
+ 288 STN  5 TRANSMIT : SA  5 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 288 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 289 STN  0 CRA p-persistence: wait  1 (u 0.222451)
+ 290 STN  0 CRA p-persistence: wait  1 (u 0.204852)
+ 291 STN  0 PK  ARRIVAL: pk (num   6, arv 290.307817 sarv  291 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  5,  285,   -1, 0)  1 (  6,  291,   -1, 0)
+ 291 STN  0 NEXT INTARV: next-pk 7 Next time 290.3078 ms   2.3225 ia 28.568695
+ 291 STN  0 NEXT PK ARV: next-pk 7 Next time 318.8765 ms   2.5510
+ 291 STN  0 CRA p-persistence: wait  1 (u 0.752349)
+ 292 STN  0 CRA p-persistence: wait  0 (u 0.128695)
+ 292 STN  0 TRANSMIT : SA  0 DA 10 pk   5 channel state  1 stn state (prev I next T) attempts 1
+ 292 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  6,  291,   -1, 0)
+ 293 STN  0 CRA p-persistence: wait  0 (u 0.129305)
+ 293 STN  0 TRANSMIT : SA  0 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 293 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 298 STN  5 PK  ARRIVAL: pk (num  11, arv 297.053079 sarv  298 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11,  298,   -1, 0)
+ 298 STN  5 NEXT INTARV: next-pk 12 Next time 297.0531 ms   2.3764 ia 4.508668
+ 298 STN  5 NEXT PK ARV: next-pk 12 Next time 301.5617 ms   2.4125
+ 298 STN  5 CRA p-persistence: wait  1 (u 0.706115)
+ 299 STN  6 PK  ARRIVAL: pk (num   6, arv 298.092132 sarv  299 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  6,  299,   -1, 0)
+ 299 STN  6 NEXT INTARV: next-pk 7 Next time 298.0921 ms   2.3847 ia 57.719528
+ 299 STN  6 NEXT PK ARV: next-pk 7 Next time 355.8117 ms   2.8465
+ 299 STN  5 CRA p-persistence: wait  1 (u 0.842793)
+ 299 STN  6 CRA p-persistence: wait  1 (u 0.433987)
+ 300 STN  5 CRA p-persistence: wait  1 (u 0.762608)
+ 300 STN  6 CRA p-persistence: wait  1 (u 0.224137)
+ 301 STN  5 CRA p-persistence: wait  0 (u 0.186449)
+ 301 STN  5 TRANSMIT : SA  5 DA 10 pk  11 channel state  1 stn state (prev I next T) attempts 1
+ 301 STN  6 CRA p-persistence: wait  1 (u 0.280958)
+ 301 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 302 STN  5 PK  ARRIVAL: pk (num  12, arv 301.561747 sarv  302 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12,  302,   -1, 0)
+ 302 STN  5 NEXT INTARV: next-pk 13 Next time 301.5617 ms   2.4125 ia 19.812510
+ 302 STN  5 NEXT PK ARV: next-pk 13 Next time 321.3743 ms   2.5710
+ 302 STN  5 CRA p-persistence: wait  1 (u 0.452248)
+ 302 STN  6 CRA p-persistence: wait  1 (u 0.326438)
+ 303 STN  5 CRA p-persistence: wait  1 (u 0.960341)
+ 303 STN  6 CRA p-persistence: wait  0 (u 0.172475)
+ 303 STN  6 TRANSMIT : SA  6 DA 10 pk   6 channel state  1 stn state (prev I next T) attempts 1
+ 303 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 304 STN  9 PK  ARRIVAL: pk (num  13, arv 303.824638 sarv  304 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 13,  304,   -1, 0)
+ 304 STN  9 NEXT INTARV: next-pk 14 Next time 303.8246 ms   2.4306 ia 91.519829
+ 304 STN  9 NEXT PK ARV: next-pk 14 Next time 395.3445 ms   3.1628
+ 304 STN  5 CRA p-persistence: wait  1 (u 0.783671)
+ 304 STN  9 CRA p-persistence: wait  1 (u 0.295384)
+ 305 STN  5 CRA p-persistence: wait  1 (u 0.597707)
+ 305 STN  9 CRA p-persistence: wait  1 (u 0.785766)
+ 306 STN  5 CRA p-persistence: wait  1 (u 0.703141)
+ 306 STN  9 CRA p-persistence: wait  1 (u 0.750959)
+ 307 STN  5 CRA p-persistence: wait  1 (u 0.510517)
+ 307 STN  9 CRA p-persistence: wait  0 (u 0.043592)
+ 307 STN  9 TRANSMIT : SA  9 DA 10 pk  13 channel state  1 stn state (prev I next T) attempts 1
+ 307 STN  9 RV ACK   : SA  9 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 308 STN  5 CRA p-persistence: wait  1 (u 0.690814)
+ 309 STN  5 CRA p-persistence: wait  1 (u 0.515049)
+ 310 STN  5 CRA p-persistence: wait  1 (u 0.304777)
+ 311 STN  5 CRA p-persistence: wait  1 (u 0.510187)
+ 312 STN  5 CRA p-persistence: wait  1 (u 0.548934)
+ 313 STN  8 PK  ARRIVAL: pk (num  10, arv 312.965038 sarv  313 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  313,   -1, 0)
+ 313 STN  8 NEXT INTARV: next-pk 11 Next time 312.9650 ms   2.5037 ia 8.413277
+ 313 STN  8 NEXT PK ARV: next-pk 11 Next time 321.3783 ms   2.5710
+ 313 STN  5 CRA p-persistence: wait  1 (u 0.288639)
+ 313 STN  8 CRA p-persistence: wait  1 (u 0.254079)
+ 314 STN  5 CRA p-persistence: wait  1 (u 0.924299)
+ 314 STN  8 CRA p-persistence: wait  1 (u 0.979437)
+ 315 STN  5 CRA p-persistence: wait  0 (u 0.092348)
+ 315 STN  5 TRANSMIT : SA  5 DA 10 pk  12 channel state  1 stn state (prev I next T) attempts 1
+ 315 STN  8 CRA p-persistence: wait  0 (u 0.082557)
+ 315 STN  8 TRANSMIT : SA  8 DA 10 pk  10 channel state  2 stn state (prev I next T) attempts 1
+ 316 STN  5 CRA p-persistence: wait  0 (u 0.139439)
+ 316 STN  5 COLLISION: SA -1 DA -1 pk  12 channel state  0 stn state (prev T next R) attempts 1 wait  0
+ 316 STN  8 CRA p-persistence: wait  1 (u 0.659098)
+ 316 STN  8 COLLISION: SA -1 DA -1 pk  10 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 317 STN  7 PK  ARRIVAL: pk (num  10, arv 316.336354 sarv  317 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  317,   -1, 0)
+ 317 STN  7 NEXT INTARV: next-pk 11 Next time 316.3364 ms   2.5307 ia 58.367241
+ 317 STN  7 NEXT PK ARV: next-pk 11 Next time 374.7036 ms   2.9976
+ 317 STN  5 CRA p-persistence: wait  1 (u 0.857269)
+ 317 STN  5 CRA: wait  1 
+ 317 STN  7 CRA p-persistence: wait  1 (u 0.959350)
+ 317 STN  8 CRA p-persistence: wait  0 (u 0.191377)
+ 317 STN  8 TRANSMIT : SA  8 DA 10 pk  10 channel state  1 stn state (prev R next T) attempts 2
+ 317 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 318 STN  5 CRA p-persistence: wait  0 (u 0.114742)
+ 318 STN  5 TRANSMIT : SA  5 DA 10 pk  12 channel state  1 stn state (prev R next T) attempts 2
+ 318 STN  7 CRA p-persistence: wait  1 (u 0.863431)
+ 318 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 319 STN  0 PK  ARRIVAL: pk (num   7, arv 318.876512 sarv  319 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  319,   -1, 0)
+ 319 STN  0 NEXT INTARV: next-pk 8 Next time 318.8765 ms   2.5510 ia 5.133579
+ 319 STN  0 NEXT PK ARV: next-pk 8 Next time 324.0101 ms   2.5921
+ 319 STN  0 CRA p-persistence: wait  0 (u 0.075361)
+ 319 STN  0 TRANSMIT : SA  0 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 319 STN  7 CRA p-persistence: wait  0 (u 0.052744)
+ 319 STN  7 TRANSMIT : SA  7 DA 10 pk  10 channel state  2 stn state (prev I next T) attempts 1
+ 320 STN  0 CRA p-persistence: wait  1 (u 0.347680)
+ 320 STN  0 COLLISION: SA -1 DA -1 pk   7 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 320 STN  7 CRA p-persistence: wait  1 (u 0.410204)
+ 320 STN  7 COLLISION: SA -1 DA -1 pk  10 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 321 STN  0 CRA p-persistence: wait  1 (u 0.664701)
+ 321 STN  0 CRA: wait  1 
+ 321 STN  7 CRA p-persistence: wait  1 (u 0.918777)
+ 321 STN  7 CRA: wait  1 
+ 322 STN  5 PK  ARRIVAL: pk (num  13, arv 321.374256 sarv  322 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 13,  322,   -1, 0)
+ 322 STN  5 NEXT INTARV: next-pk 14 Next time 321.3743 ms   2.5710 ia 6.082248
+ 322 STN  5 NEXT PK ARV: next-pk 14 Next time 327.4565 ms   2.6197
+ 322 STN  8 PK  ARRIVAL: pk (num  11, arv 321.378314 sarv  322 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 11,  322,   -1, 0)
+ 322 STN  8 NEXT INTARV: next-pk 12 Next time 321.3783 ms   2.5710 ia 34.201622
+ 322 STN  8 NEXT PK ARV: next-pk 12 Next time 355.5799 ms   2.8446
+ 322 STN  0 CRA p-persistence: wait  0 (u 0.155218)
+ 322 STN  0 TRANSMIT : SA  0 DA 10 pk   7 channel state  1 stn state (prev R next T) attempts 2
+ 322 STN  5 CRA p-persistence: wait  1 (u 0.699750)
+ 322 STN  7 CRA p-persistence: wait  1 (u 0.426383)
+ 322 STN  7 CRA: wait  1 
+ 322 STN  8 CRA p-persistence: wait  1 (u 0.328128)
+ 322 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 323 STN  5 CRA p-persistence: wait  0 (u 0.063373)
+ 323 STN  5 TRANSMIT : SA  5 DA 10 pk  13 channel state  1 stn state (prev I next T) attempts 1
+ 323 STN  7 CRA p-persistence: wait  1 (u 0.885942)
+ 323 STN  7 CRA: wait  1 
+ 323 STN  8 CRA p-persistence: wait  1 (u 0.273324)
+ 323 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 324 STN  7 CRA p-persistence: wait  1 (u 0.413686)
+ 324 STN  7 CRA: wait  1 
+ 324 STN  8 CRA p-persistence: wait  1 (u 0.424564)
+ 325 STN  0 PK  ARRIVAL: pk (num   8, arv 324.010091 sarv  325 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  325,   -1, 0)
+ 325 STN  0 NEXT INTARV: next-pk 9 Next time 324.0101 ms   2.5921 ia 34.328892
+ 325 STN  0 NEXT PK ARV: next-pk 9 Next time 358.3390 ms   2.8667
+ 325 STN  0 CRA p-persistence: wait  0 (u 0.066930)
+ 325 STN  0 TRANSMIT : SA  0 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 325 STN  7 CRA p-persistence: wait  1 (u 0.900083)
+ 325 STN  7 CRA: wait  1 
+ 325 STN  8 CRA p-persistence: wait  1 (u 0.491385)
+ 325 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 326 STN  7 CRA p-persistence: wait  1 (u 0.370971)
+ 326 STN  7 CRA: wait  1 
+ 326 STN  8 CRA p-persistence: wait  0 (u 0.099771)
+ 326 STN  8 TRANSMIT : SA  8 DA 10 pk  11 channel state  1 stn state (prev I next T) attempts 1
+ 326 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 327 STN  7 CRA p-persistence: wait  1 (u 0.877430)
+ 327 STN  7 CRA: wait  1 
+ 328 STN  5 PK  ARRIVAL: pk (num  14, arv 327.456504 sarv  328 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 14,  328,   -1, 0)
+ 328 STN  5 NEXT INTARV: next-pk 15 Next time 327.4565 ms   2.6197 ia 12.903481
+ 328 STN  5 NEXT PK ARV: next-pk 15 Next time 340.3600 ms   2.7229
+ 328 STN  5 CRA p-persistence: wait  1 (u 0.348410)
+ 328 STN  7 CRA p-persistence: wait  1 (u 0.560645)
+ 328 STN  7 CRA: wait  1 
+ 329 STN  5 CRA p-persistence: wait  1 (u 0.499854)
+ 329 STN  7 CRA p-persistence: wait  1 (u 0.320106)
+ 329 STN  7 CRA: wait  1 
+ 330 STN  5 CRA p-persistence: wait  1 (u 0.590097)
+ 330 STN  7 CRA p-persistence: wait  1 (u 0.840195)
+ 330 STN  7 CRA: wait  1 
+ 331 STN  5 CRA p-persistence: wait  0 (u 0.058674)
+ 331 STN  5 TRANSMIT : SA  5 DA 10 pk  14 channel state  1 stn state (prev I next T) attempts 1
+ 331 STN  7 CRA p-persistence: wait  1 (u 0.624479)
+ 331 STN  7 CRA: wait  1 
+ 331 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 332 STN  7 CRA p-persistence: wait  1 (u 0.283397)
+ 332 STN  7 CRA: wait  1 
+ 333 STN  2 PK  ARRIVAL: pk (num   9, arv 332.057899 sarv  333 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  333,   -1, 0)
+ 333 STN  2 NEXT INTARV: next-pk 10 Next time 332.0579 ms   2.6565 ia 22.002562
+ 333 STN  2 NEXT PK ARV: next-pk 10 Next time 354.0605 ms   2.8325
+ 333 STN  2 CRA p-persistence: wait  1 (u 0.487245)
+ 333 STN  7 CRA p-persistence: wait  1 (u 0.719174)
+ 333 STN  7 CRA: wait  1 
+ 334 STN  3 PK  ARRIVAL: pk (num   7, arv 333.458679 sarv  334 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  334,   -1, 0)
+ 334 STN  3 NEXT INTARV: next-pk 8 Next time 333.4587 ms   2.6677 ia 8.542565
+ 334 STN  3 NEXT PK ARV: next-pk 8 Next time 342.0012 ms   2.7360
+ 334 STN  2 CRA p-persistence: wait  1 (u 0.581954)
+ 334 STN  3 CRA p-persistence: wait  1 (u 0.998812)
+ 334 STN  7 CRA p-persistence: wait  1 (u 0.736997)
+ 334 STN  7 CRA: wait  1 
+ 335 STN  2 CRA p-persistence: wait  0 (u 0.010233)
+ 335 STN  2 TRANSMIT : SA  2 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 335 STN  3 CRA p-persistence: wait  1 (u 0.430738)
+ 335 STN  7 CRA p-persistence: wait  1 (u 0.915586)
+ 335 STN  7 CRA: wait  1 
+ 335 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 336 STN  3 CRA p-persistence: wait  0 (u 0.168386)
+ 336 STN  3 TRANSMIT : SA  3 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 336 STN  7 CRA p-persistence: wait  1 (u 0.750224)
+ 336 STN  7 CRA: wait  1 
+ 336 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 337 STN  7 CRA p-persistence: wait  1 (u 0.860392)
+ 337 STN  7 CRA: wait  1 
+ 338 STN  7 CRA p-persistence: wait  0 (u 0.062978)
+ 338 STN  7 TRANSMIT : SA  7 DA 10 pk  10 channel state  1 stn state (prev R next T) attempts 2
+ 338 STN  7 RV ACK   : SA  7 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 341 STN  5 PK  ARRIVAL: pk (num  15, arv 340.359986 sarv  341 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 15,  341,   -1, 0)
+ 341 STN  5 NEXT INTARV: next-pk 16 Next time 340.3600 ms   2.7229 ia 57.894360
+ 341 STN  5 NEXT PK ARV: next-pk 16 Next time 398.2543 ms   3.1860
+ 341 STN  5 CRA p-persistence: wait  0 (u 0.113116)
+ 341 STN  5 TRANSMIT : SA  5 DA 10 pk  15 channel state  1 stn state (prev I next T) attempts 1
+ 341 STN  5 RV ACK   : SA  5 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 342 STN  1 PK  ARRIVAL: pk (num   9, arv 341.864337 sarv  342 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  342,   -1, 0)
+ 342 STN  1 NEXT INTARV: next-pk 10 Next time 341.8643 ms   2.7349 ia 20.377695
+ 342 STN  1 NEXT PK ARV: next-pk 10 Next time 362.2420 ms   2.8979
+ 342 STN  1 CRA p-persistence: wait  1 (u 0.452545)
+ 343 STN  3 PK  ARRIVAL: pk (num   8, arv 342.001244 sarv  343 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  8,  343,   -1, 0)
+ 343 STN  3 NEXT INTARV: next-pk 9 Next time 342.0012 ms   2.7360 ia 15.779315
+ 343 STN  3 NEXT PK ARV: next-pk 9 Next time 357.7806 ms   2.8622
+ 343 STN  1 CRA p-persistence: wait  0 (u 0.032616)
+ 343 STN  1 TRANSMIT : SA  1 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 343 STN  3 CRA p-persistence: wait  1 (u 0.538176)
+ 343 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 344 STN  3 CRA p-persistence: wait  1 (u 0.576466)
+ 345 STN  3 CRA p-persistence: wait  1 (u 0.593251)
+ 346 STN  3 CRA p-persistence: wait  1 (u 0.434187)
+ 347 STN  3 CRA p-persistence: wait  1 (u 0.928726)
+ 348 STN  3 CRA p-persistence: wait  0 (u 0.149372)
+ 348 STN  3 TRANSMIT : SA  3 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 348 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 354 STN  4 PK  ARRIVAL: pk (num   7, arv 353.922505 sarv  354 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  354,   -1, 0)
+ 354 STN  4 NEXT INTARV: next-pk 8 Next time 353.9225 ms   2.8314 ia 6.010030
+ 354 STN  4 NEXT PK ARV: next-pk 8 Next time 359.9325 ms   2.8795
+ 354 STN  4 CRA p-persistence: wait  1 (u 0.894148)
+ 355 STN  2 PK  ARRIVAL: pk (num  10, arv 354.060461 sarv  355 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  355,   -1, 0)
+ 355 STN  2 NEXT INTARV: next-pk 11 Next time 354.0605 ms   2.8325 ia 29.224434
+ 355 STN  2 NEXT PK ARV: next-pk 11 Next time 383.2849 ms   3.0663
+ 355 STN  2 CRA p-persistence: wait  1 (u 0.482864)
+ 355 STN  4 CRA p-persistence: wait  1 (u 0.476849)
+ 356 STN  6 PK  ARRIVAL: pk (num   7, arv 355.811660 sarv  356 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  7,  356,   -1, 0)
+ 356 STN  6 NEXT INTARV: next-pk 8 Next time 355.8117 ms   2.8465 ia 43.384487
+ 356 STN  6 NEXT PK ARV: next-pk 8 Next time 399.1961 ms   3.1936
+ 356 STN  8 PK  ARRIVAL: pk (num  12, arv 355.579937 sarv  356 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 12,  356,   -1, 0)
+ 356 STN  8 NEXT INTARV: next-pk 13 Next time 355.5799 ms   2.8446 ia 6.270246
+ 356 STN  8 NEXT PK ARV: next-pk 13 Next time 361.8502 ms   2.8948
+ 356 STN  2 CRA p-persistence: wait  0 (u 0.121297)
+ 356 STN  2 TRANSMIT : SA  2 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 356 STN  4 CRA p-persistence: wait  1 (u 0.425666)
+ 356 STN  6 CRA p-persistence: wait  0 (u 0.060866)
+ 356 STN  6 TRANSMIT : SA  6 DA 10 pk   7 channel state  2 stn state (prev I next T) attempts 1
+ 356 STN  8 CRA p-persistence: wait  1 (u 0.859500)
+ 357 STN  2 CRA p-persistence: wait  1 (u 0.912130)
+ 357 STN  2 COLLISION: SA -1 DA -1 pk  10 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 357 STN  4 CRA p-persistence: wait  1 (u 0.593506)
+ 357 STN  6 CRA p-persistence: wait  1 (u 0.783934)
+ 357 STN  6 COLLISION: SA -1 DA -1 pk   7 channel state  0 stn state (prev T next R) attempts 1 wait  1
+ 357 STN  8 CRA p-persistence: wait  1 (u 0.581989)
+ 358 STN  3 PK  ARRIVAL: pk (num   9, arv 357.780559 sarv  358 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  358,   -1, 0)
+ 358 STN  3 NEXT INTARV: next-pk 10 Next time 357.7806 ms   2.8622 ia 44.944199
+ 358 STN  3 NEXT PK ARV: next-pk 10 Next time 402.7248 ms   3.2218
+ 358 STN  2 CRA p-persistence: wait  0 (u 0.041078)
+ 358 STN  2 TRANSMIT : SA  2 DA 10 pk  10 channel state  1 stn state (prev R next T) attempts 2
+ 358 STN  3 CRA p-persistence: wait  1 (u 0.986681)
+ 358 STN  4 CRA p-persistence: wait  1 (u 0.916327)
+ 358 STN  6 CRA p-persistence: wait  1 (u 0.379359)
+ 358 STN  6 CRA: wait  1 
+ 358 STN  8 CRA p-persistence: wait  1 (u 0.237007)
+ 358 STN  2 RV ACK   : SA  2 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 359 STN  0 PK  ARRIVAL: pk (num   9, arv 358.338983 sarv  359 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 (  9,  359,   -1, 0)
+ 359 STN  0 NEXT INTARV: next-pk 10 Next time 358.3390 ms   2.8667 ia 5.701418
+ 359 STN  0 NEXT PK ARV: next-pk 10 Next time 364.0404 ms   2.9123
+ 359 STN  0 CRA p-persistence: wait  1 (u 0.756992)
+ 359 STN  3 CRA p-persistence: wait  1 (u 0.418901)
+ 359 STN  4 CRA p-persistence: wait  1 (u 0.219764)
+ 359 STN  6 CRA p-persistence: wait  1 (u 0.906477)
+ 359 STN  6 CRA: wait  1 
+ 359 STN  8 CRA p-persistence: wait  1 (u 0.671089)
+ 360 STN  4 PK  ARRIVAL: pk (num   8, arv 359.932535 sarv  360 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  7,  354,   -1, 0)  1 (  8,  360,   -1, 0)
+ 360 STN  4 NEXT INTARV: next-pk 9 Next time 359.9325 ms   2.8795 ia 36.633717
+ 360 STN  4 NEXT PK ARV: next-pk 9 Next time 396.5663 ms   3.1725
+ 360 STN  0 CRA p-persistence: wait  1 (u 0.607181)
+ 360 STN  3 CRA p-persistence: wait  1 (u 0.285414)
+ 360 STN  4 CRA p-persistence: wait  1 (u 0.743452)
+ 360 STN  6 CRA p-persistence: wait  1 (u 0.348967)
+ 360 STN  6 CRA: wait  1 
+ 360 STN  8 CRA p-persistence: wait  1 (u 0.844029)
+ 361 STN  0 CRA p-persistence: wait  1 (u 0.678608)
+ 361 STN  3 CRA p-persistence: wait  1 (u 0.851353)
+ 361 STN  4 CRA p-persistence: wait  0 (u 0.133502)
+ 361 STN  4 TRANSMIT : SA  4 DA 10 pk   7 channel state  1 stn state (prev I next T) attempts 1
+ 361 STN  6 CRA p-persistence: wait  1 (u 0.804639)
+ 361 STN  6 CRA: wait  1 
+ 361 STN  8 CRA p-persistence: wait  1 (u 0.733767)
+ 361 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 (  8,  360,   -1, 0)
+ 362 STN  8 PK  ARRIVAL: pk (num  13, arv 361.850183 sarv  362 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 ( 12,  356,   -1, 0)  1 ( 13,  362,   -1, 0)
+ 362 STN  8 NEXT INTARV: next-pk 14 Next time 361.8502 ms   2.8948 ia 66.457962
+ 362 STN  8 NEXT PK ARV: next-pk 14 Next time 428.3081 ms   3.4265
+ 362 STN  0 CRA p-persistence: wait  1 (u 0.940254)
+ 362 STN  3 CRA p-persistence: wait  1 (u 0.819518)
+ 362 STN  4 CRA p-persistence: wait  1 (u 0.435661)
+ 362 STN  6 CRA p-persistence: wait  1 (u 0.547209)
+ 362 STN  6 CRA: wait  1 
+ 362 STN  8 CRA p-persistence: wait  1 (u 0.350447)
+ 363 STN  1 PK  ARRIVAL: pk (num  10, arv 362.242032 sarv  363 Tx-count  0) QU Queue (H  0,T  0, L  1) (NM,SAV, iST,TX):   0 ( 10,  363,   -1, 0)
+ 363 STN  1 NEXT INTARV: next-pk 11 Next time 362.2420 ms   2.8979 ia 43.891769
+ 363 STN  1 NEXT PK ARV: next-pk 11 Next time 406.1338 ms   3.2491
+ 363 STN  0 CRA p-persistence: wait  1 (u 0.470650)
+ 363 STN  1 CRA p-persistence: wait  0 (u 0.024774)
+ 363 STN  1 TRANSMIT : SA  1 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 363 STN  3 CRA p-persistence: wait  1 (u 0.326596)
+ 363 STN  4 CRA p-persistence: wait  1 (u 0.955835)
+ 363 STN  6 CRA p-persistence: wait  1 (u 0.727902)
+ 363 STN  6 CRA: wait  1 
+ 363 STN  8 CRA p-persistence: wait  1 (u 0.775808)
+ 363 STN  1 RV ACK   : SA  1 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 364 STN  0 CRA p-persistence: wait  1 (u 0.486597)
+ 364 STN  3 CRA p-persistence: wait  1 (u 0.958108)
+ 364 STN  4 CRA p-persistence: wait  1 (u 0.422920)
+ 364 STN  6 CRA p-persistence: wait  0 (u 0.113943)
+ 364 STN  6 TRANSMIT : SA  6 DA 10 pk   7 channel state  1 stn state (prev R next T) attempts 2
+ 364 STN  8 CRA p-persistence: wait  1 (u 0.866471)
+ 364 STN  6 RV ACK   : SA  6 DA 10 channel state  1 stn state (prev T next I) tx-count 2 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 365 STN  0 PK  ARRIVAL: pk (num  10, arv 364.040401 sarv  365 Tx-count  0) QU Queue (H  0,T  1, L  2) (NM,SAV, iST,TX):   0 (  9,  359,   -1, 0)  1 ( 10,  365,   -1, 0)
+ 365 STN  0 NEXT INTARV: next-pk 11 Next time 364.0404 ms   2.9123 ia 43.892078
+ 365 STN  0 NEXT PK ARV: next-pk 11 Next time 407.9325 ms   3.2635
+ 365 STN  0 CRA p-persistence: wait  1 (u 0.404622)
+ 365 STN  3 CRA p-persistence: wait  1 (u 0.354030)
+ 365 STN  4 CRA p-persistence: wait  0 (u 0.115821)
+ 365 STN  4 TRANSMIT : SA  4 DA 10 pk   8 channel state  1 stn state (prev I next T) attempts 1
+ 365 STN  8 CRA p-persistence: wait  1 (u 0.902300)
+ 365 STN  4 RV ACK   : SA  4 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 366 STN  0 CRA p-persistence: wait  1 (u 0.457698)
+ 366 STN  3 CRA p-persistence: wait  1 (u 0.314950)
+ 366 STN  8 CRA p-persistence: wait  1 (u 0.642395)
+ 367 STN  0 CRA p-persistence: wait  1 (u 0.556869)
+ 367 STN  3 CRA p-persistence: wait  0 (u 0.101375)
+ 367 STN  3 TRANSMIT : SA  3 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 367 STN  8 CRA p-persistence: wait  1 (u 0.896502)
+ 367 STN  3 RV ACK   : SA  3 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 368 STN  0 CRA p-persistence: wait  0 (u 0.120973)
+ 368 STN  0 TRANSMIT : SA  0 DA 10 pk   9 channel state  1 stn state (prev I next T) attempts 1
+ 368 STN  8 CRA p-persistence: wait  1 (u 0.255128)
+ 368 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 ( 10,  365,   -1, 0)
+ 369 STN  0 CRA p-persistence: wait  1 (u 0.762819)
+ 369 STN  8 CRA p-persistence: wait  0 (u 0.007174)
+ 369 STN  8 TRANSMIT : SA  8 DA 10 pk  12 channel state  1 stn state (prev I next T) attempts 1
+ 369 STN  8 RV ACK   : SA  8 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H  1,T  1, L  1) (NM,SAV, iST,TX):   1 ( 13,  362,   -1, 0)
+ 370 STN  0 CRA p-persistence: wait  1 (u 0.853719)
+ 370 STN  8 CRA p-persistence: wait  1 (u 0.973557)
+ 371 STN  0 CRA p-persistence: wait  0 (u 0.120629)
+ 371 STN  0 TRANSMIT : SA  0 DA 10 pk  10 channel state  1 stn state (prev I next T) attempts 1
+ 371 STN  8 CRA p-persistence: wait  1 (u 0.980096)
+ 371 STN  0 RV ACK   : SA  0 DA 10 channel state  1 stn state (prev T next I) tx-count 1 Queue (H -1,T -1, L  0) (NM,SAV, iST,TX): 
+ 372 STN  8 CRA p-persistence: wait  1 (u 0.664773)
+ 373 STN  8 CRA p-persistence: wait  1 (u 0.737648)
+ 374 STN  8 CRA p-persistence: wait  1 (u 0.468823)
+PRINTING STATISTICS -----------------------------
+
+Queue Histogram of station 0
+ Mean: 0.19, Samples: 375, Min: 0, Max 2
+ Stddev: 0.434478, Jitter: 2, 95th-percentile: 1
+ CI: 0.043975 (0.15, 0.24) r 22.59 %
+   0 |    308     61      6      0 
+
+Queue Histogram of station 1
+ Mean: 0.16, Samples: 375, Min: 0, Max 2
+ Stddev: 0.414407, Jitter: 2, 95th-percentile: 1
+ CI: 0.041944 (0.12, 0.20) r 26.21 %
+   0 |    322     46      7      0 
+
+Queue Histogram of station 2
+ Mean: 0.14, Samples: 375, Min: 0, Max 2
+ Stddev: 0.386657, Jitter: 2, 95th-percentile: 1
+ CI: 0.039135 (0.10, 0.18) r 28.78 %
+   0 |    330     39      6      0 
+
+Queue Histogram of station 3
+ Mean: 0.41, Samples: 375, Min: 0, Max 4
+ Stddev: 1.056956, Jitter: 4, 95th-percentile: 4
+ CI: 0.106979 (0.31, 0.52) r 25.88 %
+   0 |    308     33      2     10     22      0 
+
+Queue Histogram of station 4
+ Mean: 0.13, Samples: 375, Min: 0, Max 2
+ Stddev: 0.349689, Jitter: 2, 95th-percentile: 1
+ CI: 0.035393 (0.09, 0.16) r 27.65 %
+   0 |    329     44      2      0 
+
+Queue Histogram of station 5
+ Mean: 0.17, Samples: 375, Min: 0, Max 2
+ Stddev: 0.405737, Jitter: 2, 95th-percentile: 1
+ CI: 0.041066 (0.13, 0.21) r 23.69 %
+   0 |    314     57      4      0 
+
+Queue Histogram of station 6
+ Mean: 0.15, Samples: 375, Min: 0, Max 2
+ Stddev: 0.403417, Jitter: 2, 95th-percentile: 1
+ CI: 0.040831 (0.11, 0.20) r 26.40 %
+   0 |    323     46      6      0 
+
+Queue Histogram of station 7
+ Mean: 0.34, Samples: 375, Min: 0, Max 2
+ Stddev: 0.479748, Jitter: 2, 95th-percentile: 1
+ CI: 0.048557 (0.29, 0.39) r 14.23 %
+   0 |    248    126      1      0 
+
+Queue Histogram of station 8
+ Mean: 0.43, Samples: 375, Min: 0, Max 2
+ Stddev: 0.628542, Jitter: 2, 95th-percentile: 2
+ CI: 0.063617 (0.37, 0.50) r 14.64 %
+   0 |    240    107     28      0 
+
+Queue Histogram of station 9
+ Mean: 0.33, Samples: 375, Min: 0, Max 2
+ Stddev: 0.586509, Jitter: 2, 95th-percentile: 2
+ CI: 0.059363 (0.27, 0.39) r 17.95 %
+   0 |    274     78     23      0 
+
+Queue Histogram over all stns
+ Mean: 0.25, Samples: 3750, Min: 0, Max 4
+ Stddev: 0.563521, Jitter: 4, 95th-percentile: 1
+ CI: 0.018036 (0.23, 0.26) r 7.31 %
+   0 |   2996    637     85     10     22      0 
+
+Delay Histogram of station 0
+ Mean: 6.64, Samples: 11, Min: 1, Max 24
+ Stddev: 6.094300, Jitter: 23, 95th-percentile: 24
+ CI: 3.601501 (3.03, 10.24) r 54.27 %
+   0 |      0      2      0      1      2      1      1      1      1      0 
+  10 |      1      0      0      0      0      0      0      0      0      0 
+  20 |      0      0      0      0      1      0 
+
+Delay Histogram of station 1
+ Mean: 5.45, Samples: 11, Min: 1, Max 11
+ Stddev: 3.447361, Jitter: 10, 95th-percentile: 11
+ CI: 2.037260 (3.42, 7.49) r 37.35 %
+   0 |      0      2      1      1      2      0      0      0      2      2 
+  10 |      0      1      0 
+
+Delay Histogram of station 2
+ Mean: 4.64, Samples: 11, Min: 1, Max 9
+ Stddev: 2.637931, Jitter: 8, 95th-percentile: 9
+ CI: 1.558917 (3.08, 6.20) r 33.62 %
+   0 |      0      2      0      3      1      1      0      2      1      1 
+  10 |      0 
+
+Delay Histogram of station 3
+ Mean: 15.50, Samples: 10, Min: 2, Max 33
+ Stddev: 13.260845, Jitter: 31, 95th-percentile: 33
+ CI: 8.219157 (7.28, 23.72) r 53.03 %
+   0 |      0      0      1      2      0      1      1      0      0      0 
+  10 |      1      0      0      0      0      0      0      0      0      0 
+  20 |      0      0      0      0      0      0      0      0      0      0 
+  30 |      2      0      0      2      0 
+
+Delay Histogram of station 4
+ Mean: 5.33, Samples: 9, Min: 1, Max 12
+ Stddev: 3.399346, Jitter: 11, 95th-percentile: 12
+ CI: 2.220906 (3.11, 7.55) r 41.64 %
+   0 |      0      2      0      1      1      1      1      0      2      0 
+  10 |      0      0      1      0 
+
+Delay Histogram of station 5
+ Mean: 4.06, Samples: 16, Min: 1, Max 17
+ Stddev: 4.099829, Jitter: 16, 95th-percentile: 17
+ CI: 2.008916 (2.05, 6.07) r 49.45 %
+   0 |      0      5      2      2      4      0      0      1      0      0 
+  10 |      1      0      0      0      0      0      0      1      0 
+
+Delay Histogram of station 6
+ Mean: 7.25, Samples: 8, Min: 3, Max 16
+ Stddev: 3.992180, Jitter: 13, 95th-percentile: 16
+ CI: 2.766439 (4.48, 10.02) r 38.16 %
+   0 |      0      0      0      1      2      1      0      0      1      2 
+  10 |      0      0      0      0      0      0      1      0 
+
+Delay Histogram of station 7
+ Mean: 11.64, Samples: 11, Min: 1, Max 25
+ Stddev: 8.171711, Jitter: 24, 95th-percentile: 25
+ CI: 4.829173 (6.81, 16.47) r 41.50 %
+   0 |      0      1      0      1      2      0      0      0      1      0 
+  10 |      1      0      1      0      0      0      0      0      1      0 
+  20 |      0      1      1      0      0      1      0 
+
+Delay Histogram of station 8
+ Mean: 11.54, Samples: 13, Min: 1, Max 53
+ Stddev: 13.482840, Jitter: 52, 95th-percentile: 53
+ CI: 7.329355 (4.21, 18.87) r 63.52 %
+   0 |      0      1      1      1      1      2      0      1      2      0 
+  10 |      0      0      0      0      1      0      1      0      0      0 
+  20 |      0      0      0      0      1      0      0      0      0      0 
+  30 |      0      0      0      0      0      0      0      0      0      0 
+  40 |      0      0      0      0      0      0      0      0      0      0 
+  50 |      0      0      0      1      0 
+
+Delay Histogram of station 9
+ Mean: 8.86, Samples: 14, Min: 2, Max 23
+ Stddev: 5.462301, Jitter: 21, 95th-percentile: 23
+ CI: 2.861328 (6.00, 11.72) r 32.31 %
+   0 |      0      0      2      0      2      0      1      1      2      0 
+  10 |      1      1      2      0      0      1      0      0      0      0 
+  20 |      0      0      0      1      0 
+
+Delay Histogram over all stns
+ Mean: 8.00, Samples: 114, Min: 1, Max 53
+ Stddev: 8.273823, Jitter: 52, 95th-percentile: 25
+ CI: 1.518832 (6.48, 9.52) r 18.99 %
+   0 |      0     15      7     13     17      7      4      6     12      5 
+  10 |      5      2      4      0      1      1      2      1      1      0 
+  20 |      0      1      1      1      2      1      0      0      0      0 
+  30 |      2      0      0      2      0      0      0      0      0      0 
+  40 |      0      0      0      0      0      0      0      0      0      0 
+  50 |      0      0      0      1      0 
+
+Service Time Histogram of station 0
+ Mean: 2.73, Samples: 11, Min: 1, Max 17
+ Stddev: 4.594283, Jitter: 16, 95th-percentile: 17
+ CI: 2.715048 (0.01, 5.44) r 99.55 %
+   0 |      0      9      0      0      1      0      0      0      0      0 
+  10 |      0      0      0      0      0      0      0      1      0 
+
+Service Time Histogram of station 1
+ Mean: 2.00, Samples: 11, Min: 1, Max 7
+ Stddev: 2.132007, Jitter: 6, 95th-percentile: 7
+ CI: 1.259936 (0.74, 3.26) r 63.00 %
+   0 |      0      9      0      0      0      0      1      1      0 
+
+Service Time Histogram of station 2
+ Mean: 1.18, Samples: 11, Min: 1, Max 3
+ Stddev: 0.574960, Jitter: 2, 95th-percentile: 3
+ CI: 0.339779 (0.84, 1.52) r 28.75 %
+   0 |      0     10      0      1      0 
+
+Service Time Histogram of station 3
+ Mean: 2.10, Samples: 10, Min: 1, Max 6
+ Stddev: 1.757840, Jitter: 5, 95th-percentile: 6
+ CI: 1.089520 (1.01, 3.19) r 51.88 %
+   0 |      0      7      0      0      2      0      1      0 
+
+Service Time Histogram of station 4
+ Mean: 2.11, Samples: 9, Min: 1, Max 11
+ Stddev: 3.142697, Jitter: 10, 95th-percentile: 11
+ CI: 2.053229 (0.06, 4.16) r 97.26 %
+   0 |      0      8      0      0      0      0      0      0      0      0 
+  10 |      0      1      0 
+
+Service Time Histogram of station 5
+ Mean: 1.56, Samples: 16, Min: 1, Max 7
+ Stddev: 1.579903, Jitter: 6, 95th-percentile: 7
+ CI: 0.774153 (0.79, 2.34) r 49.55 %
+   0 |      0     14      0      0      1      0      0      1      0 
+
+Service Time Histogram of station 6
+ Mean: 3.88, Samples: 8, Min: 1, Max 16
+ Stddev: 5.278198, Jitter: 15, 95th-percentile: 16
+ CI: 3.657605 (0.22, 7.53) r 94.39 %
+   0 |      0      6      0      0      0      0      0      0      0      1 
+  10 |      0      0      0      0      0      0      1      0 
+
+Service Time Histogram of station 7
+ Mean: 3.91, Samples: 11, Min: 1, Max 20
+ Stddev: 5.759649, Jitter: 19, 95th-percentile: 20
+ CI: 3.403735 (0.51, 7.31) r 87.07 %
+   0 |      0      8      0      0      0      1      0      0      0      0 
+  10 |      1      0      0      0      0      0      0      0      0      0 
+  20 |      1      0 
+
+Service Time Histogram of station 8
+ Mean: 5.54, Samples: 13, Min: 1, Max 52
+ Stddev: 13.511336, Jitter: 51, 95th-percentile: 52
+ CI: 7.344846 (-1.81, 12.88) r 132.62 %
+   0 |      0     10      0      1      0      0      0      1      0      0 
+  10 |      0      0      0      0      0      0      0      0      0      0 
+  20 |      0      0      0      0      0      0      0      0      0      0 
+  30 |      0      0      0      0      0      0      0      0      0      0 
+  40 |      0      0      0      0      0      0      0      0      0      0 
+  50 |      0      0      1      0 
+
+Service Time Histogram of station 9
+ Mean: 2.57, Samples: 14, Min: 1, Max 8
+ Stddev: 2.555506, Jitter: 7, 95th-percentile: 8
+ CI: 1.338656 (1.23, 3.91) r 52.06 %
+   0 |      0     10      0      0      0      1      1      1      1      0 
+
+Service Time Histogram over all stns
+ Mean: 2.74, Samples: 114, Min: 1, Max 52
+ Stddev: 5.687864, Jitter: 51, 95th-percentile: 10
+ CI: 1.044126 (1.69, 3.78) r 38.15 %
+   0 |      0     91      0      2      4      2      3      4      1      1 
+  10 |      1      1      0      0      0      0      1      1      0      0 
+  20 |      1      0      0      0      0      0      0      0      0      0 
+  30 |      0      0      0      0      0      0      0      0      0      0 
+  40 |      0      0      0      0      0      0      0      0      0      0 
+  50 |      0      0      1      0 
+
+Transmission Attempt Histogram of station 0
+ Mean: 1.18, Samples: 11, Min: 1, Max 2
+ Stddev: 0.385695, Jitter: 1, 95th-percentile: 2
+ CI: 0.227931 (0.95, 1.41) r 19.29 %
+   0 |      0      9      2      0 
+
+Transmission Attempt Histogram of station 1
+ Mean: 1.27, Samples: 11, Min: 1, Max 3
+ Stddev: 0.616575, Jitter: 2, 95th-percentile: 3
+ CI: 0.364373 (0.91, 1.64) r 28.63 %
+   0 |      0      9      1      1      0 
+
+Transmission Attempt Histogram of station 2
+ Mean: 1.09, Samples: 11, Min: 1, Max 2
+ Stddev: 0.287480, Jitter: 1, 95th-percentile: 2
+ CI: 0.169890 (0.92, 1.26) r 15.57 %
+   0 |      0     10      1      0 
+
+Transmission Attempt Histogram of station 3
+ Mean: 1.40, Samples: 10, Min: 1, Max 3
+ Stddev: 0.663325, Jitter: 2, 95th-percentile: 3
+ CI: 0.411133 (0.99, 1.81) r 29.37 %
+   0 |      0      7      2      1      0 
+
+Transmission Attempt Histogram of station 4
+ Mean: 1.11, Samples: 9, Min: 1, Max 2
+ Stddev: 0.314270, Jitter: 1, 95th-percentile: 2
+ CI: 0.205323 (0.91, 1.32) r 18.48 %
+   0 |      0      8      1      0 
+
+Transmission Attempt Histogram of station 5
+ Mean: 1.19, Samples: 16, Min: 1, Max 3
+ Stddev: 0.526634, Jitter: 2, 95th-percentile: 3
+ CI: 0.258051 (0.93, 1.45) r 21.73 %
+   0 |      0     14      1      1      0 
+
+Transmission Attempt Histogram of station 6
+ Mean: 1.38, Samples: 8, Min: 1, Max 3
+ Stddev: 0.695971, Jitter: 2, 95th-percentile: 3
+ CI: 0.482283 (0.89, 1.86) r 35.08 %
+   0 |      0      6      1      1      0 
+
+Transmission Attempt Histogram of station 7
+ Mean: 1.55, Samples: 11, Min: 1, Max 4
+ Stddev: 0.987525, Jitter: 3, 95th-percentile: 4
+ CI: 0.583590 (0.96, 2.13) r 37.76 %
+   0 |      0      8      1      1      1      0 
+
+Transmission Attempt Histogram of station 8
+ Mean: 1.85, Samples: 13, Min: 1, Max 9
+ Stddev: 2.142829, Jitter: 8, 95th-percentile: 9
+ CI: 1.164855 (0.68, 3.01) r 63.10 %
+   0 |      0     10      1      1      0      0      0      0      0      1 
+  10 |      0 
+
+Transmission Attempt Histogram of station 9
+ Mean: 1.36, Samples: 14, Min: 1, Max 3
+ Stddev: 0.610286, Jitter: 2, 95th-percentile: 3
+ CI: 0.319687 (1.04, 1.68) r 23.56 %
+   0 |      0     10      3      1      0 
+
+Transmission Attempt Histogram over all stns
+ Mean: 1.34, Samples: 114, Min: 1, Max 9
+ Stddev: 0.944318, Jitter: 8, 95th-percentile: 3
+ CI: 0.173349 (1.17, 1.52) r 12.92 %
+   0 |      0     91     14      7      1      0      0      0      0      1 
+  10 |      0 
+
+Collision Histogram over all stns
+ Mean: 0.41, Samples: 375, Min: 0, Max 3
+ Stddev: 0.594589, Jitter: 3, 95th-percentile: 2
+ CI: 0.060181 (0.35, 0.47) r 14.75 %
+   0 |    242    114     18      1      0 
+
+Paquets sent by each station STSWARMUP (mean     0.00)
+   0 |      0 
+
+Paquets sent by each station STSSTEADY (mean    11.40)
+   0 |     11     11     11     10      9     16      8     11     13     14 
+
+Paquets generated by each station STSWARMUP (mean     0.00)
+   0 |      0 
+
+Paquets generated by each station STSSTEADY (mean    11.50)
+   0 |     11     11     11     10      9     16      8     11     14     14 
+
+
+SUMMARY OF SIMULATION MEASURES ----------------
+Total offered load                             : 0.306667
+Utilization                                    : 0.304000
+Average Queue Length across stns               : 0.246667 pks
+Average Delay across stns                      :   8.0905 slots  CI: 1.518832 (6.57, 9.61) r 18.77 %
+compute target n: z 1.960000 r 2.000000 mean 8.090507 stddev 6.404864 n 6018.946799 return 6019 
+ samples 114 target 6019
+Standard Deviation of Delay across stns        :   6.4049 slots
+Delay jitter (max-min) across stns             :  20.9000 slots
+95th-percentile of Delay across stns           :  22.3000 slots 
+Average Service Time across stns               :   2.7577 slots  CI: 1.044126 (1.71, 3.80) r 37.86 %
+compute target n: z 1.960000 r 2.000000 mean 2.757668 stddev 4.088638 n 21111.806445 return 21112 
+ samples 114 target 21112
+Standard Deviation of Service Time across stns :     4.09 slots
+
+THEORETICAL FORMULAS ----------------
+Little's law average delay              :   8.0435 slots
+M/D/1 (small load) average delay        :   1.2212 slots
+M/D/1 (small load) average queue length :   0.3745 pks
+
+**************** END EXECUTION ******************
+  Time : Thu Dec  3 23:02:25 2026
+*************************************************
+ 
+Program has finished Successfully!!!!!!!!!!!

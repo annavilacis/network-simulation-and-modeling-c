@@ -1,6 +1,6 @@
 # Network Simulation and Modeling
 
-Collaborative laboratory work from the Network Simulation and Modeling course in Telecommunications Engineering at Universitat Pompeu Fabra (UPF).
+Collaborative laboratory work from the Network Simulation and Modeling course.
 
 The projects focus on discrete-event and time-driven simulation, random-number generation, stochastic modeling, queueing systems, Slotted ALOHA, performance measurement and statistical validation.
 
@@ -69,8 +69,6 @@ gcc -std=gnu11 src/*.c -lm -o mybuild/saloha
 ./mybuild/saloha log/in-ref log/new-output.txt
 ```
 
-Reference Slotted ALOHA input files are kept from the supplied source projects. The sample commands are illustrative, not claims that they recreate every saved experiment. Use the original run parameters from the experiment output headers to investigate the corresponding scenarios.
-
 ### Mean access delay and utilization
 
 ![Mean access delay versus channel utilization with 95% confidence intervals](lab-06-statistical-validation/plots/q12-delay.png)
@@ -80,8 +78,6 @@ The original Python script reads the second-iteration results and plots the meas
 ```bash
 python lab-06-statistical-validation/plots/plot_q12.py
 ```
-
-The plotting script executed successfully during portfolio preparation.
 
 ## Technologies
 
@@ -93,6 +89,6 @@ The plotting script executed successfully during portfolio preparation.
 
 ## Academic context and reproducibility
 
-The C supermarket extension builds on the course-provided multi-cashier implementation by Dolors Sala and the simulation example in Jorba's textbook. The Slotted ALOHA and RNG source projects supplied with the coursework also contain course-provided code by Dolors Sala, with original attribution retained. They are included to document the simulation environment and support reproducibility, not presented as entirely student-authored implementations. Course code must only be redistributed with the appropriate permission.
+These projects were developed as part of the Network Simulation and Modeling course. They combine course-provided simulation frameworks with collaborative implementations, experimental analysis and performance evaluation.
 
-All selected original source files, scripts, traces, spreadsheet and plot are unchanged. Identical duplicate execution logs have been consolidated: the Q20 random seed 1 and seed 56721 files are represented by their identical Q21 logs. The second-iteration statistics table is retained once, beside the script that reads it. Original reference input files are retained; course example output logs and editor-specific configurations are omitted. Full assignment questionnaires are not included. Other simulations have not been independently rerun.
+The repository includes source code, execution traces, statistical results and visualizations to document the simulation methodology and support reproducibility.
